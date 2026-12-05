@@ -4,7 +4,7 @@ type: event
 status: canon
 era: 20
 era_label: After the Guspov War
-summary: After the Guspov War, Hyprocsagir split himself into 5 shades.
+summary: Because of the Guspov War, in his last moments of life, Hyprocsagir split himself into 5 shades as a last-ditch effort.
 links:
   - to: guspov-war
     label: happened after
@@ -12,10 +12,13 @@ links:
     label: split
   - to: the-five-shades
     label: created
+  - to: sgardosadir
+    label: created
 ---
-After the [[guspov-war]], [[hyprocsagir]] split himself into [[the-five-shades|5 shades]].
+Because of the [[guspov-war]], [[hyprocsagir]] split himself into [[the-five-shades|5 shades]].
+
+It was a last-ditch effort, in his last few moments of life. After that, he stored himself as a soul in the [[library-of-bebas]].
 
 ## Open
-- Why did he split himself?
-- Did this happen before or after the library was cast into a dream?
+- Was this at the end of the war (while he was dying), or after the war ended?
 - Does this event have a name in the world?
