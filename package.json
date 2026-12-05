@@ -1,0 +1,24 @@
+{
+  "name": "roeirmith-lore",
+  "version": "1.0.0",
+  "description": "Lore of Roeirmith / Barbetas, with a local web view",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "node tools/check.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "cytoscape": "^3.35.0"
+  },
+  "devDependencies": {
+    "@types/cytoscape": "^3.21.9",
+    "@types/node": "^26.6.11",
+    "marked": "^18.4.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "yaml": "^2.9.1"
+  },
+  "private": true
+}

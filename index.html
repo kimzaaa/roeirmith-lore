@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0d11" />
+    <title>Roeirmith · Lore</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='12' fill='%23a3b3c6' opacity='.35'/><circle cx='16' cy='16' r='5' fill='%23e3c16f'/></svg>" />
+  </head>
+  <body>
+    <div class="fog" aria-hidden="true"><i></i><i></i><i></i></div>
+    <header class="topbar">
+      <a class="brand" href="#/web">Roeirmith <span>lore</span></a>
+      <nav class="tabs" aria-label="Pages">
+        <a href="#/web" data-view="web">Web</a>
+        <a href="#/timeline" data-view="timeline">Timeline</a>
+        <a href="#/codex" data-view="codex">Codex</a>
+        <a href="#/questions" data-view="questions">Questions</a>
+      </nav>
+    </header>
+    <div class="layout">
+      <main id="view" tabindex="-1"></main>
+      <aside id="panel" class="panel" aria-live="polite" hidden></aside>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
