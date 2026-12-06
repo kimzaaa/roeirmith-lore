@@ -9,25 +9,45 @@ How this file works:
 
 ## Next up
 
-### Q-063 · Villains and the big secret
-About: pseudo-bebas, sgardosadir-falls-asleep, hyprocsagir
-Q: Sgardosadir had the reconstructed soul at the end. What happened to it in the purge? Was it destroyed, taken, or hidden? Was it a real soul, or only a copy ("pseudo")?
+### Q-069 · Ancient history
+About: humanity, aebartasians, guspov-war
+Q: Old canon says "all of humanity" rebelled in the Guspov War. Now the Aebartasians were the only nation that did NOT rebel. So: all humans except Aebartas rebelled? Should I change "all of humanity" to that?
 
-### Q-068 · Religion and myths
-About: order-of-this-world, nithesa, sgardosadir
-Q: The order of this world purged Bebartas when Sgardosadir rebuilt it. Why does it NOT stop the fog today? Is the fog "allowed", or does the order not notice it?
+### Q-070 · Villains and the big secret
+About: entrance-to-the-dream, unknown-force
+Q: After the purge the entrance was revealed, "not physically but an unknown force". Does that mean the entrance itself IS the unknown force (not a door or place)? Or is it a place that an unknown force guards?
 
-### Q-057 · Ancient history
-About: azmatir
-Q: Why did Azmatir agree to be Sgardosadir's vessel? What did Sgardosadir promise him? What happened to Azmatir after the purge?
+### Q-072 · Villains and the big secret
+About: entrance-to-the-dream, sgardosadir
+Q: The entrance was revealed after the purge, but Sgardosadir has only "almost found" it. Revealed to whom? Why can't he just use it?
 
-### Q-058 · Religion and myths
-About: order-of-this-world
-Q: What is "the order of this world"? A force, a law, something alive? Who made it? Do people know about it?
+### Q-071 · Geography and regions
+About: aebartasians, bebartas, hyprocsagir
+Q: "Bebartas is not his domain". Hyprocsagir watches over Roeirmith, so whose domain was Bebartas/Aebartas? The Aebartasians' own? Another god's?
 
-### Q-066 · Names and spelling
-About: the-five-shades
-Q: Since shades are gods: should the website say "The 5 gods" instead of "The 5 Shades"? Or keep "shade" as a word for these split gods?
+### Q-073 · Religion and myths
+About: library-of-bebas, sgardosadir, main-character
+Q: The library writes every single thing in history, even now. Can Sgardosadir read it from his dream? Will it write about the main character too?
+
+### Q-074 · Religion and myths
+About: order-of-this-world, library-of-bebas
+Q: The library records everything, but has no info on the order of this world. Why? Is the order older than history, or hidden on purpose?
+
+### Q-077 · Ancient history
+About: vertarin, hyprocsagir, aebartasians
+Q: Vertarin and Hyprocsagir had a "great relationship". How did it start? What did each side get from it?
+
+### Q-078 · Ancient history
+About: azmatir, sgardosadir-falls-asleep
+Q: What happened to Azmatir after the purge? Did he die, or is he trapped somewhere?
+
+### Q-076 · Villains and the big secret
+About: sgardosadir, pseudo-bebas
+Q: Does Sgardosadir know that one copied soul is not enough (he would need a thousand)? Is that why he now goes for the real soul?
+
+### Q-075 · Monsters and anomalies
+About: aebartasians, aebartas
+Q: (Your unfinished thought) Do the wiped-out Aebartasians appear as entities in the dream? What are they like?
 
 ### Q-065 · Villains and the big secret
 About: curse-on-the-shades, the-five-shades
@@ -166,6 +186,41 @@ About: bebartas, nithesa
 Q: How do normal people in Bebartas live with the fog? Do they know about Sgardosadir, the shades or the library?
 
 ## Answered
+
+### Q-063 · Villains and the big secret
+About: pseudo-bebas, sgardosadir-falls-asleep, hyprocsagir
+Q: Sgardosadir had the reconstructed soul at the end. What happened to it in the purge? Was it destroyed, taken, or hidden? Was it a real soul, or only a copy ("pseudo")?
+Answer: Completely destroyed. It was only a copy. One copy is not enough: he would need a thousand, and even so it would not be as powerful as Hyprocsagir revived with his own soul.
+Date: 2026-12-06
+Updated: pseudo-bebas.md, sgardosadir.md
+
+### Q-057 · Ancient history
+About: azmatir
+Q: Why did Azmatir agree to be Sgardosadir's vessel? What did Sgardosadir promise him? What happened to Azmatir after the purge?
+Answer: Azmatir was greedy too. Sgardosadir promised him glory: to be a powerful king in Bebartas, and wealth. (User asked Claude for twist ideas to make it less bland. What happened after: Q-078.)
+Date: 2026-12-06
+Updated: azmatir.md, sgardosadir-rebuilds-aebartas.md, sgardosadir.md
+
+### Q-058 · Religion and myths
+About: order-of-this-world
+Q: What is "the order of this world"? A force, a law, something alive? Who made it? Do people know about it?
+Answer: A law of this world. No one knows about it; even the Bebas library has no info on it. "Thought to be unbreakable", but the revived Hyprocsagir might be able to... who knows. Also: the library still writes every single thing in history, even Sgardosadir's present actions.
+Date: 2026-12-06
+Updated: order-of-this-world.md, library-of-bebas.md
+
+### Q-068 · Religion and myths
+About: order-of-this-world, nithesa, sgardosadir
+Q: The order of this world purged Bebartas when Sgardosadir rebuilt it. Why does it NOT stop the fog today? Is the fog "allowed", or does the order not notice it?
+Answer: After the purge (great reset + nuclear bomb) the only entrance to Aebartas was revealed, "not physically but an unknown force". It is the secret entrance made by Vertarin, the old king of Aebartas, who went back on his deal with Hyprocsagir. Hyprocsagir overlooked it because Bebartas was not his domain. Hyprocsagir kept his soul there because Aebartasians are smart, did not rebel, the library had much knowledge, and Vertarin made a deal.
+Date: 2026-12-06
+Updated: vertarin.md (new), aebartasians.md (new), entrance-to-the-dream.md, sgardosadir-falls-asleep.md, unknown-force.md, aebartas.md, library-of-bebas.md
+
+### Q-066 · Names and spelling
+About: the-five-shades
+Q: Since shades are gods: should the website say "The 5 gods" instead of "The 5 Shades"? Or keep "shade" as a word for these split gods?
+Answer: "The 5 gods".
+Date: 2026-12-06
+Updated: the-five-shades.md
 
 ### Q-051 · The fog
 About: sgardosadir, sgardosadir-falls-asleep, nithesa, entrance-to-the-dream

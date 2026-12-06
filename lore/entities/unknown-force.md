@@ -11,6 +11,8 @@ Canon: one place is protected from the fog by an unknown force. That place is th
 
 What the force is, is still open.
 
+New: after the purge, the entrance was revealed, "not physically but an unknown force". The entrance was made in secret by [[vertarin]].
+
 ## Open
 - What is the unknown force?
 - Is it connected to the [[main-character|main character]]'s origin?

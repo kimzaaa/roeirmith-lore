@@ -15,6 +15,10 @@ links:
 ---
 After [[sgardosadir-rebuilds-aebartas|Sgardosadir rebuilt Aebartas through Azmatir]], the [[order-of-this-world|rules of the world]] (the order of this world) caught on. They put [[sgardosadir]] into a dream, and purged the entire area: the rebuilt [[aebartas]], which is current [[bebartas]].
 
+The purge was like a great reset + a nuclear bomb.
+
+After the purge, the only entrance to Aebartas was revealed: [[entrance-to-the-dream|the secret entrance]] that [[vertarin]] made. Not physically, but an unknown force.
+
 So now he has to work in the shadows.
 
 - **Bad news:** he is in a dream, so he could access the library whenever.

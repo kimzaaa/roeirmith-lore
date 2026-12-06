@@ -1,5 +1,5 @@
 ---
-name: The 5 Shades
+name: The 5 gods
 type: shade
 status: canon
 summary: The 5 shades that Hyprocsagir split himself into, as a last-ditch effort in his last moments of life.

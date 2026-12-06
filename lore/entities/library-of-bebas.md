@@ -9,7 +9,9 @@ links:
 ---
 The Library of Bebas was a real place in [[aebartas]], the first phase of [[bebartas]]. The [[tower-of-bebas]] is part of the library as a whole.
 
-[[hyprocsagir]] stored himself as a soul inside it. Then he [[library-cast-into-dream|cast it (with all of Aebartas) into a dream and put a curse on it]], so that [[humanity]] could not take his soul.
+[[hyprocsagir]] stored himself as a soul inside it. He chose it because the [[aebartasians]] are smart, they did not rebel against him, the library already contained so much knowledge, and their old king [[vertarin]] made a deal to keep it as hidden as possible. (Vertarin went back on his word.) Then he [[library-cast-into-dream|cast it (with all of Aebartas) into a dream and put a curse on it]], so that [[humanity]] could not take his soul.
+
+Even though it is in a dream, the library still writes every single thing that happens in history, including [[sgardosadir|Sgardosadir's]] actions in present times. It has no info on [[order-of-this-world|the order of this world]].
 
 [[library-books|The library's books]] are the only books that say Hyprocsagir is still alive.
 

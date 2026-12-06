@@ -20,5 +20,6 @@ Hyprocsagir hid his soul in the [[library-of-bebas]] because he realized humanit
 [[sgardosadir]] wants to take revenge on humanity.
 
 ## Open
+- Old canon: "all of humanity" rebelled. New: the Aebartasians were the only nation not to rebel. Which is right? (Q-069)
 - Why did humanity rebel against Hyprocsagir? (Parked: Q-040)
 - How did humanity obtain the World Elixir? (Parked: Q-037)

@@ -34,7 +34,7 @@ Sgardosadir will use himself as the host for the new Hyprocsagir. When that happ
 ## His story
 - [[shades-wake-up|He was the last shade to wake up]]. As "god of greed" he wants more power. He remembers his past and wanted to revive Hyprocsagir.
 - He learned about [[curse-on-the-shades|the curse on the shades]].
-- He infiltrated the dreams of [[azmatir]]. With consent, Azmatir became his vessel. Through him, he [[sgardosadir-rebuilds-aebartas|rebuilt Aebartas]], including the library ([[pseudo-bebas]]) and a reconstruction of Hyprocsagir's soul. He thought it was one of the ways to collect the soul. In the end he did have it.
+- He infiltrated the dreams of [[azmatir]]. With consent, Azmatir became his vessel. Azmatir was greedy too: Sgardosadir promised him glory, to be a powerful king in Bebartas, and wealth. Through him, he [[sgardosadir-rebuilds-aebartas|rebuilt Aebartas]], including the library ([[pseudo-bebas]]) and a reconstruction of Hyprocsagir's soul. He thought it was one of the ways to collect the soul. In the end he did have it. But it was only a copy, and it was completely destroyed in the purge. He would need a thousand copies, and even then it would not be as powerful as the real Hyprocsagir with his own soul.
 - This alerted the [[order-of-this-world|rules of the world]]. They caught on. They [[sgardosadir-falls-asleep|put him into a dream]] and purged the area. So now he has to work in the shadows.
 
 ## His plan
@@ -46,7 +46,6 @@ Sgardosadir will use himself as the host for the new Hyprocsagir. When that happ
 - Your idea: when Hyprocsagir is revived, instead of cherishing it, he kills Sgardosadir. "For another time." (Q-020)
 
 ## Open
-- What happened to the reconstructed soul after the purge? (Q-063)
 - Does Hyprocsagir want to come back? (Q-020)
 - What happens if he wakes up? (Q-061)
 - How does he make the fog appear while he is asleep?

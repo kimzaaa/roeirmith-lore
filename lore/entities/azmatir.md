@@ -15,6 +15,8 @@ Azmatir was a normal merchant/fisherman. He was passing by the ruins of [[aebart
 
 Sgardosadir infiltrated his dreams. In the end, Azmatir, with consent, [[sgardosadir-rebuilds-aebartas|became a vessel for Sgardosadir]].
 
+Azmatir was also greedy. Sgardosadir promised him glory: to be a powerful king in [[bebartas]], and wealth.
+
 ## Open
-- Why did he agree? What happened to him after? (Q-057)
+- What happened to him after the purge? (Q-078)
 - Spelling: "azmatir" or "Azmatir"?
