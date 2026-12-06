@@ -2,10 +2,12 @@
 name: Hyprocsagir
 type: god
 status: canon
-summary: The god who watches over Roeirmith. Betrayed by humanity. In his last moments he split into 5 shades and hid his soul in the Library of Bebas. He is still alive as a soul.
+summary: Once a human, the crowned heir of the kings. He took down the old gods and became ruler of the world. Humanity used the World Elixir on him in the Guspov War. He split into 5 shades and sealed his soul in the Library of Bebas.
 links:
   - to: roeirmith
     label: watches over
+  - to: argania
+    label: son of
   - to: the-gods
     label: one of
   - to: humanity
@@ -17,24 +19,29 @@ links:
 ---
 Hyprocsagir is the god who watches over [[roeirmith]]. He is one of [[the-gods|the gods]].
 
+## From human to god
+- Hyprocsagir was once a human being. He was the crowned heir of the bloodline of the kings of [[old-roeirmith|old Roeirmith]], the city in the exact middle of the world.
+- His dad was [[argania]], the king before him. Argania challenged [[the-old-gods|the old set of gods]], and they [[argania-struck-down|struck him down]].
+- Hyprocsagir rose up to the throne. Then he [[hyprocsagir-overthrows-old-gods|successfully took down the old set of gods]] and transcended himself to the ruler of this world.
+- He went beyond "revenging his dad" and transcended to god. Why is unknown, even in the library: he deleted that reason entirely from this world.
+
 ## The Guspov War and the split
 - He was betrayed by [[humanity]].
 - In the [[guspov-war]], all of humanity rebelled against the gods, and Hyprocsagir was one of those gods.
-- Because of the Guspov War, he split himself into [[the-five-shades|5 shades]]. It was a last-ditch effort, in his last few moments of life.
-- Then he stored himself as a soul inside the [[library-of-bebas]].
-- He [[library-cast-into-dream|cast the library into a dream and put a curse on it]]. The reason: he realized that humanity could become more powerful than him if his soul was taken into the hands of humanity.
+- Humanity won. They used the [[world-elixir]] on him. It can capture the soul of any entity. The physical form of it is now within him.
+- In the final moments of the Guspov War, he [[hyprocsagir-splits|split himself into 5 shades]] as a last-ditch effort.
+- Then he stored himself as a soul inside the [[library-of-bebas]] and [[library-cast-into-dream|sealed it: a dream and a curse]]. The reason: to prevent humanity from getting his soul and transcending like he did.
 
 One of the 5 shades is [[sgardosadir]], the Shade of Greed. ("Cast down" in the early notes means the same thing as the split.)
 
 ## Today
-- Hyprocsagir is very much alive, as a soul tucked away in the library.
+- Hyprocsagir is very much alive, as a soul tucked away in the library. The soul is like a sixth part, next to the 5 shades.
+- If all the shades and the soul are combined, "he will be reborn anew. more powerful than ever" ([[leabhar-de-na-huile]]).
 - Only [[library-books|the library's books]] say he is still alive. In the "real world", every word was changed to "he is dead".
 
 ## The name
 The name sounding like "hypocrisy" is a coincidence. But it COULD become heavy foreshadowing.
 
 ## Open
-- How did humanity betray him?
-- Did the split happen at the end of the war (while he was dying), or after the war ended?
-- How do the 5 shades and his soul fit together?
+- Why did humanity rebel against him? (Parked: Q-040)
 - As a soul in the library, does he still watch over Roeirmith? Can he act or speak?

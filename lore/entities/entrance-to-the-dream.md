@@ -14,5 +14,5 @@ The entrance to the dream where the [[library-of-bebas]] is.
 - Present day: Sgardosadir has almost found it.
 
 ## Open
-- Where is it? Is it in [[barbetas]]?
+- Where is it? Is it in [[bebartas]]?
 - What does it look like?

@@ -15,6 +15,7 @@ Nithesa is the fog.
 - It is smoke.
 - It can look dark and gloomy, or bright like mist. It looks different in each region.
 - It does not think. [[sgardosadir]] is the reason it appears.
+- Sgardosadir is [[sgardosadir-falls-asleep|in a dream]], so he has no physical presence. The fog is his way to get physical presence.
 - It doesn't spread evenly. It pops up from place to place.
 - There is nothing good about it. It is a sign of danger.
 

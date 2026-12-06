@@ -1,16 +1,24 @@
 ---
 name: Sgardosadir falls asleep
 type: event
-status: open
-summary: After an unknown event, Sgardosadir fell asleep. Since then he works in the shadows.
+status: canon
+era: 50
+era_label: The purge
+summary: The rules of the world caught on, because he now had the reconstructed soul of Hyprocsagir (see [[pseudo-bebas]]). They put Sgardosadir into a dream and purged the entire area of rebuilt Aebartas.
 links:
   - to: sgardosadir
     label: put to sleep
+  - to: order-of-this-world
+    label: done by
+  - to: sgardosadir-rebuilds-aebartas
+    label: happened after
 ---
-Canon: after an event, [[sgardosadir]] fell asleep. So now he has to work in the shadows.
+After [[sgardosadir-rebuilds-aebartas|Sgardosadir rebuilt Aebartas through Azmatir]], the [[order-of-this-world|rules of the world]] (the order of this world) caught on. They put [[sgardosadir]] into a dream, and purged the entire area: the rebuilt [[aebartas]], which is current [[bebartas]].
 
-The event itself is still open.
+So now he has to work in the shadows.
+
+- **Bad news:** he is in a dream, so he could access the library whenever.
+- **Good news:** you should have physical presence. That is why the fog is a thing. The fog ([[nithesa]]) is his way to get physical presence.
 
 ## Open
-- What event made him fall asleep?
-- What happens if he wakes up?
+- What happens if he wakes up? (Q-061)

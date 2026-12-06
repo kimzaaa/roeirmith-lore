@@ -7,7 +7,7 @@ links: []
 ---
 Roeirmith is the universe (the world) the game is set in.
 
-[[hyprocsagir]] is the god who watches over Roeirmith. [[barbetas]] is the section of Roeirmith where the game takes place.
+[[hyprocsagir]] is the god who watches over Roeirmith. [[bebartas]] is the section of Roeirmith where the game takes place.
 
 ## Open
 - How big is Roeirmith, and what other sections does it have?
