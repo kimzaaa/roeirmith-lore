@@ -2,10 +2,10 @@
 name: Roeirmith
 type: place
 status: canon
-summary: The universe / world the game is set in.
+summary: The entire world the game is set in. Hyprocsagir watches over it.
 links: []
 ---
-Roeirmith is the universe (the world) the game is set in.
+Roeirmith is the universe (the world) the game is set in. Roeirmith is the entire world.
 
 [[hyprocsagir]] is the god who watches over Roeirmith. [[bebartas]] is the section of Roeirmith where the game takes place.
 

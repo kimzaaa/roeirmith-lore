@@ -4,18 +4,22 @@ type: event
 status: canon
 era: 100
 era_label: Present day
-summary: Present day. Sgardosadir has almost found the entrance to the dream, but an unknown force guards it.
+summary: Present day. The entrance is known, but fog covers it. In the dream, Sgardosadir doesn't know where the library is yet, but he seems to be close.
 links:
   - to: sgardosadir
     label: searcher
   - to: entrance-to-the-dream
-    label: almost found
+    label: knows, but fog covers it
+  - to: library-of-bebas
+    label: searching in the dream for
   - to: bebartas
     label: the game takes place in
 ---
 This is the present day of the game.
 
-[[sgardosadir]] makes [[nithesa]] (the fog) appear in place after place to find the [[entrance-to-the-dream|entrance to the dream]]. He has almost found it, but an [[unknown-force]] guards it.
+The [[entrance-to-the-dream|entrance to the dream]] is known, but fog ([[nithesa]]) covers it, and an [[unknown-force]] guards it.
+
+In the dream, the [[library-of-bebas]] is sealed within Aebartas. It is not a big structure in the middle. So [[sgardosadir]] doesn't know where it is yet. But he seems to be close, since it influenced the real world.
 
 The player arrives when Sgardosadir has almost succeeded in getting the last piece of the puzzle. The journey of the player is to stop him. (More about this another time.)
 

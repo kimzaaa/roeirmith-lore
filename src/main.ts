@@ -5,6 +5,7 @@ import { graphView } from './views/graph';
 import { timelineView } from './views/timeline';
 import { codexView } from './views/codex';
 import { questionsView } from './views/questions';
+import { designView } from './views/design';
 
 export interface Backlink {
   from: Entity;
@@ -24,12 +25,13 @@ export interface ViewInstance {
   destroy?(): void;
 }
 
-type ViewName = 'web' | 'timeline' | 'codex' | 'questions';
+type ViewName = 'web' | 'timeline' | 'codex' | 'questions' | 'design';
 const VIEWS: Record<ViewName, (root: HTMLElement, ctx: Ctx) => ViewInstance> = {
   web: graphView,
   timeline: timelineView,
   codex: codexView,
   questions: questionsView,
+  design: designView,
 };
 
 const viewEl = document.getElementById('view')!;

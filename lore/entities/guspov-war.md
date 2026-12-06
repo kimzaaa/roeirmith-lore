@@ -4,10 +4,10 @@ type: event
 status: canon
 era: 10
 era_label: The Guspov War
-summary: All of humanity rebelled against the gods, including Hyprocsagir. Humanity won, using the World Elixir. In its final moments, Hyprocsagir split into 5 shades and hid his soul in the library.
+summary: All of humanity (except the Aebartasians) rebelled against the gods, including Hyprocsagir. Humanity won, using the World Elixir. In its final moments, Hyprocsagir split into 5 shades and hid his soul in the library.
 links: []
 ---
-In the Guspov War, all of [[humanity]] rebelled against [[the-gods|the gods]]. [[hyprocsagir]] was one of those gods. Humanity betrayed him.
+In the Guspov War, all of [[humanity]] rebelled against [[the-gods|the gods]], except the [[aebartasians]]. [[hyprocsagir]] was one of those gods. Humanity betrayed him.
 
 [[old-roeirmith|Old Roeirmith]], the city in the exact middle of the world, was destroyed during the war.
 

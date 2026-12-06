@@ -14,6 +14,10 @@ links:
     label: searching for
   - to: humanity
     label: wants revenge on
+  - to: sgardosadir-old-body
+    label: searching for
+  - to: anomalies
+    label: spawns from the dreams
 ---
 Sgardosadir is "the Shade of Greed", also called "god of greed" (a shade is a god), one of [[the-five-shades|the 5 shades]] of [[hyprocsagir]]. He came into being when Hyprocsagir [[hyprocsagir-splits|split himself into 5 shades]]. (In the early notes this was called "cast down". It means the same thing: the split.)
 
@@ -34,13 +38,32 @@ Sgardosadir will use himself as the host for the new Hyprocsagir. When that happ
 ## His story
 - [[shades-wake-up|He was the last shade to wake up]]. As "god of greed" he wants more power. He remembers his past and wanted to revive Hyprocsagir.
 - He learned about [[curse-on-the-shades|the curse on the shades]].
-- He infiltrated the dreams of [[azmatir]]. With consent, Azmatir became his vessel. Azmatir was greedy too: Sgardosadir promised him glory, to be a powerful king in Bebartas, and wealth. Through him, he [[sgardosadir-rebuilds-aebartas|rebuilt Aebartas]], including the library ([[pseudo-bebas]]) and a reconstruction of Hyprocsagir's soul. He thought it was one of the ways to collect the soul. In the end he did have it. But it was only a copy, and it was completely destroyed in the purge. He would need a thousand copies, and even then it would not be as powerful as the real Hyprocsagir with his own soul.
+- He infiltrated the dreams of [[azmatir]] ([[dream-infiltration]]) and whispered to him until he couldn't handle it. They negotiated, and Azmatir became his vessel. Azmatir was greedy too: Sgardosadir promised him glory, to be a powerful king in Bebartas, and wealth. He forgot to include aging, so Azmatir died before the project was even 10% finished. So he infiltrated more and more people over 1000 years. Through them, he [[sgardosadir-rebuilds-aebartas|rebuilt Aebartas]], including the library ([[pseudo-bebas]]) and a reconstruction of Hyprocsagir's soul. He thought it was one of the ways to collect the soul. In the end he did have it. But it was only a copy, and it was completely destroyed in the purge. He would need a thousand copies, and even then it would not be as powerful as the real Hyprocsagir with his own soul.
 - This alerted the [[order-of-this-world|rules of the world]]. They caught on. They [[sgardosadir-falls-asleep|put him into a dream]] and purged the area. So now he has to work in the shadows.
 
 ## His plan
-- He is in a dream, so he could access the library whenever. But he has no physical presence. The fog, [[nithesa]], is his way to get physical presence.
-- He makes the fog appear in place after place to find the [[entrance-to-the-dream|entrance to the dream]].
-- Present day: he has almost found the entrance, but an [[unknown-force]] guards it.
+- He is lucid in his dream: he is aware, and he thinks and plans.
+- He could use a vessel (like he did with [[azmatir]]), but he needs a physical body. After the purge, [[sgardosadir-old-body|his old body]] is "yet to be seen".
+- So he uses the fog to spawn [[anomalies]] from the dreams. The anomalies are the [[aebartasians]].
+- He can't reach the library yet. The [[aebartasians]] block the way, and to take the soul he must be there physically. He can't read anything in it either. He has no physical presence. The fog, [[nithesa]], is his way to get physical presence.
+- The [[entrance-to-the-dream|entrance]] is known, but fog covers it, and an [[unknown-force]] guards it.
+- In the dream, the library is sealed within Aebartas. It is not a big structure in the middle, so he doesn't know where it is yet. Present day: he seems to be close, since it influenced the real world.
+
+## Why he fights the Aebartasians
+Inside his dream, he fights and "kills" the [[aebartasians]]. Reasons:
+- to pursue answers from them,
+- to take revenge for his creator, Hyprocsagir,
+- and mainly, to get to the library quicker. The cast people are his only obstacles.
+
+He can fight in the dream. But to take the soul, he needs to be there physically. That is why he still needs the [[entrance-to-the-dream|entrance]], and his [[sgardosadir-old-body|old body]].
+
+The fights leak into the real world as fog. When the player clears the fog, it helps him. In the end, all the player has done helped Sgardosadir.
+
+## Why he uses the fog
+1. It blocks people from travelling.
+2. It hinders the daily lives of people passing by.
+3. It covers up his attempts to infiltrate the sealed entrance, so no one knows what happened.
+4. The other main reason: to find his old body back.
 
 ## Ideas (not decided yet)
 - Your idea: when Hyprocsagir is revived, instead of cherishing it, he kills Sgardosadir. "For another time." (Q-020)
@@ -48,4 +71,3 @@ Sgardosadir will use himself as the host for the new Hyprocsagir. When that happ
 ## Open
 - Does Hyprocsagir want to come back? (Q-020)
 - What happens if he wakes up? (Q-061)
-- How does he make the fog appear while he is asleep?

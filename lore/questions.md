@@ -9,45 +9,49 @@ How this file works:
 
 ## Next up
 
-### Q-069 · Ancient history
-About: humanity, aebartasians, guspov-war
-Q: Old canon says "all of humanity" rebelled in the Guspov War. Now the Aebartasians were the only nation that did NOT rebel. So: all humans except Aebartas rebelled? Should I change "all of humanity" to that?
+### Q-095 · Ancient history
+About: dream-infiltration, sgardosadir-rebuilds-aebartas
+Q: Over 1000 years Sgardosadir infiltrated many people. Who were they? Did they all hear the voices? Is there any story or record of "the voices" in Bebartas today?
 
-### Q-070 · Villains and the big secret
-About: entrance-to-the-dream, unknown-force
-Q: After the purge the entrance was revealed, "not physically but an unknown force". Does that mean the entrance itself IS the unknown force (not a door or place)? Or is it a place that an unknown force guards?
+### Q-096 · Villains and the big secret
+About: dream-infiltration, sgardosadir, main-character
+Q: Can Sgardosadir still infiltrate dreams today, from inside his own dream? Could he whisper to Caelum, or does Caelum's "unknown" origin protect him?
 
-### Q-072 · Villains and the big secret
-About: entrance-to-the-dream, sgardosadir
-Q: The entrance was revealed after the purge, but Sgardosadir has only "almost found" it. Revealed to whom? Why can't he just use it?
+### Q-097 · The main character
+About: main-character
+Q: Caelum sounds like caecus ("blind") and comes from caelare ("to hide"). Is that on purpose, for example Caelum is "blind" to the truth that he is helping Sgardosadir?
 
-### Q-071 · Geography and regions
-About: aebartasians, bebartas, hyprocsagir
-Q: "Bebartas is not his domain". Hyprocsagir watches over Roeirmith, so whose domain was Bebartas/Aebartas? The Aebartasians' own? Another god's?
+### Q-088 · Villains and the big secret
+About: sgardosadir, aebartasians
+Q: Sgardosadir fights the Aebartasians "to pursue answers". What answers does he want from them? For example: where his old body is, where the entrance is, or what Vertarin knew?
 
-### Q-073 · Religion and myths
-About: library-of-bebas, sgardosadir, main-character
-Q: The library writes every single thing in history, even now. Can Sgardosadir read it from his dream? Will it write about the main character too?
+### Q-089 · Story structure and ending
+About: sgardosadir, aebartasians, nithesa
+Q: How many Aebartasians are still left in the dream when the game starts? What happens when the last one dies: does the fog end, and does Sgardosadir reach the library?
+
+### Q-090 · Story structure and ending
+About: main-character, sgardosadir
+Q: When and how does the player learn that clearing the fog helped Sgardosadir? Who or what tells them (a book, an Aebartasian, Sgardosadir himself)?
+
+### Q-087 · Villains and the big secret
+About: sgardosadir, aebartas, library-of-bebas
+Q: Sgardosadir can reach the Aebartasians in the dream, but he cannot reach the library, which was also in Aebartas. Why? (Old canon also says the shades cannot even view Aebartas.) Are they in different dreams?
 
 ### Q-074 · Religion and myths
 About: order-of-this-world, library-of-bebas
 Q: The library records everything, but has no info on the order of this world. Why? Is the order older than history, or hidden on purpose?
 
+### Q-079 · Gods and shades
+About: the-gods, hyprocsagir, aebartas
+Q: Hyprocsagir watches over the whole world, but Aebartas was "not his domain". Did gods have their own domains (lands)? Or does it mean only that no god was placed in Aebartas, so he did not watch it closely?
+
 ### Q-077 · Ancient history
 About: vertarin, hyprocsagir, aebartasians
 Q: Vertarin and Hyprocsagir had a "great relationship". How did it start? What did each side get from it?
 
-### Q-078 · Ancient history
-About: azmatir, sgardosadir-falls-asleep
-Q: What happened to Azmatir after the purge? Did he die, or is he trapped somewhere?
-
 ### Q-076 · Villains and the big secret
 About: sgardosadir, pseudo-bebas
 Q: Does Sgardosadir know that one copied soul is not enough (he would need a thousand)? Is that why he now goes for the real soul?
-
-### Q-075 · Monsters and anomalies
-About: aebartasians, aebartas
-Q: (Your unfinished thought) Do the wiped-out Aebartasians appear as entities in the dream? What are they like?
 
 ### Q-065 · Villains and the big secret
 About: curse-on-the-shades, the-five-shades
@@ -56,10 +60,6 @@ Q: The shades can only influence people. In present-day Bebartas, are there peop
 ### Q-067 · Daily life and culture
 About: bebartas, sgardosadir-falls-asleep
 Q: Did people live in the rebuilt Aebartas? What did the purge do to them? Who lives in Bebartas now?
-
-### Q-064 · The fog
-About: nithesa, sgardosadir, anomalies
-Q: The fog gives Sgardosadir physical presence. What can he do through the fog? See, hear, touch, fight? Are the anomalies part of that presence?
 
 ### Q-056 · Villains and the big secret
 About: pseudo-bebas
@@ -137,21 +137,9 @@ Q: As a soul in the library, does Hyprocsagir still watch over Roeirmith? Can he
 About: unknown-force, main-character, entrance-to-the-dream
 Q: What is the unknown force guarding the entrance? Is it connected to the main character's origin?
 
-### Q-008 · Monsters and anomalies
-About: anomalies, sgardosadir
-Q: What are the anomalies? Are they Sgardosadir's searchers, or creatures changed by the fog?
-
 ### Q-009 · The fog
 About: nithesa
 Q: After the fog is pushed back, can it come back to the same place?
-
-### Q-010 · The fog
-About: nithesa, sgardosadir
-Q: Why does the fog appear in some places and not others?
-
-### Q-011 · The fog
-About: nithesa, sgardosadir, sgardosadir-falls-asleep
-Q: Sgardosadir is asleep, but he makes the fog appear. How does he do this while asleep? Does he use helpers, dreams, or something else?
 
 ### Q-012 · Magic and swords
 About: sword-magic
@@ -164,10 +152,6 @@ Q: Why is Bebartas the most important city? And is Bebartas one big city, or a r
 ### Q-014 · Names and spelling
 About: library-of-bebas
 Q: Final spelling: "Bebas" or something else? (You have also written "babes library".) Also: you once wrote "Sgardoasir". Is that a typo for "Sgardosadir"?
-
-### Q-015 · The main character
-About: main-character
-Q: Does the main character have a name? What does he know about the world when the game starts?
 
 ### Q-016 · The main character
 About: main-character, bebartas
@@ -186,6 +170,160 @@ About: bebartas, nithesa
 Q: How do normal people in Bebartas live with the fog? Do they know about Sgardosadir, the shades or the library?
 
 ## Answered
+
+### Q-072 · Villains and the big secret
+About: entrance-to-the-dream, sgardosadir
+Q: The entrance was revealed after the purge, but Sgardosadir has only "almost found" it. Revealed to whom? Why can't he just use it?
+Answer: The entrance is known, but fog covers it. In the dream, the library is sealed within Aebartas (not a big structure in the middle), so Sgardosadir doesn't know where the library is yet. He seems close, since it influenced the real world. (Replaces "he has almost found the entrance".)
+Date: 2026-12-07
+Updated: entrance-to-the-dream.md, sgardosadir.md, the-search-for-the-entrance.md, library-of-bebas.md
+
+### Q-093 · Villains and the big secret
+About: sgardosadir, tower-of-bebas, azmatir
+Q: How did Sgardosadir know where the Tower of Bebas was? Was it through Azmatir's dream of the tower (Azmatir dreamed of it near the ruins of Aebartas)?
+Answer: After the first dream infiltration, Azmatir heard voices (Sgardosadir), a side effect. Sgardosadir whispered until Azmatir couldn't handle it; they negotiated: vessel + access to his dreams whenever, to learn how to recreate Aebartas; in exchange Azmatir is the only ruler of new Aebartas/Bebartas. Sgardosadir forgot aging; Azmatir died before 10% was done. Then he infiltrated more and more people over 1000 years until the city (and Pseudo Bebas) was 100% replicated. Then the purge.
+Date: 2026-12-07
+Updated: azmatir.md, sgardosadir-rebuilds-aebartas.md, sgardosadir.md, dream-infiltration.md (new)
+
+### Q-078 · Ancient history
+About: azmatir, sgardosadir-falls-asleep
+Q: What happened to Azmatir after the purge? Did he die, or is he trapped somewhere?
+Answer: He died of old age before the rebuild was even 10% finished (Sgardosadir forgot to include aging). See Q-093.
+Date: 2026-12-07
+Updated: azmatir.md
+
+### Q-091 · Monsters and anomalies
+About: anomalies, aebartasians, sgardosadir
+Q: Are the Aebartasians (anomalies) in pain? Do they know that Sgardosadir is using them?
+Answer: Yes. That's why they fight back, which corrupts their real-world rendition. Corruption comes from time, and also from hate and other bad traits.
+Date: 2026-12-07
+Updated: anomalies.md, nithesa.md
+
+### Q-094 · Monsters and anomalies
+About: anomalies, main-character
+Q: The anomalies remember who they were. Can the main character hear or understand them (names, crying, words)? Does he ever notice they were human?
+Answer: Yes, but through lore. Like hilichurls in Genshin Impact, but much stronger.
+Date: 2026-12-07
+Updated: anomalies.md, design/fog-clearing.md
+
+### Q-015 · The main character
+About: main-character
+Q: Does the main character have a name? What does he know about the world when the game starts?
+Answer: His name is Caelum (KAY-lum or SEE-lum, short: Cael). Latin for "sky"/"heavens"; also from caelare ("to engrave/hide"), sounds like caecus ("blind"); same phonetic aesthetic as Aether. Backstory: another time.
+Date: 2026-12-07
+Updated: main-character.md
+
+### Q-070 · Villains and the big secret
+About: entrance-to-the-dream, unknown-force
+Q: After the purge the entrance was revealed, "not physically but an unknown force". Does that mean the entrance itself IS the unknown force (not a door or place)? Or is it a place that an unknown force guards?
+Answer: A place that surfaced after the purge, with a dome-like barrier guarding it. The barrier IS the unknown force: an invisible, dome-shaped force that repels the fog. The player can see it in the real world.
+Date: 2026-12-06
+Updated: entrance-to-the-dream.md, unknown-force.md
+
+### Q-073 · Religion and myths
+About: library-of-bebas, sgardosadir, main-character
+Q: The library writes every single thing in history, even now. Can Sgardosadir read it from his dream? Will it write about the main character too?
+Answer: Yes, the library will also write about the main character and Sgardosadir. Sgardosadir can't reach the library yet: the Aebartasians block the way, and to take the soul he must be there physically. So he can't read anything in it. (Replaces old "he could access the library whenever".)
+Date: 2026-12-06
+Updated: library-of-bebas.md, main-character.md, sgardosadir.md, sgardosadir-falls-asleep.md
+
+### Q-082 · Monsters and anomalies
+About: anomalies, aebartasians
+Q: Do the anomalies remember who they were? Do they keep pieces of their human life, like saying names, crying, or repeating daily habits (selling, cooking, praying)?
+Answer: Yes. They remember who they were and keep pieces of their human life.
+Date: 2026-12-06
+Updated: anomalies.md
+
+### Q-084 · Monsters and anomalies
+About: anomalies, aebartasians
+Q: How human do the anomalies still look? Do they change the longer they are out of the dream?
+Answer: In the dream, very human. In reality, if a fogged area hasn't been cleared, they become more and more hostile, mutated and weirdly shaped.
+Date: 2026-12-06
+Updated: anomalies.md, nithesa.md, design/fog-clearing.md
+
+### Q-085 · Monsters and anomalies
+About: anomalies, vertarin, aebartasians
+Q: Is Vertarin (the old king) among the anomalies? And are the Aebartasians in pain? Do they know Sgardosadir is using them?
+Answer: Yes, Vertarin is among them. He is the superboss that Sgardosadir and the player face together. The player feels someone is helping, but doesn't know who. (Pain / do they know: Q-091.)
+Date: 2026-12-06
+Updated: vertarin.md, anomalies.md, main-character.md, design/vertarin-superboss.md (new)
+
+### Q-086 · Daily life and culture
+About: anomalies, bebartas
+Q: Do the people of Bebartas know that the monsters in the fog are humans?
+Answer: Not at all. Aebartas and Bebartas are completely unrelated in culture and folklore.
+Date: 2026-12-06
+Updated: bebartas.md, aebartasians.md, anomalies.md
+
+### Q-010 · The fog
+About: nithesa, sgardosadir
+Q: Why does the fog appear in some places and not others?
+Answer: Claude's ideas 1 + 2, combined. The dream of Aebartas lies on top of the real land; fog appears where Aebartas had streets and houses (anomalies appear where they used to live). He spreads it thin and "random" to hide from the order of this world.
+Date: 2026-12-06
+Updated: nithesa.md
+
+### Q-011 · The fog
+About: nithesa, sgardosadir, sgardosadir-falls-asleep
+Q: Sgardosadir is asleep, but he makes the fog appear. How does he do this while asleep? Does he use helpers, dreams, or something else?
+Answer: He is lucid. In his dream he fights and "kills" the Aebartasians. He chooses where to fight, and the fight leaks into the real world as fog. Harder enemies in the dream = more corrupt fog and mutated/overpowered anomalies. Killing anomalies in the real world helps him. So clearing the fog helps Sgardosadir. He fights them for answers, revenge for Hyprocsagir, and mainly to reach the library quicker (they are his only obstacles). He needs the entrance because to take the soul he must be there physically.
+Date: 2026-12-06
+Updated: nithesa.md, sgardosadir.md, anomalies.md, aebartasians.md, entrance-to-the-dream.md, main-character.md, design/fog-clearing.md (new)
+
+### Q-064 · The fog
+About: nithesa, sgardosadir, anomalies
+Q: The fog gives Sgardosadir physical presence. What can he do through the fog? See, hear, touch, fight? Are the anomalies part of that presence?
+Answer: The fog corresponds to what he does in the dream (his fights with the Aebartasians). See Q-011. (See, hear, touch: not decided.)
+Date: 2026-12-06
+Updated: nithesa.md
+
+### Q-083 · Monsters and anomalies
+About: anomalies, aebartasians, main-character
+Q: When the main character kills an anomaly, what happens to that Aebartasian? Dies for good, goes back to the dream, or is set free?
+Answer: They die in the dream too. They will be long gone.
+Date: 2026-12-06
+Updated: anomalies.md, aebartasians.md
+
+### Q-080 · The fog
+About: sgardosadir, sgardosadir-falls-asleep, nithesa
+Q: Is Sgardosadir aware inside his dream (like a lucid dream, he thinks and plans)? Or is he truly asleep, and the fog comes out of him like a nightmare?
+Answer: He is lucid in his dreams.
+Date: 2026-12-06
+Updated: sgardosadir.md, nithesa.md
+
+### Q-081 · The fog
+About: nithesa, sgardosadir, curse-on-the-shades
+Q: Does the fog come from Sgardosadir directly? Or does he make it through something else, like people he influences (shades can only influence people), a new vessel like Azmatir, or an object?
+Answer: He could use a vessel (like Azmatir), but he needs a physical body. After the purge his body is "yet to be seen". So he uses the fog to spawn anomalies from the dreams. The anomalies are the Aebartasians. Reasons for the fog: block travel, hinder daily life, cover up his attempts on the sealed entrance, and mainly to find his old body (he thinks it is recorded in the library).
+Date: 2026-12-06
+Updated: sgardosadir.md, nithesa.md, anomalies.md, aebartasians.md, sgardosadir-old-body.md (new)
+
+### Q-075 · Monsters and anomalies
+About: aebartasians, aebartas
+Q: (Your unfinished thought) Do the wiped-out Aebartasians appear as entities in the dream? What are they like?
+Answer: Yes. The anomalies are the very humans from that dream: the Aebartasians. (See Q-081.)
+Date: 2026-12-06
+Updated: anomalies.md, aebartasians.md
+
+### Q-008 · Monsters and anomalies
+About: anomalies, sgardosadir
+Q: What are the anomalies? Are they Sgardosadir's searchers, or creatures changed by the fog?
+Answer: The anomalies are the Aebartasians, spawned from the dreams by Sgardosadir through the fog. (See Q-081.)
+Date: 2026-12-06
+Updated: anomalies.md
+
+### Q-069 · Ancient history
+About: humanity, aebartasians, guspov-war
+Q: Old canon says "all of humanity" rebelled in the Guspov War. Now the Aebartasians were the only nation that did NOT rebel. So: all humans except Aebartas rebelled? Should I change "all of humanity" to that?
+Answer: All of humanity rebelled, except the Aebartasians.
+Date: 2026-12-06
+Updated: humanity.md, guspov-war.md, the-gods.md, aebartasians.md
+
+### Q-071 · Geography and regions
+About: aebartasians, bebartas, hyprocsagir
+Q: "Bebartas is not his domain". Hyprocsagir watches over Roeirmith, so whose domain was Bebartas/Aebartas? The Aebartasians' own? Another god's?
+Answer: Roeirmith is the entire world, and Hyprocsagir watches over it. Aebartas and Bebartas had no designated god, only a king: Vertarin (Aebartas) and Azmatir (Bebartas).
+Date: 2026-12-06
+Updated: roeirmith.md, aebartas.md, aebartasians.md, bebartas.md, azmatir.md
 
 ### Q-063 · Villains and the big secret
 About: pseudo-bebas, sgardosadir-falls-asleep, hyprocsagir
@@ -398,6 +536,12 @@ Date: 2026-12-06
 Updated: library-of-bebas.md, library-cast-into-dream.md, sgardosadir.md, the-five-shades.md, hyprocsagir-splits.md
 
 ## Parked
+
+### Q-092 · Story structure and ending
+About: vertarin, sgardosadir, main-character
+Q: Where is the Vertarin superboss fight: in the real world (as an anomaly) or in the dream? And how does Sgardosadir help the player without being seen?
+Parked: 2026-12-07
+Note: "skip this for now".
 
 ### Q-040 · Ancient history
 About: humanity, hyprocsagir, guspov-war

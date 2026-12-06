@@ -5,8 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { marked } from 'marked';
-import { ENTITY_TYPES, STATUSES } from '../src/types.ts';
-import type { Entity, EntityType, LoreData, LoreLink, Question, Session, Status } from '../src/types.ts';
+import { DESIGN_STATUSES, ENTITY_TYPES, STATUSES } from '../src/types.ts';
+import type { DesignNote, DesignStatus, Entity, EntityType, LoreData, LoreLink, Question, Session, Status } from '../src/types.ts';
 
 const FRONTMATTER = /^﻿?---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
@@ -171,6 +171,48 @@ function parseQuestions(file: string, warnings: string[]): LoreData['questions']
   return out;
 }
 
+/** Game design notes in lore/design/<slug>.md (optional folder). */
+function loadDesign(dir: string, entities: Entity[], warnings: string[]): DesignNote[] {
+  if (!fs.existsSync(dir)) return [];
+  const names = new Map(entities.map((e) => [e.slug, e.name]));
+  const notes: DesignNote[] = [];
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort()) {
+    const where = `design/${file}`;
+    const warn = (m: string) => warnings.push(m);
+    const m = FRONTMATTER.exec(fs.readFileSync(path.join(dir, file), 'utf8'));
+    if (!m) {
+      warn(`${where}: no YAML frontmatter (must start with ---)`);
+      continue;
+    }
+    let fm: Record<string, unknown>;
+    try {
+      fm = (parseYaml(m[1]) ?? {}) as Record<string, unknown>;
+    } catch (e) {
+      warn(`${where}: YAML error: ${(e as Error).message.split('\n')[0]}`);
+      continue;
+    }
+    const title = asString(fm.title);
+    if (!title) warn(`${where}: missing "title"`);
+    let status = (asString(fm.status).toLowerCase() || 'idea') as DesignStatus;
+    if (!DESIGN_STATUSES.includes(status)) {
+      warn(`${where}: unknown status "${fm.status}" (use decided or idea)`);
+      status = 'idea';
+    }
+    const about = Array.isArray(fm.about) ? fm.about.map(asString).filter(Boolean) : [];
+    for (const a of about) if (!names.has(a)) warn(`${where}: "about" has unknown entity "${a}"`);
+    notes.push({
+      slug: file.replace(/\.md$/, ''),
+      title: title || file,
+      status,
+      date: asString(fm.date),
+      summary: asString(fm.summary),
+      about,
+      html: renderBody(m[2], names, warn, where),
+    });
+  }
+  return notes;
+}
+
 function loadSessions(dir: string): Session[] {
   if (!fs.existsSync(dir)) return [];
   return fs
@@ -200,6 +242,7 @@ export function loadLore(loreDir: string): LoreData {
   return {
     entities,
     questions,
+    design: loadDesign(path.join(loreDir, 'design'), entities, warnings),
     sessions: loadSessions(path.join(loreDir, 'sessions')),
     warnings,
     builtAt: new Date().toISOString(),

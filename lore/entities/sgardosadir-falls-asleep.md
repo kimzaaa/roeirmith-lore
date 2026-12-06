@@ -21,8 +21,8 @@ After the purge, the only entrance to Aebartas was revealed: [[entrance-to-the-d
 
 So now he has to work in the shadows.
 
-- **Bad news:** he is in a dream, so he could access the library whenever.
-- **Good news:** you should have physical presence. That is why the fog is a thing. The fog ([[nithesa]]) is his way to get physical presence.
+- He can't reach the library yet. The [[aebartasians]] block the way, and to take the soul he must be there physically.
+- He has no physical presence. That is why the fog is a thing. The fog ([[nithesa]]) is his way to get physical presence.
 
 ## Open
 - What happens if he wakes up? (Q-061)

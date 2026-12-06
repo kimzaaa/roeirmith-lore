@@ -887,3 +887,62 @@ a.tag:hover {
     max-width: none;
   }
 }
+
+/* ---------- Design notes ---------- */
+.design-note {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.design-note summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.design-note summary::-webkit-details-marker {
+  display: none;
+}
+
+.design-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.design-head h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #e6ecf2;
+}
+
+.design-status {
+  font-size: 0.75rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.design-decided {
+  color: #8cc97a;
+  border-color: #8cc97a66;
+}
+
+.design-idea {
+  color: #e3c16f;
+  border-color: #e3c16f66;
+}
+
+.design-summary {
+  margin: 0.5rem 0 0;
+  color: #d3dbe4;
+}
+
+.design-note .tags {
+  margin: 0.75rem 0 0.25rem;
+}

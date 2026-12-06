@@ -13,7 +13,7 @@ After [[hyprocsagir]] put his soul in the library, Aebartas as a whole was [[lib
 
 Imagine a terrain with a city. Then it turned into nothing. Some ruins persist, but it is just grass fields.
 
-Its people were the [[aebartasians]], and their old king was [[vertarin]]. When Aebartas was cast into a dream, the entire nation, including its people, was wiped out.
+Its people were the [[aebartasians]], and their old king was [[vertarin]]. Aebartas had no designated god, only a king. When Aebartas was cast into a dream, the entire nation, including its people, was wiped out.
 
 Aebartas CANNOT even be viewed by the shades. It can only be seen via dreams.
 

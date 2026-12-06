@@ -9,7 +9,7 @@ links:
 ---
 There is more than one god. [[hyprocsagir]] is one of them.
 
-In the [[guspov-war]], all of [[humanity]] rebelled against the gods.
+In the [[guspov-war]], all of [[humanity]] (except the [[aebartasians]]) rebelled against the gods.
 
 In the Guspov War there were multiple gods. The others are lost to time. (More gods might be added later, if other characters become relevant.)
 

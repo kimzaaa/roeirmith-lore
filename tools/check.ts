@@ -7,7 +7,7 @@ import { loadLore } from './lore.ts';
 const data = loadLore(path.resolve(import.meta.dirname, '..', 'lore'));
 const q = data.questions;
 console.log(
-  `Entities: ${data.entities.length} | Questions: ${q.next.length} next, ${q.answered.length} answered, ${q.parked.length} parked`,
+  `Entities: ${data.entities.length} | Design notes: ${data.design.length} | Questions: ${q.next.length} next, ${q.answered.length} answered, ${q.parked.length} parked`,
 );
 if (data.warnings.length) {
   console.log(`\n${data.warnings.length} problem(s):`);

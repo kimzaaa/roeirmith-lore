@@ -46,6 +46,20 @@ export interface Question {
   note?: string;
 }
 
+export const DESIGN_STATUSES = ['decided', 'idea'] as const;
+export type DesignStatus = (typeof DESIGN_STATUSES)[number];
+
+/** A game design note: why a feature exists, in lore and in game terms. */
+export interface DesignNote {
+  slug: string;
+  title: string;
+  status: DesignStatus;
+  date: string;
+  summary: string;
+  about: string[];
+  html: string;
+}
+
 export interface Session {
   date: string;
   title: string;
@@ -54,6 +68,7 @@ export interface Session {
 export interface LoreData {
   entities: Entity[];
   questions: { next: Question[]; answered: Question[]; parked: Question[] };
+  design: DesignNote[];
   sessions: Session[];
   warnings: string[];
   builtAt: string;

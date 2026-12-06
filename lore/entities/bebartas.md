@@ -20,9 +20,13 @@ Bebartas has 2 big phases: before the [[guspov-war]], and after it.
 1. **The first phase** is [[aebartas]]. It included the [[library-of-bebas]]. After [[hyprocsagir]] put his soul in the library, Aebartas as a whole was [[library-cast-into-dream|cast into a dream]].
 2. **The second phase** is current Bebartas: the land where [[sgardosadir]] rebuilt Aebartas through [[azmatir]]. It was [[sgardosadir-falls-asleep|purged]] by the order of this world. (More details later.)
 
+Bebartas and Aebartas had no designated god. Each had only a king: [[vertarin]] in Aebartas, and [[azmatir]] in Bebartas.
+
 The land here was discovered by [[azmatir]]. At that time, [[sgardosadir]] was still a physical being.
 
 (Fun detail: Aebartas → Bebartas, A → B.)
+
+Aebartas and Bebartas are completely unrelated in culture and folklore. The people of Bebartas don't know that the monsters in the fog ([[anomalies]]) are humans.
 
 ## Open
 - Why is Bebartas the most important city?

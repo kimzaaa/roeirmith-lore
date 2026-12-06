@@ -20,6 +20,7 @@ The user uses Claude Code as their **lore interviewer and lore partner**. Claude
 
 ## Where everything is
 - `lore/entities/<slug>.md` — one file per entity (god, shade, place, event, faction, item, concept, character).
+- `lore/design/<slug>.md` — game design notes: why a feature exists (lore reason + player reason). Shown in the "Design" tab.
 - `lore/questions.md` — the question queue: "Next up", "Answered", "Parked".
 - `lore/sessions/YYYY-MM-DD.md` — a short log for each session day.
 - `lore/sessions/publishes.md` — a list of every publish to GitHub Pages (date, commit).
@@ -60,6 +61,18 @@ Rules for statuses:
 - Put the link on the entity where the sentence reads naturally ("Sgardosadir → searching for → entrance"). Don't add the same link in both directions. The website shows backlinks by itself.
 - If something is a quoted word from the user (like "city" or "unknown"), keep the quotes.
 - YAML: if a value starts with a quote mark, wrap the whole value in single quotes.
+
+## Design note format (`lore/design/<slug>.md`)
+When the user decides why a game feature exists (or how it should feel), save it as a design note:
+
+    ---
+    title: Fog clearing
+    status: decided        # decided | idea
+    date: 2026-12-06
+    summary: One line.
+    about: [nithesa, anomalies]   # entity slugs
+    ---
+    Markdown. [[slug]] links work. Put Claude's suggestions under "## Ideas (not decided yet)".
 
 ## Question format (`lore/questions.md`)
 
