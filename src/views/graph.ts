@@ -5,7 +5,22 @@ import { ENTITY_TYPES, STATUSES } from '../types';
 import type { EntityType } from '../types';
 import { esc, TYPE_COLORS, TYPE_LABELS } from '../theme';
 
-const POS_KEY = 'lore-graph-positions';
+// v2: bumped when the layout spacing changed, so old (cramped) saved positions are dropped once.
+const POS_KEY = 'lore-graph-positions-v2';
+
+// Shared spacing for the web. Bigger numbers = more room between nodes.
+const SPACING = {
+  name: 'cose',
+  nodeDimensionsIncludeLabels: true,
+  nodeRepulsion: () => 1_500_000,
+  nodeOverlap: 80,
+  idealEdgeLength: () => 220,
+  edgeElasticity: () => 100,
+  componentSpacing: 300,
+  nestingFactor: 1.2,
+  gravity: 0.08,
+  numIter: 4000,
+};
 const VIEWPORT_KEY = 'lore-graph-viewport';
 const HIDDEN_KEY = 'lore-graph-hidden-types';
 
@@ -151,10 +166,10 @@ export function graphView(root: HTMLElement, ctx: Ctx): ViewInstance {
       fresh.forEach((n) => {
         const anchor = n.neighborhood('node').filter((m) => !!saved[m.id()]);
         const base = anchor.nonempty() ? saved[anchor[0].id()] : { x: 0, y: 0 };
-        n.position({ x: base.x + (Math.random() - 0.5) * 120, y: base.y + (Math.random() - 0.5) * 120 });
+        n.position({ x: base.x + (Math.random() - 0.5) * 300, y: base.y + (Math.random() - 0.5) * 300 });
       });
       known.lock();
-      cy.layout({ name: 'cose', randomize: false, animate: false, fit: false, nodeRepulsion: () => 350000, idealEdgeLength: () => 150 } as cytoscape.LayoutOptions)
+      cy.layout({ ...SPACING, randomize: false, animate: false, fit: false } as cytoscape.LayoutOptions)
         .one('layoutstop', () => {
           known.unlock();
           savePositions();
@@ -167,19 +182,12 @@ export function graphView(root: HTMLElement, ctx: Ctx): ViewInstance {
 
   function runLayout(fit: boolean) {
     cy.layout({
-      name: 'cose',
+      ...SPACING,
       randomize: true,
       animate: !fit,
       animationDuration: 600,
       fit: true,
       padding: 40,
-      nodeRepulsion: () => 350000,
-      nodeOverlap: 40,
-      idealEdgeLength: () => 120,
-      edgeElasticity: () => 120,
-      componentSpacing: 140,
-      gravity: 0.25,
-      numIter: 2500,
     } as cytoscape.LayoutOptions)
       .one('layoutstop', savePositions)
       .run();
