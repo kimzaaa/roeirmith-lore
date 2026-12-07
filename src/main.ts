@@ -1,11 +1,13 @@
 import './style.css';
 import type { Entity, LoreData } from './types';
 import { renderPanel } from './panel';
+import { esc } from './theme';
 import { graphView } from './views/graph';
 import { timelineView } from './views/timeline';
 import { codexView } from './views/codex';
 import { questionsView } from './views/questions';
 import { designView } from './views/design';
+import { progressBar, progressView } from './views/progress';
 
 export interface Backlink {
   from: Entity;
@@ -25,16 +27,27 @@ export interface ViewInstance {
   destroy?(): void;
 }
 
-type ViewName = 'web' | 'timeline' | 'codex' | 'questions' | 'design';
+type ViewName = 'web' | 'timeline' | 'codex' | 'questions' | 'design' | 'progress';
 const VIEWS: Record<ViewName, (root: HTMLElement, ctx: Ctx) => ViewInstance> = {
   web: graphView,
   timeline: timelineView,
   codex: codexView,
   questions: questionsView,
   design: designView,
+  progress: progressView,
 };
 
 const viewEl = document.getElementById('view')!;
+const topProgressEl = document.getElementById('top-progress') as HTMLAnchorElement;
+
+/** Small bar in the top bar: the first goal in lore/progress.md. */
+function renderTopProgress(data: LoreData) {
+  const g = data.progress?.[0];
+  topProgressEl.hidden = !g;
+  if (!g) return;
+  topProgressEl.title = `${g.title}: ${g.percent}% (${g.done}/${g.total} items done)`;
+  topProgressEl.innerHTML = `<span class="tp-label">${esc(g.title.replace(/^Ready to /i, ''))}</span>${progressBar(g.percent)}<span class="tp-pct">${g.percent}%</span>`;
+}
 const panelEl = document.getElementById('panel')!;
 const toastEl = document.getElementById('toast')!;
 
@@ -114,6 +127,7 @@ function toast(msg: string) {
 async function refresh(initial: boolean) {
   try {
     ctx = buildCtx(await loadData());
+    renderTopProgress(ctx.data);
     route(true);
     if (!initial) toast('Lore updated');
   } catch (err) {

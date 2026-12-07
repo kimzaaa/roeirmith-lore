@@ -6,7 +6,20 @@ import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { marked } from 'marked';
 import { DESIGN_STATUSES, ENTITY_TYPES, STATUSES } from '../src/types.ts';
-import type { DesignNote, DesignStatus, Entity, EntityType, LoreData, LoreLink, Question, Session, Status } from '../src/types.ts';
+import type {
+  DesignNote,
+  DesignStatus,
+  Entity,
+  EntityType,
+  LoreData,
+  LoreLink,
+  ProgressGoal,
+  ProgressItem,
+  ProgressSection,
+  Question,
+  Session,
+  Status,
+} from '../src/types.ts';
 
 const FRONTMATTER = /^﻿?---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
@@ -213,6 +226,85 @@ function loadDesign(dir: string, entities: Entity[], warnings: string[]): Design
   return notes;
 }
 
+/** Goals and checklists in lore/progress.md (optional file). */
+function loadProgress(file: string, questions: LoreData['questions'], warnings: string[]): ProgressGoal[] {
+  if (!fs.existsSync(file)) return [];
+  const status = new Map<string, 'answered' | 'parked' | 'next'>();
+  for (const q of questions.next) status.set(q.id, 'next');
+  for (const q of questions.parked) status.set(q.id, 'parked');
+  for (const q of questions.answered) status.set(q.id, 'answered');
+
+  const pct = (items: ProgressItem[]) =>
+    items.length ? Math.round((100 * items.reduce((s, i) => s + i.value, 0)) / items.length) : 0;
+
+  const goals: ProgressGoal[] = [];
+  let goal: ProgressGoal | null = null;
+  let section: ProgressSection | null = null;
+  const lines = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n').split('\n');
+  for (const line of lines) {
+    const g = /^## Goal:\s*(.+)$/.exec(line);
+    if (g) {
+      goal = { title: g[1].trim(), intro: '', sections: [], percent: 0, done: 0, total: 0 };
+      section = null;
+      goals.push(goal);
+      continue;
+    }
+    if (/^## /.test(line)) {
+      goal = null; // a non-goal section (like notes) ends the current goal
+      continue;
+    }
+    if (!goal) continue;
+    const s = /^### (.+)$/.exec(line);
+    if (s) {
+      section = { title: s[1].trim(), items: [], percent: 0 };
+      goal.sections.push(section);
+      continue;
+    }
+    const it = /^\s*- \[( |x|X)\]\s*(.+)$/.exec(line);
+    if (it) {
+      if (!section) {
+        section = { title: '', items: [], percent: 0 };
+        goal.sections.push(section);
+      }
+      const text = it[2].trim();
+      const qids = [...new Set(text.match(/Q-\d{3,}/g) ?? [])];
+      const answered: string[] = [];
+      const parked: string[] = [];
+      const waiting: string[] = [];
+      for (const id of qids) {
+        const st = status.get(id);
+        if (!st) warnings.push(`progress.md: "${goal.title}" uses unknown question ${id}`);
+        else if (st === 'answered') answered.push(id);
+        else if (st === 'parked') parked.push(id);
+        else waiting.push(id);
+      }
+      const checked = it[1] !== ' ';
+      const value = checked ? 1 : qids.length ? answered.length / qids.length : 0;
+      section.items.push({
+        text,
+        qids,
+        checked,
+        value,
+        state: value >= 1 ? 'done' : value > 0 ? 'partial' : 'todo',
+        answered,
+        parked,
+        waiting,
+      });
+      continue;
+    }
+    if (!section && line.trim() && !goal.intro) goal.intro = line.trim();
+  }
+
+  for (const gl of goals) {
+    for (const sec of gl.sections) sec.percent = pct(sec.items);
+    const all = gl.sections.flatMap((sec) => sec.items);
+    gl.percent = pct(all);
+    gl.total = all.length;
+    gl.done = all.filter((i) => i.state === 'done').length;
+  }
+  return goals;
+}
+
 function loadSessions(dir: string): Session[] {
   if (!fs.existsSync(dir)) return [];
   return fs
@@ -243,6 +335,7 @@ export function loadLore(loreDir: string): LoreData {
     entities,
     questions,
     design: loadDesign(path.join(loreDir, 'design'), entities, warnings),
+    progress: loadProgress(path.join(loreDir, 'progress.md'), questions, warnings),
     sessions: loadSessions(path.join(loreDir, 'sessions')),
     warnings,
     builtAt: new Date().toISOString(),

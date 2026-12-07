@@ -46,16 +46,18 @@ Sgardosadir will use himself as the host for the new Hyprocsagir. When that happ
 - He could use a vessel (like he did with [[azmatir]]), but he needs a physical body. After the purge, [[sgardosadir-old-body|his old body]] is "yet to be seen".
 - So he uses the fog to spawn [[anomalies]] from the dreams. The anomalies are the [[aebartasians]].
 - He can't reach the library yet. The [[aebartasians]] block the way, and to take the soul he must be there physically. He can't read anything in it either. He has no physical presence. The fog, [[nithesa]], is his way to get physical presence.
-- The [[entrance-to-the-dream|entrance]] is known, but fog covers it, and an [[unknown-force]] guards it.
+- The player knows where the [[entrance-to-the-dream|entrance]] is, but fog covers it, and an [[unknown-force]] guards it.
 - In the dream, the library is sealed within Aebartas. It is not a big structure in the middle, so he doesn't know where it is yet. Present day: he seems to be close, since it influenced the real world.
 
 ## Why he fights the Aebartasians
 Inside his dream, he fights and "kills" the [[aebartasians]]. Reasons:
-- to pursue answers from them,
+- to pursue answers from them: where his [[sgardosadir-old-body|old body]] is, what [[vertarin]] knew, and what they know about the [[library-of-bebas|library]], since it is far greater than any mind's comprehension,
 - to take revenge for his creator, Hyprocsagir,
 - and mainly, to get to the library quicker. The cast people are his only obstacles.
 
 He can fight in the dream. But to take the soul, he needs to be there physically. That is why he still needs the [[entrance-to-the-dream|entrance]], and his [[sgardosadir-old-body|old body]].
+
+His fights (like with [[vertarin]]) are conducted in a separate domain. See [[the-other-timeline]] (still open).
 
 The fights leak into the real world as fog. When the player clears the fog, it helps him. In the end, all the player has done helped Sgardosadir.
 

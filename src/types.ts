@@ -60,6 +60,38 @@ export interface DesignNote {
   html: string;
 }
 
+export type ProgressState = 'done' | 'partial' | 'todo';
+
+/** One line in lore/progress.md. */
+export interface ProgressItem {
+  text: string;
+  qids: string[];
+  /** Ticked by hand with [x]. */
+  checked: boolean;
+  /** 0..1 — 1 if checked, else the share of its questions that are answered. */
+  value: number;
+  state: ProgressState;
+  answered: string[];
+  parked: string[];
+  waiting: string[];
+}
+
+export interface ProgressSection {
+  title: string;
+  items: ProgressItem[];
+  percent: number;
+}
+
+/** One goal = one progress bar. */
+export interface ProgressGoal {
+  title: string;
+  intro: string;
+  sections: ProgressSection[];
+  percent: number;
+  done: number;
+  total: number;
+}
+
 export interface Session {
   date: string;
   title: string;
@@ -69,6 +101,7 @@ export interface LoreData {
   entities: Entity[];
   questions: { next: Question[]; answered: Question[]; parked: Question[] };
   design: DesignNote[];
+  progress: ProgressGoal[];
   sessions: Session[];
   warnings: string[];
   builtAt: string;

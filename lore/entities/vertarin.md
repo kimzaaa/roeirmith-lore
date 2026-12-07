@@ -27,6 +27,8 @@ Vertarin was the old king of [[aebartas]].
 ## Today: the superboss
 Vertarin is among the [[anomalies]]. He is the superboss that [[sgardosadir]] and the [[main-character|player]] face together. From the player's point of view, it seems someone is helping, but they don't know who.
 
+Sgardosadir's fight with Vertarin will be conducted in a separate domain (see [[the-other-timeline]]).
+
 ## Open
-- Where is the fight: in the real world or in the dream? Why does Sgardosadir help? (Q-092)
+- Where is the fight: in the real world or in the dream? Why does Sgardosadir help? (Q-092, Q-127)
 - What did Hyprocsagir and Aebartas each get from their "great relationship"? (Q-077)

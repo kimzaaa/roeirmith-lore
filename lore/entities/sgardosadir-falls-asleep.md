@@ -17,6 +17,12 @@ After [[sgardosadir-rebuilds-aebartas|Sgardosadir rebuilt Aebartas through Azmat
 
 The purge was like a great reset + a nuclear bomb.
 
+The rebuilt city had people living in it. They all turned into [[anomalies]] in the dream-like state, the same as the [[aebartasians]]. (Both cities were almost identical, so the world classifies them as the same.) The rebuilt city is now all just ruins.
+
+Later, a new Bebartas was built, from the ancestry line that lived after the purge. It was NOT built on the ruins, but at a seaside cliff. It looks completely different (see [[bebartas]]).
+
+When the purge commenced, the library in the dream was cast away again, in the world's attempt to remove it entirely. Now there is no structure of it left. It is still sealed within a dream, so it is double sealed (see [[library-of-bebas]]). Only Vertarin's secret entrance stayed untouched.
+
 After the purge, the only entrance to Aebartas was revealed: [[entrance-to-the-dream|the secret entrance]] that [[vertarin]] made. Not physically, but an unknown force.
 
 So now he has to work in the shadows.

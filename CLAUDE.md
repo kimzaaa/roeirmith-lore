@@ -22,6 +22,7 @@ The user uses Claude Code as their **lore interviewer and lore partner**. Claude
 - `lore/entities/<slug>.md` — one file per entity (god, shade, place, event, faction, item, concept, character).
 - `lore/design/<slug>.md` — game design notes: why a feature exists (lore reason + player reason). Shown in the "Design" tab.
 - `lore/questions.md` — the question queue: "Next up", "Answered", "Parked".
+- `lore/progress.md` — goals with checklists (for example "Ready to design the world map"). Shown in the "Progress" tab and in the top bar. Not canon, a planning list.
 - `lore/sessions/YYYY-MM-DD.md` — a short log for each session day.
 - `lore/sessions/publishes.md` — a list of every publish to GitHub Pages (date, commit).
 - `src/` — the website (Vite + TypeScript + Cytoscape.js).
@@ -91,14 +92,30 @@ When skipped or "later", move it to `## Parked` and add `Parked: <date>` (and `N
 - "Next up" is in priority order. Put new important questions near the top.
 - When a parked question becomes important again, move it back to "Next up".
 
+## Progress format (`lore/progress.md`)
+
+    ## Goal: Ready to design the world map
+    One line about the goal.
+
+    ### Shape of the land
+    - [ ] Is Bebartas one big city, or a region? (Q-013)
+    - [x] Something done by hand
+
+- Each `## Goal:` is one progress bar. The first goal is shown in the top bar.
+- An item fills up by itself when its question IDs are answered (2 questions, 1 answered = half).
+- `[x]` = done by hand. Use it when an item has no question, or the user says it is "enough".
+- When a needed thing has no question yet, add a question and put its ID in the item.
+- The user decides the goals and items. Claude may suggest new items, but tell the user.
+- **When a goal reaches 100%:** give the user an overview of everything they wrote for that goal (short, grouped by section, with the key canon), so they don't forget. The user asked for this for the world map goal (2026-12-07).
+
 ## Interview mode (most important)
 **Trigger phrases:** "let's continue", "continue", "lore", "lore time", "next questions", or the `/lore` slash command.
 
 1. **Start**
    - Make sure the website dev server is running (see "Commands"). Tell the user the URL: http://localhost:5173/
    - Read `lore/questions.md`, the latest file in `lore/sessions/`, and the entity files the next questions are about.
-2. **Remind** the user in 1–2 lines where we stopped last time.
-3. **Ask 3–5 questions** from "Next up". Group them by topic. Number them. Use simple English. Say the question IDs.
+2. **Remind** the user in 1–2 lines where we stopped last time. Also show the progress (run `npm run check`, it prints each goal's %).
+3. **Ask 3–5 questions** from "Next up". Group them by topic. Number them. Use simple English. Say the question IDs. Prefer questions that move the first unfinished goal in `lore/progress.md`, but keep a mix of topics. **Current focus (user, 2026-12-07):** world building for the map, but not rushed and not neglecting the main lore. Each batch ≈ 3 world/map questions + 1–2 main-lore questions.
 4. The user can answer some or all, or say "skip" / "later". Skipped questions go to "Parked".
 5. **After the user answers:**
    - Repeat back in short bullets what you understood.
@@ -110,7 +127,8 @@ When skipped or "later", move it to `## Parked` and add `Parked: <date>` (and `N
    - Move answered questions to "Answered" (short answer, date, updated files).
    - Add **new follow-up questions** to "Next up". Look for gaps, contradictions and connections between entities.
    - Point out interesting connections you notice, but **never make them canon yourself**. Suggestions are `draft` or become questions.
-   - Run `npm run check` and fix any problems it shows.
+   - If an answer covers a progress item that has no question ID, tick it `[x]` in `lore/progress.md`.
+   - Run `npm run check` and fix any problems it shows. Tell the user when a goal's % went up.
 6. **Keep going** with the next batch until the user says stop.
 7. **Stop phrases:** "stop", "stop for today", "that's enough", "bye", "good night", or similar. Also do this if the user is about to close the session. Then:
    - Write or update today's session log `lore/sessions/YYYY-MM-DD.md` (if it already exists, add a new section).

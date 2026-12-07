@@ -14,6 +14,7 @@ links:
 
 - Before he split, [[hyprocsagir]] put [[curse-on-the-shades|a curse on the shades]]: they cannot interfere with the order of this world by any means.
 - When [[sgardosadir]] used [[azmatir]] as a vessel to rebuild [[aebartas]], the rules of the world caught on. They [[sgardosadir-falls-asleep|put Sgardosadir into a dream and purged the entire area]].
+- In the purge it also cast the [[library-of-bebas]] away again, trying to remove it entirely. It did not touch [[vertarin|Vertarin's]] secret [[entrance-to-the-dream|entrance]].
 
 ## Open
 - Why does the library, which records everything, have nothing on it? (Q-074)

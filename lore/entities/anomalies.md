@@ -2,7 +2,7 @@
 name: Anomalies
 type: concept
 status: canon
-summary: The monsters inside the fog. They are the Aebartasians, the humans cast into the dream. Sgardosadir spawns them from the dreams through the fog.
+summary: The monsters inside the fog. They are the Aebartasians (and the purged people of rebuilt Bebartas, whom the world counts as the same). Sgardosadir spawns them from the dreams through the fog.
 links:
   - to: nithesa
     label: killing all of them pushes back
@@ -15,6 +15,8 @@ The fog can be pushed back by killing all the anomalies inside it.
 
 ## What they are
 The anomalies are the very humans from the dream: the [[aebartasians]]. When [[aebartas]] was [[library-cast-into-dream|cast into a dream]] after the Guspov War, its people went with it.
+
+The people of the rebuilt Aebartas (the second phase of [[bebartas]]) are anomalies too. When it was [[sgardosadir-falls-asleep|purged]], they all turned into anomalies in the dream-like state, the same as the Aebartasians. Both cities were almost identical, so the world classifies them as the same.
 
 [[sgardosadir]] needs a physical body, but his old body is "yet to be seen". So he uses the fog to spawn anomalies from the dreams.
 
@@ -40,7 +42,7 @@ Yes, the player can learn it, but through lore. (Like hilichurls in Genshin Impa
 [[vertarin]], the old king, is one of them. He is the superboss. [[sgardosadir]] and the [[main-character|player]] face him together. From the player's point of view, it seems someone is helping, but they don't know who.
 
 ## What people know
-The people of [[bebartas]] don't know at all that the monsters are humans. Aebartas and Bebartas are completely unrelated in culture and folklore.
+The people of current [[bebartas]] don't know at all that the monsters are humans. Aebartas and Bebartas are completely unrelated in culture and folklore.
 
 ## Open
 - Whose hate causes the corruption: their own hate toward Sgardosadir, or something more?

@@ -25,6 +25,11 @@ links:
 
 Then the [[order-of-this-world|rules of the world]] caught on: [[sgardosadir-falls-asleep]].
 
+## Where
+Bebartas was rebuilt on the exact same land where Aebartas was, including the nature around it.
+
+Other structures that weren't originally there are still standing, or eroded by time.
+
 ## Open
 - Who were the other people he infiltrated over the 1000 years? (Q-095)
 - Why could a normal man dream of the Tower of Bebas? (Q-060)

@@ -26,10 +26,14 @@ Nithesa is the fog.
 - The fog corresponds to what Sgardosadir is doing. The harder the enemies in the dream, the more corrupt the fog seems in the real world. That is why some fogs are stronger than others, and some [[anomalies]] seem mutated or overpowered.
 - Killing the anomalies in the real world also helps Sgardosadir clear them out quicker. The Aebartasians die in the dream too. They will be long gone.
 - If a fogged area hasn't been cleared, the anomalies become more and more hostile, mutated and weirdly shaped. The Aebartasians fight back in the dream, and that corrupts their real-world rendition. Corruption comes from time, and also from hate and other bad traits.
-- **So clearing the fog helps Sgardosadir.** The [[main-character|player]] only knows it as a minor inconvenience.
+- **So clearing the fog helps Sgardosadir.** The fog affects the [[main-character|player]] too, but it doesn't take his HP.
 
 ## Where it appears
-- The dream of [[aebartas]] lies on top of the real land. The fog appears where Aebartas used to have streets and houses. An empty plain today was once a part of the city, so the anomalies appear where they used to live.
+- The fog is **all over the island** of [[bebartas]].
+- It does **not** grow out from the middle of the island. It **pops up based on the location of [[aebartas]] in the dream**: where Sgardosadir fights in the dream, the fog appears at that spot in the real world.
+- **The dream simulates the entire region** (the whole island). But only [[aebartas]] was in there, nothing else further than its vicinity.
+- **The eye of the fog:** in each spot where the fog is present, the middle (the "eye") is the most concentrated.
+- (Corrected 2026-12-07: Claude had written "the fog starts at the old city and spreads out". The user clarified in Q-134 that this is wrong.)
 - The [[order-of-this-world|order of this world]] caught Sgardosadir once. If the fog only appeared near the entrance, it would be noticed. So he spreads it thin and "random", so it looks like a natural thing.
 
 ## Why Sgardosadir uses it
@@ -45,9 +49,13 @@ Nithesa is the fog.
 - For the [[main-character]] it is also a place to find loot.
 
 ## Pushing it back
+- After it is cleared, it **can come back** to the same place, until the root cause is solved.
 - It can be pushed back by killing all the [[anomalies]] (monsters) inside it.
-- One place is protected from it by an [[unknown-force]]. That place is the [[entrance-to-the-dream|entrance]] Sgardosadir is looking for.
+- One place is protected from it by an [[unknown-force]]. That place is the [[entrance-to-the-dream|entrance]] Sgardosadir is looking for, in the middle of the ruins.
+
+## Ideas (not decided yet)
+- The user's afterthought (2026-12-07): maybe "fog" is not only Sgardosadir's doing, but a **symbol of something else**. Perhaps **a multiverse of dreams that affect the real world**? "Let's keep that as an afterthought and come back to it later." (Q-143)
 
 ## Open
-- After the fog is pushed back, can it come back to the same place?
+- The dream has only Aebartas and its vicinity in it. So when the fog pops up far away (south, west), what is Sgardosadir fighting there? (Q-143)
 - Which Scottish Gaelic word is in the name?

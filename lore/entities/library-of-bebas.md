@@ -13,7 +13,20 @@ The Library of Bebas was a real place in [[aebartas]], the first phase of [[beba
 
 Even though it is in a dream, the library still writes every single thing that happens in history, including [[sgardosadir|Sgardosadir's]] actions in present times (even though he is in a dream). It will also write about the [[main-character|main character]].
 
-In the dream, the library is sealed within [[aebartas]]. It is not a big structure in the middle. So Sgardosadir doesn't know where it is yet (but he seems to be close).
+## Its history
+1. In [[aebartas]], the library, including the [[tower-of-bebas]], stood in the middle of the city.
+2. When Aebartas was [[library-cast-into-dream|cast into a dream]], the library was still standing there, in the dream.
+3. Only after Bebartas was rebuilt, and after [[sgardosadir-falls-asleep|the purge]], did the library go missing. When the purge commenced, the library in the dream was cast away again. It was the world's attempt to remove it entirely. Only the secret [[entrance-to-the-dream|entrance]] that [[vertarin]] made stayed untouched.
+4. **Now** there is no big structure of the library, neither in the dream nor in the real world. Everything is gone (all its towers and sections).
+5. The library is **still in a dream**. It is sealed within a dream, so it is **double sealed**.
+
+The library is **not** a force. The [[entrance-to-the-dream|entrance]] **has** a force (the [[unknown-force]]), which comes from Aebartasian technology. (Earlier wording "only exists as a force" was misunderstood; corrected by the user 2026-12-07.)
+
+## What it looks like
+The library works like a fortress or a castle. It has towers (like the [[tower-of-bebas]]) and other sections.
+
+## Hidden
+In the dream, the library is sealed within [[aebartas]]. It is not a big structure in the middle. The library is hidden within the same dream as the [[aebartasians]]. So no matter what, Sgardosadir is unable to access it at this point in time, because it is still hidden. He doesn't know where it is yet (but he seems to be close).
 
 Sgardosadir can't reach the library yet, so he can't read anything in it. The [[aebartasians]] block the way, and to take the soul he must be there physically. It has no info on [[order-of-this-world|the order of this world]].
 
@@ -28,3 +41,4 @@ Sgardosadir can't reach the library yet, so he can't read anything in it. The [[
 ## Open
 - Final spelling: "Bebas" or something else?
 - What is the curse?
+- How is it hidden, and what would make it no longer hidden? (Q-113)

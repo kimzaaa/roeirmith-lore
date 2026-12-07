@@ -9,9 +9,85 @@ How this file works:
 
 ## Next up
 
-### Q-095 · Ancient history
-About: dream-infiltration, sgardosadir-rebuilds-aebartas
-Q: Over 1000 years Sgardosadir infiltrated many people. Who were they? Did they all hear the voices? Is there any story or record of "the voices" in Bebartas today?
+### Q-104 · Story structure and ending
+About: main-character, bebartas
+Q: (User: "ask me again next sesh".) Rough order of the story: where does the player go first, in the middle, and at the end?
+
+### Q-089 · Story structure and ending
+About: sgardosadir, aebartasians, nithesa
+Q: How many Aebartasians are still left in the dream when the game starts? What happens when the last one dies: does the fog end, and does Sgardosadir reach the library?
+
+### Q-147 · Geography and regions
+About: the-fog-takes-the-camp, the-lighthouse
+Q: Caelum's fishing camp is on the south cliffs, and the lighthouse is on a south-east cliff. Are they close to each other? Can he see the lighthouse from his camp?
+
+### Q-150 · Economy and survival
+About: bebartas
+Q: Bebartas is a harbour city (like Liyue). Who comes by ship: traders from other islands? Do ships still sail with the fog around? What does Bebartas trade?
+
+### Q-151 · Game mechanics in the lore
+About: main-character, sword-magic
+Q: Grappling guns are the main way to travel and fight. Are they current tech or ancient tech? Who makes them, and does everyone in Bebartas use them?
+
+### Q-146 · The main character
+About: caelums-cat
+Q: Does Caelum's cat have a name? What does it look like?
+
+### Q-019 · Daily life and culture
+About: bebartas, nithesa
+Q: How do normal people in Bebartas live with the fog? Do they know about Sgardosadir, the shades or the library?
+
+### Q-090 · Story structure and ending
+About: main-character, sgardosadir
+Q: When and how does the player learn that clearing the fog helped Sgardosadir? Who or what tells them (a book, an Aebartasian, Sgardosadir himself)?
+
+### Q-121 · Villains and the big secret
+About: sgardosadir, entrance-to-the-dream
+Q: Does Sgardosadir know where the entrance is? (You said the player knows.)
+
+### Q-124 · Religion and myths
+About: order-of-this-world, library-of-bebas, entrance-to-the-dream
+Q: Why did the world try to remove the library entirely after the purge? And why could it not touch Vertarin's secret entrance?
+
+### Q-113 · Villains and the big secret
+About: library-of-bebas, aebartasians, sgardosadir
+Q: The library is hidden within the dream. How is it hidden? What would make it no longer hidden (for example: all Aebartasians die, the curse breaks, something else)?
+
+### Q-108 · Daily life and culture
+About: bebartas, sgardosadir-falls-asleep
+Q: Who is "the ancestry line that lived after the purge"? Survivors of the purge, or people who came from another island later? How long after the purge was the new city built?
+
+### Q-114 · Villains and the big secret
+About: anomalies, sgardosadir, sgardosadir-falls-asleep
+Q: The purged people of rebuilt Bebartas were "Sgardosadir's own" people (he built their city). Do they hate him like the Aebartasians do? Does he fight them in the dream too?
+
+### Q-132 · Magic and swords
+About: sword-magic, sgardosadir, main-character
+Q: Some swords can kill gods. Does such a sword exist in Bebartas today? Could Caelum use one against Sgardosadir (who is a god)?
+
+### Q-144 · Geography and regions
+About: bebartas
+Q: What are the nearby archipelagos for? (Side quests, secrets, a place for the other timeline, later DLC…?) No rush.
+
+### Q-145 · Magic and swords
+About: sword-magic
+Q: "Ancient tech" might come from more eras than Aebartas. Which other old peoples or eras could have made ancient tech? (Maybe the historic group that failed, Q-139?)
+
+### Q-141 · Daily life and culture
+About: bebartas
+Q: What is current-era technology like in Bebartas? For example: medieval, steampunk, modern, or a mix? (Swords are still used.)
+
+### Q-110 · Geography and regions
+About: bebartas, roeirmith
+Q: What does the player see at the edge of the Bebartas map: just sea, or can they see other islands or the lost land in the middle?
+
+### Q-109 · Geography and regions
+About: roeirmith, old-roeirmith
+Q: Is the "lost land in the middle" of Roeirmith the place where old Roeirmith (the city in the exact middle of the world) was?
+
+### Q-105 · Story structure and ending
+About: main-character, sgardosadir
+Q: How does the game end? Does Sgardosadir win, does Caelum stop him, or something else?
 
 ### Q-096 · Villains and the big secret
 About: dream-infiltration, sgardosadir, main-character
@@ -21,21 +97,9 @@ Q: Can Sgardosadir still infiltrate dreams today, from inside his own dream? Cou
 About: main-character
 Q: Caelum sounds like caecus ("blind") and comes from caelare ("to hide"). Is that on purpose, for example Caelum is "blind" to the truth that he is helping Sgardosadir?
 
-### Q-088 · Villains and the big secret
-About: sgardosadir, aebartasians
-Q: Sgardosadir fights the Aebartasians "to pursue answers". What answers does he want from them? For example: where his old body is, where the entrance is, or what Vertarin knew?
-
-### Q-089 · Story structure and ending
-About: sgardosadir, aebartasians, nithesa
-Q: How many Aebartasians are still left in the dream when the game starts? What happens when the last one dies: does the fog end, and does Sgardosadir reach the library?
-
-### Q-090 · Story structure and ending
-About: main-character, sgardosadir
-Q: When and how does the player learn that clearing the fog helped Sgardosadir? Who or what tells them (a book, an Aebartasian, Sgardosadir himself)?
-
-### Q-087 · Villains and the big secret
-About: sgardosadir, aebartas, library-of-bebas
-Q: Sgardosadir can reach the Aebartasians in the dream, but he cannot reach the library, which was also in Aebartas. Why? (Old canon also says the shades cannot even view Aebartas.) Are they in different dreams?
+### Q-095 · Ancient history
+About: dream-infiltration, sgardosadir-rebuilds-aebartas
+Q: Over 1000 years Sgardosadir infiltrated many people. Who were they? Did they all hear the voices? Is there any story or record of "the voices" in Bebartas today?
 
 ### Q-074 · Religion and myths
 About: order-of-this-world, library-of-bebas
@@ -56,10 +120,6 @@ Q: Does Sgardosadir know that one copied soul is not enough (he would need a tho
 ### Q-065 · Villains and the big secret
 About: curse-on-the-shades, the-five-shades
 Q: The shades can only influence people. In present-day Bebartas, are there people influenced by Sgardosadir (or other shades), like followers or a cult?
-
-### Q-067 · Daily life and culture
-About: bebartas, sgardosadir-falls-asleep
-Q: Did people live in the rebuilt Aebartas? What did the purge do to them? Who lives in Bebartas now?
 
 ### Q-056 · Villains and the big secret
 About: pseudo-bebas
@@ -88,10 +148,6 @@ Q: There is a way to access the city via dreams. How does that work? Who can do 
 ### Q-045 · Geography and regions
 About: bebartas, library-of-bebas
 Q: What does the dream city (first-phase Bebartas) look like? Small details: buildings, light, sounds, people?
-
-### Q-047 · Geography and regions
-About: bebartas
-Q: What is current Bebartas (the phase after the Guspov War) like?
 
 ### Q-050 · Villains and the big secret
 About: sgardosadir, world-elixir
@@ -133,43 +189,302 @@ Q: What is the curse on the library? What does it do?
 About: hyprocsagir
 Q: As a soul in the library, does Hyprocsagir still watch over Roeirmith? Can he act or speak?
 
-### Q-007 · Villains and the big secret
-About: unknown-force, main-character, entrance-to-the-dream
-Q: What is the unknown force guarding the entrance? Is it connected to the main character's origin?
-
-### Q-009 · The fog
-About: nithesa
-Q: After the fog is pushed back, can it come back to the same place?
-
-### Q-012 · Magic and swords
-About: sword-magic
-Q: Why do swords in this world have magic?
-
-### Q-013 · Geography and regions
-About: bebartas, roeirmith
-Q: Why is Bebartas the most important city? And is Bebartas one big city, or a region with many places? (You wrote both "section" and "city".)
-
 ### Q-014 · Names and spelling
 About: library-of-bebas
 Q: Final spelling: "Bebas" or something else? (You have also written "babes library".) Also: you once wrote "Sgardoasir". Is that a typo for "Sgardosadir"?
-
-### Q-016 · The main character
-About: main-character, bebartas
-Q: Why is the main character in Bebartas? What does he want?
-
-### Q-017 · Game mechanics in the lore
-About: main-character
-Q: Can the main character die and come back (respawn)? If yes, what is the reason in the lore?
 
 ### Q-018 · Ancient history
 About: ancient-texts, library-of-bebas
 Q: Who wrote the ancient texts, and who can read them? Does the main character find them?
 
-### Q-019 · Daily life and culture
-About: bebartas, nithesa
-Q: How do normal people in Bebartas live with the fog? Do they know about Sgardosadir, the shades or the library?
-
 ## Answered
+
+### Q-103 · Game mechanics in the lore
+About: main-character, nithesa
+Q: Is there fast travel? If yes, what is the lore reason for it?
+Answer: No fast travel. Grappling guns are the main way of transportation here, and part of combat too.
+Date: 2026-12-08
+Updated: design/grappling-guns.md (new)
+
+### Q-009 · The fog
+About: nithesa
+Q: After the fog is pushed back, can it come back to the same place?
+Answer: Of course, until the root cause is solved.
+Date: 2026-12-08
+Updated: nithesa.md, design/fog-clearing.md
+
+### Q-148 · The main character
+About: main-character, nithesa, caelums-cat
+Q: Old canon: Caelum "only knows the fog as a minor inconvenience". But now the fog killed his cat, and he wants revenge. Should I remove "minor inconvenience"? Or does it mean only that the fog can't hurt HIM (he walks through it fine)?
+Answer: Change it: the fog does affect him, it just doesn't take his HP. ("Minor inconvenience" removed.)
+Date: 2026-12-08
+Updated: main-character.md, nithesa.md, design/fog-clearing.md, design/side-quests.md
+
+### Q-116 · Game mechanics in the lore
+About: bebartas
+Q: In the lore Bebartas is as big as Greenland. Will the game map be that big, or a smaller "game version" of it (like most open-world games)?
+Answer: In development terms: if the world cannot be finished on time, areas will be dropped in updates ("think of it as Genshin if it works out well"). Don't worry too much. It's gonna be big.
+Date: 2026-12-07
+Updated: design/world-size-and-updates.md (new)
+
+### Q-102 · Story structure and ending
+About: main-character, bebartas
+Q: Where does Caelum start the game? (A town, inside the fog, at the edge of the map, somewhere else?)
+Answer: A cliff side in the south of the island: a small tent and a cozy fishing camp. Suddenly the fog consumes his tent and kills his cat. Seeking revenge, it becomes a story of a hero. The cat is a huge foreshadow and will appear throughout (how: not decided).
+Date: 2026-12-07
+Updated: main-character.md, caelums-cat.md (new), the-fog-takes-the-camp.md (new), bebartas.md
+
+### Q-016 · The main character
+About: main-character, bebartas
+Q: Why is the main character in Bebartas? What does he want?
+Answer: Answered by Q-102: he was at his fishing camp in the south; the fog killed his cat, and he seeks revenge, which becomes a story of a hero. (Where he really comes from: still open, later.)
+Date: 2026-12-07
+Updated: main-character.md
+
+### Q-047 · Geography and regions
+About: bebartas
+Q: What is current Bebartas (the phase after the Guspov War) like?
+Answer: Cliff side sea city to the north-east. "Think of it as Liyue": it's a harbour.
+Date: 2026-12-07
+Updated: bebartas.md
+
+### Q-135 · Geography and regions
+About: the-lighthouse, bebartas
+Q: The lighthouse is "at the outskirts of the city" and "around south-east". Is it south-east of the city (close to it), or in the south-east of the island (far from the city)?
+Answer: South-east of the island (far from the city).
+Date: 2026-12-07
+Updated: the-lighthouse.md, bebartas.md
+
+### Q-138 · The fog
+About: nithesa, aebartas
+Q: The fog pops up based on the location of Aebartas in the dream. But only the main city was cast (in the center), and the fog is all over the island. How are fog spots far from the ruins (south, west) placed? Is the dream of Aebartas bigger than the real ruins?
+Answer: The dream state simulates the entire region, but only Aebartas was in there, nothing else further than the vicinity.
+Date: 2026-12-07
+Updated: nithesa.md, aebartas.md
+
+### Q-137 · Geography and regions
+About: bebartas, roeirmith
+Q: The archipelagos near Bebartas: are they part of the Bebartas map? What is on them (empty, villages, ruins, secrets)? Can the player go there?
+Answer: Yes, the player can go there. What they are for: not sure yet (Q-144).
+Date: 2026-12-07
+Updated: bebartas.md
+
+### Q-136 · Villains and the big secret
+About: the-lighthouse, nithesa
+Q: The lighthouse is peaceful, but full of terrifying secrets. What are they? Is it related to the fog, the anomalies, the dream, or something else?
+Answer: It should link to a dream. It should be significant outside the main quest: something not told in the main quest, but told in side quests that let the player piece everything together. (How: not sure yet; Claude's ideas in design/side-quests.md, Q-142.)
+Date: 2026-12-07
+Updated: the-lighthouse.md, design/side-quests.md
+
+### Q-140 · Magic and swords
+About: sword-magic, main-character
+Q: Check: so the special things (like sword magic) are from the Aebartasian era, and most normal upgrades are current-era technology. Is that right?
+Answer: Yes. Just classify them as "ancient tech" or "current tech". There might be more than the Aebartasian era in ancient tech, so this is safer.
+Date: 2026-12-07
+Updated: sword-magic.md, main-character.md, aebartasians.md, design/upgrades.md
+
+### Q-134 · The fog
+About: nithesa, bebartas
+Q: The fog starts at the old city (center) and spreads out. Is it thicker and more dangerous near the center, and weaker near the coasts? (This would make the map harder toward the middle.)
+Answer: Not like that. The fog does not grow from the middle of the island; it pops up based on the location of Aebartas in the dream. In each spot where the fog is present, the middle (the "eye" of the fog) is the most concentrated.
+Date: 2026-12-07
+Updated: nithesa.md
+
+### Q-131 · Geography and regions
+About: aebartas, sgardosadir-rebuilds-aebartas
+Q: Near the entrance only a few stones are left, but further out there is more structure. Is that because only the main city was cast into the dream, and the outer parts stayed? (What those outer structures are: Q-123.)
+Answer: Yes (the user had already said it in Q-111).
+Date: 2026-12-07
+Updated: aebartas.md
+
+### Q-123 · Geography and regions
+About: sgardosadir-rebuilds-aebartas, bebartas
+Q: "Other structures that weren't originally there are still standing, or eroded by time." What are these structures? Things the rebuilt city added that old Aebartas didn't have? Where are they?
+Answer: Like a real city: agriculture zones, ceremonial places etc. are outside the city area, so it is natural to have them. Beyond the city there can be other structures for world quests. Side quests should tell things relevant to the story as questions that seek answers (inspired by Genshin's quest to the moon), not backstories. Claude lists potential things in the design note. Also new: the lighthouse (4th landmark), the island is shaped like Albania, archipelagos nearby, the west side is still free.
+Date: 2026-12-07
+Updated: aebartas.md, bebartas.md, the-lighthouse.md (new), design/side-quests.md (new)
+
+### Q-130 · Story structure and ending
+About: the-other-timeline, azmatir, sgardosadir
+Q: For the other timeline you have 2 ideas: (A) a hidden organization behind Azmatir, so Sgardosadir is a tool; (B) the story of the people and the places around the cities (ceremonial, recreation, supernatural). Which feels closer? Or both (B as places on the map, A as the hidden story)? I can give you more ideas if you want.
+Answer: Not the secret organization ("resembles Genshin too much"). More like a historic group who tried something and failed miserably; one of them should contain a prototype god-killing sword that was left out by accident. Save for later (Q-139).
+Date: 2026-12-07
+Updated: the-other-timeline.md, sword-magic.md
+
+### Q-133 · Magic and swords
+About: main-character, sword-magic, aebartasians
+Q: How does Caelum gain abilities, skills and sword magic from the Aebartasian era? Does he find them in places (ruins, shrines), get them from people, take them from anomalies, or something else?
+Answer: From anomalies, and he finds them in places, sometimes given by quests. But most of them are current-era technology that also enhances Caelum. Some NPCs are weirder than others: potential side quest or dedicated subregion.
+Date: 2026-12-07
+Updated: design/upgrades.md, sword-magic.md, main-character.md, design/side-quests.md
+
+### Q-126 · The fog
+About: nithesa, aebartas
+Q: Old canon: "the fog appears where Aebartas had streets and houses". But only the main city was cast, and now the fog is all over the island. Which is right? For example: (a) the fog can appear anywhere now, (b) the fog starts at the old city and spreads out, (c) something else?
+Answer: (b), but corrected in Q-134: the fog does NOT grow from the middle of the island. It pops up based on the location of Aebartas in the dream. In each fog spot, the middle (the "eye") is the most concentrated.
+Date: 2026-12-07
+Updated: nithesa.md, bebartas.md
+
+### Q-125 · Geography and regions
+About: aebartas, bebartas
+Q: The ruins cover a huge space, but the player thinks the entrance is a "random rift in the middle of nowhere". How much is left of the ruins: a few stones in grass fields, or clear broken buildings? Does the player notice that it was a city?
+Answer: A few stones, but further out there is more structure to it.
+Date: 2026-12-07
+Updated: aebartas.md, bebartas.md
+
+### Q-128 · Geography and regions
+About: bebartas
+Q: New Bebartas is at a seaside cliff. Where is it compared to the ruins: near or far? Which side of the island (north, south, east, west)?
+Answer: North-east from the ruins. The ruins of old Aebartas and Bebartas are in the center of the island, a bit more to the north, but mostly center.
+Date: 2026-12-07
+Updated: bebartas.md, aebartas.md
+
+### Q-127 · Story structure and ending
+About: the-other-timeline, sgardosadir, vertarin
+Q: "Another timeline that interferes directly with the story, but not as directly as the main timeline." What is it: Sgardosadir's fights inside the dream? Does the player see or play it (cutscenes, dreams, a second character)? And is the Vertarin superboss fight (player + Sgardosadir together) in this separate domain?
+Answer: Something more mysterious: an alternate timeline that indirectly influenced Sgardosadir and the player. Idea A: Azmatir was really from an organization, forced to play along for a greater cause, so Sgardosadir is not the biggest villain but a tool. Idea B: a story of the Aebartasians / Bebartasians / new Bebartasians, where the areas around the main city are ceremonial places, recreation, or anything supernatural. Needs a lot of work together. Not decided (see Q-130).
+Date: 2026-12-07
+Updated: the-other-timeline.md
+
+### Q-129 · Magic and swords
+About: aebartasians, unknown-force
+Q: The dome's force comes from Aebartasian technology. What is Aebartasian technology like: machines, magic, both? Is any of it still in the world today (for example, connected to sword magic)?
+Answer: Little is left from that era. But what the traveller gains on the journey (abilities, skills, even sword magic) is from that era. Sword magic is only in some swords, important ones, e.g. ones that kill gods. Maybe related to some areas on the map ("just a thought").
+Date: 2026-12-07
+Updated: sword-magic.md, aebartasians.md, main-character.md, design/upgrades.md (new)
+
+### Q-012 · Magic and swords
+About: sword-magic
+Q: Why do swords in this world have magic?
+Answer: Answered by Q-129: only some important swords have magic (e.g. ones that kill gods). It comes from the era of Aebartasian technology.
+Date: 2026-12-07
+Updated: sword-magic.md
+
+### Q-119 · Geography and regions
+About: entrance-to-the-dream, unknown-force, aebartas
+Q: Where is the dome (the entrance) on the map? Is it in the middle of the old city, where the library and the tower stood?
+Answer: Yes, it used to be there (middle of the old city). But in the real world the player wouldn't know a city was around; they think it is just a "random rift" in the middle of nowhere, because new Bebartas (after the purge) was not built here but at a seaside cliff.
+Date: 2026-12-07
+Updated: entrance-to-the-dream.md, bebartas.md, aebartas.md, sgardosadir-falls-asleep.md, design/fog-clearing.md
+
+### Q-106 · Geography and regions
+About: bebartas
+Q: Where is the main city of Bebartas in the region? (Coast, middle, near the mountains, near the ruins…?) You said it is not decided yet. Just a reminder for when you are ready.
+Answer: At a seaside cliff, not on the ruins. It is an actual living village/city. (Answered with Q-119.)
+Date: 2026-12-07
+Updated: bebartas.md, sgardosadir-falls-asleep.md
+
+### Q-120 · The fog
+About: nithesa, aebartas, bebartas
+Q: Only the main city of Aebartas was cast into the dream, and the fog appears where Aebartas had streets and houses. So is the fog only around the old city area? Or does it spread all over the island (Greenland size)?
+Answer: All over the island. (How this fits the old rule "fog appears where Aebartas had streets and houses": Q-126.)
+Date: 2026-12-07
+Updated: nithesa.md, bebartas.md
+
+### Q-122 · Geography and regions
+About: bebartas
+Q: Which places in Bebartas have story behind them? So far we have: the main city (current Bebartas), the ruins (old Aebartas + rebuilt Bebartas), and the dome (the entrance). Are there more, for example where Sgardosadir's old body is, or where Vertarin is fought?
+Answer: Places (at different places throughout): the ruins of Aebartas and old Bebartas (same location, a huge space), new Bebartas (a living village/city, seaside cliff), and the entrance in the middle of the ruins. Sgardosadir's fights (like with Vertarin) are in a separate domain. User idea: another timeline that interferes directly with the story, but not as directly as the main timeline.
+Date: 2026-12-07
+Updated: bebartas.md, the-other-timeline.md (new), vertarin.md, sgardosadir.md
+
+### Q-100 · Geography and regions
+About: aebartas, bebartas
+Q: There are 2 kinds of ruins now: old Aebartas (grass fields with some ruins) and the purged rebuilt Bebartas ("all just ruins"). Where are they on the map, and what is left of them? Are they in the same place?
+Answer: Same location for both (old Aebartas + rebuilt Bebartas), covering a huge space. The entrance is in the middle. (What is left of them: Q-125.)
+Date: 2026-12-07
+Updated: aebartas.md, bebartas.md
+
+### Q-117 · Villains and the big secret
+About: library-of-bebas, unknown-force, entrance-to-the-dream
+Q: The library now "only exists as a force". Is this the same force as the unknown force (the dome around the entrance)? And is the library still hidden inside the dream (your Q-087 answer), or was it cast out of the dream too?
+Answer: The library IS NOT a force. The entrance HAS a force, and the force comes from Aebartasian technology. The library is STILL in a dream, sealed within a dream, so it is double sealed. (Claude had misread "only exists as a force".)
+Date: 2026-12-07
+Updated: library-of-bebas.md, unknown-force.md, entrance-to-the-dream.md, sgardosadir-falls-asleep.md
+
+### Q-118 · Villains and the big secret
+About: tower-of-bebas, library-of-bebas
+Q: Old canon: in the real world the Tower of Bebas is invisible, and the dome is around it. Now the library is gone as a structure. Is the tower gone too, or still there but invisible?
+Answer: The tower is part of the library. The library has towers and other sections; it works like a fortress or a castle. So everything is gone.
+Date: 2026-12-07
+Updated: tower-of-bebas.md, library-of-bebas.md
+
+### Q-007 · Villains and the big secret
+About: unknown-force, main-character, entrance-to-the-dream
+Q: What is the unknown force guarding the entrance? Is it connected to the main character's origin?
+Answer: The unknown force is the dome around the entrance. It comes from Aebartasian technology (see Q-117). (Connection to the main character's origin: still open.)
+Date: 2026-12-07
+Updated: unknown-force.md
+
+### Q-111 · The fog
+About: aebartas, bebartas, nithesa
+Q: The fog appears where old Aebartas had streets and houses. How big was Aebartas compared to the whole island? Is the fog only in one part of Bebartas, or all over it?
+Answer: Same land. Bebartas was rebuilt on the exact same land as Aebartas, including the nature around. Only the main city of Aebartas was cast. Other structures that weren't originally there are still standing or eroded by time. (How much of the island the fog covers: Q-120.)
+Date: 2026-12-07
+Updated: aebartas.md, library-cast-into-dream.md, sgardosadir-rebuilds-aebartas.md
+
+### Q-101 · Geography and regions
+About: tower-of-bebas, entrance-to-the-dream, unknown-force
+Q: Where in Bebartas are the Tower of Bebas and its dome (middle, edge, on a hill, near water…)? What does the entrance look like?
+Answer: The library, including the tower, stood in the middle of Aebartas. After the cast it still stood in the dream. After the purge the world cast it away again, trying to remove it entirely; only Vertarin's secret entrance stayed untouched. Now there is no big structure of the library in the dream or the real world. (Corrected in Q-117: the library is NOT a force; it is still sealed in a dream. Where the dome is on the map: Q-119.)
+Date: 2026-12-07
+Updated: library-of-bebas.md, tower-of-bebas.md, sgardosadir-falls-asleep.md, order-of-this-world.md, entrance-to-the-dream.md
+
+### Q-112 · Villains and the big secret
+About: entrance-to-the-dream, unknown-force, sgardosadir
+Q: The dome around the entrance repels the fog, but "fog covers" the entrance. How do both fit? (For example: fog all around the dome, so the way to it is blocked?) And does Sgardosadir know where the entrance is?
+Answer: Like a glass dome with fog all around it; the fog cannot get inside. But instead of glass, it is a force. (Does Sgardosadir know where the entrance is: Q-121.)
+Date: 2026-12-07
+Updated: entrance-to-the-dream.md, unknown-force.md
+
+### Q-088 · Villains and the big secret
+About: sgardosadir, aebartasians
+Q: Sgardosadir fights the Aebartasians "to pursue answers". What answers does he want from them? For example: where his old body is, where the entrance is, or what Vertarin knew?
+Answer: Yes: where his old body is, what Vertarin knew, and also what they know about the library, since it is far greater than any mind's comprehension.
+Date: 2026-12-07
+Updated: sgardosadir.md
+
+### Q-013 · Geography and regions
+About: bebartas, roeirmith
+Q: Why is Bebartas the most important city? And is Bebartas one big city, or a region with many places? (You wrote both "section" and "city".)
+Answer: Both. Bebartas is a region AND a city, "like Singapore but not quite". The region is a very large island (about the size of Greenland, or bigger) with subregions. The main city is also called Bebartas. Where the city is: not decided yet.
+Date: 2026-12-07
+Updated: bebartas.md
+
+### Q-098 · Geography and regions
+About: bebartas, roeirmith
+Q: How big is Bebartas, and what are its borders? What stops the player at the edge of the map (sea, mountains, thick fog, something else)?
+Answer: As big as Greenland or bigger. Roeirmith = different islands around a lost land in the middle (lost after the Guspov War). Each area the player travels to is one big island after another. Might change later with neighbouring connected regions.
+Date: 2026-12-07
+Updated: bebartas.md, roeirmith.md
+
+### Q-099 · Geography and regions
+About: bebartas
+Q: What kinds of land are in Bebartas? For example: forest, coast, mountains, lakes, swamps, plains.
+Answer: Lots of diverse terrain: mostly plains, swamps, marshes, forests and mountains. (Answered together with Q-098.)
+Date: 2026-12-07
+Updated: bebartas.md
+
+### Q-067 · Daily life and culture
+About: bebartas, sgardosadir-falls-asleep
+Q: Did people live in the rebuilt Aebartas? What did the purge do to them? Who lives in Bebartas now?
+Answer: Yes, people lived there. After the purge they all turned into anomalies in the dream-like state, the same as the Aebartasians (both cities almost identical, so the world classifies them as the same). The rebuilt city is all ruins. Current Bebartas ("you might say the third phase") is named Bebartas from the ancestry line that lived after the purge; it looks completely different from both.
+Date: 2026-12-07
+Updated: bebartas.md, anomalies.md, aebartasians.md, sgardosadir-falls-asleep.md
+
+### Q-017 · Game mechanics in the lore
+About: main-character
+Q: Can the main character die and come back (respawn)? If yes, what is the reason in the lore?
+Answer: Lore-wise no. Gameplay-wise yes.
+Date: 2026-12-07
+Updated: main-character.md, design/respawn.md (new)
+
+### Q-087 · Villains and the big secret
+About: sgardosadir, aebartas, library-of-bebas
+Q: Sgardosadir can reach the Aebartasians in the dream, but he cannot reach the library, which was also in Aebartas. Why? (Old canon also says the shades cannot even view Aebartas.) Are they in different dreams?
+Answer: The library is hidden within that same dream. So he still can't access it at this point in time, because it is still hidden. (Old canon "the shades cannot view Aebartas, only via dreams" still fits: he is in the dream.)
+Date: 2026-12-07
+Updated: library-of-bebas.md
 
 ### Q-072 · Villains and the big secret
 About: entrance-to-the-dream, sgardosadir
@@ -536,6 +851,36 @@ Date: 2026-12-06
 Updated: library-of-bebas.md, library-cast-into-dream.md, sgardosadir.md, the-five-shades.md, hyprocsagir-splits.md
 
 ## Parked
+
+### Q-142 · Villains and the big secret
+About: the-lighthouse, sgardosadir, dream-infiltration
+Q: The lighthouse links to a dream, and its story is told only in side quests. Which dream: the dream of Aebartas, Sgardosadir's dream, or another one? Do any of Claude's ideas (A to D in the "Side quests" design note) feel right?
+Parked: 2026-12-07
+Note: "shelf it for now".
+
+### Q-143 · The fog
+About: nithesa, aebartasians, sgardosadir
+Q: The dream has only Aebartas and its vicinity in it. So when the fog pops up far away (south, west of the island), what is Sgardosadir fighting there? Aebartasians who wander out into the empty dream land, or something else?
+Parked: 2026-12-07
+Note: "idk either tbh but it does that ig". User's afterthought: maybe the fog is a symbol of something else, like a multiverse of dreams that affect the real world. "come back to it later".
+
+### Q-149 · Story structure and ending
+About: caelums-cat, main-character
+Q: The cat is a huge foreshadow and appears throughout the story. How? (As a ghost, in dreams, as an anomaly, in memories…?)
+Parked: 2026-12-07
+Note: User: "idk how to do it yet".
+
+### Q-139 · Story structure and ending
+About: the-other-timeline, sword-magic
+Q: The historic group that tried something and failed miserably: who were they, what did they try, and how did the prototype god-killing sword get left behind?
+Parked: 2026-12-07
+Note: User's idea from Q-130. "lets save that for later".
+
+### Q-107 · Geography and regions
+About: bebartas
+Q: What are the subregions of Bebartas? Do they have names? Which kind of land is each one (plains, swamps, marshes, forests, mountains)?
+Parked: 2026-12-07
+Note: "i cant answer this until all the lore related areas are complete". If an area has story behind it, designing it first would be a problem. See Q-122.
 
 ### Q-092 · Story structure and ending
 About: vertarin, sgardosadir, main-character
