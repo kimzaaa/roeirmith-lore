@@ -25,11 +25,17 @@ The entrance **has** a force: the dome (the [[unknown-force]]). The force comes 
 ## Today
 
 - [[sgardosadir]] can fight in the dream, but to take the soul he needs to be there physically. That is why he needs the entrance.
-- The player knows where the entrance is, but fog covers it.
+- At the start, **neither Sgardosadir nor the player knows** where (or what) the entrance is. Fog covers it. Sgardosadir will find out as the lore gets deeper. (Q-121)
+- Only a few people know about the dome: the [[governor-of-triadex|governor]], some elders, and those who read [[the-witchs-alchemy-book|the witch's alchemy book]] or [[the-tale-of-aldir|the tale of Aldir]].
 - **What it looks like:** imagine a glass dome with fog all around it. The fog cannot get inside the dome. But instead of glass, it is a force (the [[unknown-force]]).
 - It is the one place protected from the fog, by an [[unknown-force]].
 - In the dream, the [[library-of-bebas]] is sealed within Aebartas. It is not a big structure in the middle. So Sgardosadir doesn't know where the library is yet. But he seems to be close, since it influenced the real world.
 
+## Why the world didn't touch it (Q-124)
+The entrance is **so secret that even the world** ([[order-of-this-world]]) **doesn't know** about it. It only activates under some circumstances. **The purge activated it by accident**, and that is how it surfaced.
+
+## The way into the library
+With a **physical body in the real world**, someone can enter a dream state **here, at the entrance only**, and pass the first dream directly into the [[library-of-bebas|library]] (a dream inside a dream). That is why [[sgardosadir]] needs both [[sgardosadir-old-body|his body]] and the entrance. (Q-113, Q-179)
+
 ## Open
-- Does Sgardosadir know where the entrance is? (Q-121)
 - What does it look like?

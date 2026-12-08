@@ -1,5 +1,5 @@
 import type { Ctx, ViewInstance } from '../main';
-import type { ProgressGoal, ProgressItem } from '../types';
+import type { Brief, ProgressGoal, ProgressItem } from '../types';
 import { esc } from '../theme';
 
 export function progressBar(percent: number, cls = ''): string {
@@ -31,6 +31,14 @@ export function progressView(root: HTMLElement, ctx: Ctx): ViewInstance {
       </li>`;
   };
 
+  const brief = (b: Brief) => `<details class="brief">
+      <summary>
+        <span class="brief-title">${esc(b.title)}</span>
+        ${b.summary ? `<span class="brief-summary">${esc(b.summary)}</span>` : ''}
+      </summary>
+      <div class="prose">${b.html}</div>
+    </details>`;
+
   const goal = (g: ProgressGoal) => `<section class="goal">
       <div class="goal-head">
         <h2>${esc(g.title)}</h2>
@@ -38,6 +46,7 @@ export function progressView(root: HTMLElement, ctx: Ctx): ViewInstance {
       </div>
       ${progressBar(g.percent, 'pbar-big')}
       <p class="muted small">${g.done} of ${g.total} items done${g.intro ? ` · ${esc(g.intro)}` : ''}</p>
+      ${(g.briefs ?? []).map(brief).join('')}
       ${g.sections
         .map(
           (s) => `<div class="psection">

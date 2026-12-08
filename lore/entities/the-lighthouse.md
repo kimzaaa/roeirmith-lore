@@ -17,6 +17,9 @@ It is a **peaceful place, but it is full of terrifying secrets**.
 - It should **link to a dream**.
 - Its story is **not told in the main quest**. It is told in **side quests** that let the player **piece everything together** (see the design note "Side quests").
 
+## Seen from the start
+[[main-character|Caelum]] can see the lighthouse from his fishing camp on the south cliffs, but **far away**. It is there as a **foreshadow**. (See [[the-fog-takes-the-camp]].)
+
 It is one of the 4 landmarks of Bebartas (with the ruins, the [[entrance-to-the-dream|entrance]] and new Bebartas).
 
 ## Open

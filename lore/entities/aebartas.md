@@ -30,6 +30,11 @@ Aebartas CANNOT even be viewed by the shades. It can only be seen via dreams.
 
 [[sgardosadir]] later tried to [[sgardosadir-rebuilds-aebartas|rebuild Aebartas]] through [[azmatir]].
 
+## What is left of rebuilt Bebartas (Q-056)
+- Nothing of the tower of [[pseudo-bebas]], only some useless bricks.
+- Some **housing ruins**, **random places** and **bunkers**. These are for **side quests**, for example [[the-cartel|the cartel]] building a base there. ("Just minor stuff, don't worry about it for now.")
+- From Aebartas itself, **only the physical tech persists**. Texts come from old Bebartas. (Q-095, Q-187)
+
 ## Open
 - What does Aebartas look like inside the dream? Small details. (Q-045)
 - How exactly do you access it via dreams? Who can? (Q-046)

@@ -17,7 +17,7 @@ After [[sgardosadir-rebuilds-aebartas|Sgardosadir rebuilt Aebartas through Azmat
 
 The purge was like a great reset + a nuclear bomb.
 
-The rebuilt city had people living in it. They all turned into [[anomalies]] in the dream-like state, the same as the [[aebartasians]]. (Both cities were almost identical, so the world classifies them as the same.) The rebuilt city is now all just ruins.
+The rebuilt city had people living in it. They all turned into [[anomalies]] (only people who were away from the city at the time survived; see [[bebartas-becomes-a-city-again]]) in the dream-like state, the same as the [[aebartasians]]. (Both cities were almost identical, so the world classifies them as the same.) The rebuilt city is now all just ruins.
 
 Later, a new Bebartas was built, from the ancestry line that lived after the purge. It was NOT built on the ruins, but at a seaside cliff. It looks completely different (see [[bebartas]]).
 

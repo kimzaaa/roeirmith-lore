@@ -38,6 +38,8 @@ One of the 5 shades is [[sgardosadir]], the Shade of Greed. ("Cast down" in the 
 - Hyprocsagir is very much alive, as a soul tucked away in the library. The soul is like a sixth part, next to the 5 shades.
 - If all the shades and the soul are combined, "he will be reborn anew. more powerful than ever" ([[leabhar-de-na-huile]]).
 - Only [[library-books|the library's books]] say he is still alive. In the "real world", every word was changed to "he is dead".
+- He had **many curses**: "he had many things to say before he was split".
+- **His curse in the Guspov War** ([[the-curse-on-the-library]], the same curse he put on the library) ordered that **everything related to him stays unknown to this world**, except in the Library of Bebas. That is why names in the history books are encrypted or redacted. (Q-176)
 
 ## The name
 The name sounding like "hypocrisy" is a coincidence. But it COULD become heavy foreshadowing.

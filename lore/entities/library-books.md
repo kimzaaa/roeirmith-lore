@@ -15,6 +15,9 @@ They hold forbidden knowledge: how to summon him, how his whole existence works,
 
 In the "real world" (outside the library), every word about this was changed to "he is dead".
 
+[[the-curse-on-the-library|Hyprocsagir's curse in the Guspov War]] (the curse on the library) ordered that everything related to him stays unknown to this world, except in the library. (Q-176)
+
+**No one** outside the library knows that Hyprocsagir is still alive. It is **impossible to know**. (Q-181)
+
 ## Open
-- Who changed the words in the real world to "he is dead", and how?
 - Are these the same as [[ancient-texts|the ancient texts]] that say the way to stop the fog is inside the library?

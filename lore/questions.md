@@ -9,97 +9,9 @@ How this file works:
 
 ## Next up
 
-### Q-104 · Story structure and ending
-About: main-character, bebartas
-Q: (User: "ask me again next sesh".) Rough order of the story: where does the player go first, in the middle, and at the end?
-
-### Q-089 · Story structure and ending
-About: sgardosadir, aebartasians, nithesa
-Q: How many Aebartasians are still left in the dream when the game starts? What happens when the last one dies: does the fog end, and does Sgardosadir reach the library?
-
-### Q-147 · Geography and regions
-About: the-fog-takes-the-camp, the-lighthouse
-Q: Caelum's fishing camp is on the south cliffs, and the lighthouse is on a south-east cliff. Are they close to each other? Can he see the lighthouse from his camp?
-
-### Q-150 · Economy and survival
-About: bebartas
-Q: Bebartas is a harbour city (like Liyue). Who comes by ship: traders from other islands? Do ships still sail with the fog around? What does Bebartas trade?
-
-### Q-151 · Game mechanics in the lore
-About: main-character, sword-magic
-Q: Grappling guns are the main way to travel and fight. Are they current tech or ancient tech? Who makes them, and does everyone in Bebartas use them?
-
-### Q-146 · The main character
-About: caelums-cat
-Q: Does Caelum's cat have a name? What does it look like?
-
-### Q-019 · Daily life and culture
-About: bebartas, nithesa
-Q: How do normal people in Bebartas live with the fog? Do they know about Sgardosadir, the shades or the library?
-
-### Q-090 · Story structure and ending
-About: main-character, sgardosadir
-Q: When and how does the player learn that clearing the fog helped Sgardosadir? Who or what tells them (a book, an Aebartasian, Sgardosadir himself)?
-
-### Q-121 · Villains and the big secret
-About: sgardosadir, entrance-to-the-dream
-Q: Does Sgardosadir know where the entrance is? (You said the player knows.)
-
-### Q-124 · Religion and myths
-About: order-of-this-world, library-of-bebas, entrance-to-the-dream
-Q: Why did the world try to remove the library entirely after the purge? And why could it not touch Vertarin's secret entrance?
-
-### Q-113 · Villains and the big secret
-About: library-of-bebas, aebartasians, sgardosadir
-Q: The library is hidden within the dream. How is it hidden? What would make it no longer hidden (for example: all Aebartasians die, the curse breaks, something else)?
-
-### Q-108 · Daily life and culture
-About: bebartas, sgardosadir-falls-asleep
-Q: Who is "the ancestry line that lived after the purge"? Survivors of the purge, or people who came from another island later? How long after the purge was the new city built?
-
-### Q-114 · Villains and the big secret
-About: anomalies, sgardosadir, sgardosadir-falls-asleep
-Q: The purged people of rebuilt Bebartas were "Sgardosadir's own" people (he built their city). Do they hate him like the Aebartasians do? Does he fight them in the dream too?
-
-### Q-132 · Magic and swords
-About: sword-magic, sgardosadir, main-character
-Q: Some swords can kill gods. Does such a sword exist in Bebartas today? Could Caelum use one against Sgardosadir (who is a god)?
-
-### Q-144 · Geography and regions
-About: bebartas
-Q: What are the nearby archipelagos for? (Side quests, secrets, a place for the other timeline, later DLC…?) No rush.
-
-### Q-145 · Magic and swords
-About: sword-magic
-Q: "Ancient tech" might come from more eras than Aebartas. Which other old peoples or eras could have made ancient tech? (Maybe the historic group that failed, Q-139?)
-
-### Q-141 · Daily life and culture
-About: bebartas
-Q: What is current-era technology like in Bebartas? For example: medieval, steampunk, modern, or a mix? (Swords are still used.)
-
-### Q-110 · Geography and regions
-About: bebartas, roeirmith
-Q: What does the player see at the edge of the Bebartas map: just sea, or can they see other islands or the lost land in the middle?
-
-### Q-109 · Geography and regions
-About: roeirmith, old-roeirmith
-Q: Is the "lost land in the middle" of Roeirmith the place where old Roeirmith (the city in the exact middle of the world) was?
-
-### Q-105 · Story structure and ending
-About: main-character, sgardosadir
-Q: How does the game end? Does Sgardosadir win, does Caelum stop him, or something else?
-
-### Q-096 · Villains and the big secret
-About: dream-infiltration, sgardosadir, main-character
-Q: Can Sgardosadir still infiltrate dreams today, from inside his own dream? Could he whisper to Caelum, or does Caelum's "unknown" origin protect him?
-
 ### Q-097 · The main character
 About: main-character
 Q: Caelum sounds like caecus ("blind") and comes from caelare ("to hide"). Is that on purpose, for example Caelum is "blind" to the truth that he is helping Sgardosadir?
-
-### Q-095 · Ancient history
-About: dream-infiltration, sgardosadir-rebuilds-aebartas
-Q: Over 1000 years Sgardosadir infiltrated many people. Who were they? Did they all hear the voices? Is there any story or record of "the voices" in Bebartas today?
 
 ### Q-074 · Religion and myths
 About: order-of-this-world, library-of-bebas
@@ -117,17 +29,10 @@ Q: Vertarin and Hyprocsagir had a "great relationship". How did it start? What d
 About: sgardosadir, pseudo-bebas
 Q: Does Sgardosadir know that one copied soul is not enough (he would need a thousand)? Is that why he now goes for the real soul?
 
-### Q-065 · Villains and the big secret
-About: curse-on-the-shades, the-five-shades
-Q: The shades can only influence people. In present-day Bebartas, are there people influenced by Sgardosadir (or other shades), like followers or a cult?
-
-### Q-056 · Villains and the big secret
-About: pseudo-bebas
-Q: Did Sgardosadir finish Pseudo Bebas before the purge? Is anything of it left today?
-
 ### Q-059 · Gods and shades
 About: shades-wake-up, the-five-shades
 Q: Why did the shades sleep so long after the split? In what order did they wake up?
+(Partly known, 2026-12-08: the third shade is the cat's shade, Sgardosadir is the fifth.)
 
 ### Q-060 · Ancient history
 About: azmatir, tower-of-bebas
@@ -173,17 +78,9 @@ Q: What happened to the kings' bloodline after Hyprocsagir became a god? Does th
 About: the-gods
 Q: Who are the other gods? What happened to them after the war?
 
-### Q-025 · Religion and myths
-About: library-books, hyprocsagir
-Q: Who changed every word in the real world to "he is dead"? How? Does anyone outside the library know the truth?
-
 ### Q-026 · Ancient history
 About: library-books, ancient-texts
 Q: Are the library's books the same as the "ancient texts" that say the way to stop the fog is inside the library? Or are they different?
-
-### Q-027 · Villains and the big secret
-About: library-of-bebas, library-cast-into-dream
-Q: What is the curse on the library? What does it do?
 
 ### Q-028 · Gods and shades
 About: hyprocsagir
@@ -198,6 +95,372 @@ About: ancient-texts, library-of-bebas
 Q: Who wrote the ancient texts, and who can read them? Does the main character find them?
 
 ## Answered
+
+### Q-124 · Religion and myths
+About: order-of-this-world, library-of-bebas, entrance-to-the-dream
+Q: Why did the world try to remove the library entirely after the purge? And why could it not touch Vertarin's secret entrance?
+Answer: The world caught Sgardosadir getting the fake soul; that triggered the order of the world, which prevents catastrophic things from happening directly. The entrance is so secret even the world doesn't know about it; it only activates under some circumstances, and the purge activated it by accident.
+Date: 2026-12-08
+Updated: order-of-this-world.md, entrance-to-the-dream.md
+
+### Q-096 · Villains and the big secret
+About: dream-infiltration, sgardosadir, main-character
+Q: Can Sgardosadir still infiltrate dreams today, from inside his own dream? Could he whisper to Caelum, or does Caelum's "unknown" origin protect him?
+Answer: He can't do anything to Caelum directly, since Caelum is practically breaking the order of this world itself by not reincarnating.
+Date: 2026-12-08
+Updated: main-character.md, sgardosadir.md, dream-infiltration.md, order-of-this-world.md
+
+### Q-187 · Ancient history
+About: ancient-texts, dream-infiltration, aebartas
+Q: The ancient texts say the way to stop the fog is inside the library. But nothing but tech survives from Aebartas. So are the ancient texts from old Bebartas (like the texts near the witch's hut)? Or from somewhere else?
+Answer: Yes. Text-wise they are from old Bebartas; the knowledge is still there. From Aebartas, only the physical tech survives.
+Date: 2026-12-08
+Updated: ancient-texts.md, aebartasians.md, aebartas.md, dream-infiltration.md
+
+### Q-188 · Economy and survival
+About: bebartas, the-cartel, triadex
+Q: The city has a "bigass bank". Who runs it: Triadex, rich families, someone else? Is it connected to the cartel or the trade?
+Answer: Triadex + cartel corruption.
+Date: 2026-12-08
+Updated: bebartas.md, triadex.md, the-cartel.md
+
+### Q-114 · Villains and the big secret
+About: anomalies, sgardosadir, sgardosadir-falls-asleep
+Q: The purged people of rebuilt Bebartas were "Sgardosadir's own" people (he built their city). Do they hate him like the Aebartasians do? Does he fight them in the dream too?
+Answer: Yes and yes: they hate him too, and he fights them in the dream too.
+Date: 2026-12-08
+Updated: anomalies.md, sgardosadir.md
+
+### Q-095 · Ancient history
+About: dream-infiltration, sgardosadir-rebuilds-aebartas
+Q: Over 1000 years Sgardosadir infiltrated many people. Who were they? Did they all hear the voices? Is there any story or record of "the voices" in Bebartas today?
+Answer: Yes, they all heard the voices, and yes, there are records. The user might add another landmark near the witch's hut with older texts going back to old Bebartas. From Aebartas only the tech persists, nothing else.
+Date: 2026-12-08
+Updated: dream-infiltration.md, aebartasians.md, aebartas.md, design/map-phase-2.md
+
+### Q-056 · Villains and the big secret
+About: pseudo-bebas
+Q: Did Sgardosadir finish Pseudo Bebas before the purge? Is anything of it left today?
+Answer: Yes, finished. None of the tower is left, only useless bricks. Some housing ruins, random places and bunkers remain, for side quests (e.g. the cartel building a base there). Minor.
+Date: 2026-12-08
+Updated: pseudo-bebas.md, aebartas.md, design/side-quests.md
+
+### Q-186 · Geography and regions
+About: bebartas, governor-of-triadex, thokabane
+Q: What does the city of Bebartas look like inside? For example: the harbour, the governor's place (with its library), the Thokabane base, markets, poor and rich parts. Which places should the player visit there?
+Answer: The harbour, the market, the governor's building, a big bank, housing and parks. Medieval + Mediterranean style housing: looks modern but old-styled. The player visits all ("it's an exploration game").
+Date: 2026-12-08
+Updated: bebartas.md
+
+### Q-185 · Villains and the big secret
+About: sgardosadir, nithesa, entrance-to-the-dream
+Q: Old canon (Q-081): one reason for the fog is "to cover up his attempts to infiltrate the sealed entrance". But now he doesn't know where the entrance is yet. Which is right? For example: (a) change it to "to cover up his search for the entrance", (b) he tried long ago and lost track of it, (c) something else.
+Answer: (a): the fog covers up his search for the entrance.
+Date: 2026-12-08
+Updated: sgardosadir.md, nithesa.md
+
+### Q-121 · Villains and the big secret
+About: sgardosadir, entrance-to-the-dream
+Q: Does Sgardosadir know where the entrance is? (You said the player knows.)
+Answer: Not at present, and not when the game starts ("not yet"). He will, as the lore gets deeper. At first the player doesn't know either. (Replaces "the player knows where the entrance is". Clash with "the fog covers his attempts on the sealed entrance": Q-185.)
+Date: 2026-12-08
+Updated: sgardosadir.md, entrance-to-the-dream.md, the-search-for-the-entrance.md, nithesa.md
+
+### Q-132 · Magic and swords
+About: sword-magic, sgardosadir, main-character
+Q: Some swords can kill gods. Does such a sword exist in Bebartas today? Could Caelum use one against Sgardosadir (who is a god)?
+Answer: No. What's left are prototypes, including the ones the MC will possess. In the lore Caelum is just really good at fighting and using his items (player's skill: "skill issue lol").
+Date: 2026-12-08
+Updated: sword-magic.md, main-character.md
+
+### Q-065 · Villains and the big secret
+About: curse-on-the-shades, the-five-shades
+Q: The shades can only influence people. In present-day Bebartas, are there people influenced by Sgardosadir (or other shades), like followers or a cult?
+Answer: For Sgardosadir: none. Other shades: probably not, but there might be one when the user writes Caelum's story.
+Date: 2026-12-08
+Updated: sgardosadir.md, the-five-shades.md
+
+### Q-145 · Magic and swords
+About: sword-magic
+Q: "Ancient tech" might come from more eras than Aebartas. Which other old peoples or eras could have made ancient tech? (Maybe the historic group that failed, Q-139?)
+Answer: The witch's group too, and other regions. "Ancient tech is ancient tech", it's a big set.
+Date: 2026-12-08
+Updated: sword-magic.md, witch-hut.md, design/upgrades.md
+
+### Q-109 · Geography and regions
+About: roeirmith, old-roeirmith
+Q: Is the "lost land in the middle" of Roeirmith the place where old Roeirmith (the city in the exact middle of the world) was?
+Answer: Yes.
+Date: 2026-12-08
+Updated: roeirmith.md (draft link now canon), old-roeirmith.md
+
+### Q-182 · Religion and myths
+About: hyprocsagir, the-curse-on-the-library, curse-on-the-shades
+Q: Hyprocsagir had "many things to say before he was split". What were his other curses? (Known: the curse on the shades, and the curse on the library.)
+Answer: Those two (the curse on the shades, the curse on the library) for now. Maybe more in the future.
+Date: 2026-12-08
+Updated: the-curse-on-the-library.md
+
+### Q-181 · Religion and myths
+About: hyprocsagir, governor-of-triadex, library-books
+Q: The curse keeps everything about Hyprocsagir unknown outside the Library of Bebas. Does anyone outside it know he is still alive? Could the governor's library have something, or is that impossible because of the curse?
+Answer: No one knows. Impossible to know.
+Date: 2026-12-08
+Updated: library-books.md, the-curse-on-the-library.md
+
+### Q-184 · The main character
+About: caelums-cat, the-third-shade
+Q: "Kin" means "descendant". Is the name a hint (a descendant of whom)? Who named him: Caelum, or someone else?
+Answer: The name means "descendant", literally "descendant of the third shade", but don't read it like that: it means the third shade's tool or creation. His name is on his collar, so that is what Caelum calls him.
+Date: 2026-12-08
+Updated: caelums-cat.md, the-third-shade.md
+
+### Q-110 · Geography and regions
+About: bebartas, roeirmith
+Q: What does the player see at the edge of the Bebartas map: just sea, or can they see other islands or the lost land in the middle?
+Answer: The lost island is gone after the Guspov War. The player sees ocean: just sea and occasional islands (mockup terrain, not final).
+Date: 2026-12-08
+Updated: roeirmith.md, bebartas.md
+
+### Q-183 · Daily life and culture
+About: bebartas, thokabane
+Q: Steampunk mixed with medieval tech: what powers the machines (steam, coal, something from the fog, ancient tech)? Who builds them?
+Answer: "It just works": mechanical, electrical, batteries like in real life. Some use a form of energy processed by something. "Don't worry about that too much, it's a fantasy world."
+Date: 2026-12-08
+Updated: bebartas.md
+
+### Q-179 · Villains and the big secret
+About: entrance-to-the-dream, sgardosadir-old-body, library-of-bebas
+Q: With a physical body, Sgardosadir can enter a dream state and pass directly into the library. So what is Vertarin's secret entrance (in the dome) for? Does he have to do it at the entrance, or can he do it anywhere once he has a body?
+Answer: At the entrance only.
+Date: 2026-12-08
+Updated: entrance-to-the-dream.md, library-of-bebas.md, sgardosadir.md, sgardosadir-old-body.md
+
+### Q-178 · Religion and myths
+About: hyprocsagir, library-cast-into-dream, library-books
+Q: Hyprocsagir's curse from the Guspov War keeps everything about him unknown, except in the library. Is this the same curse he put on the library when he cast it into a dream (Q-027)? And is it the reason every word about him was changed to "he is dead" (Q-025)?
+Answer: Yes, the same curse. "Curses": he had many things to say before he was split.
+Date: 2026-12-08
+Updated: the-curse-on-the-library.md (new), library-cast-into-dream.md, library-of-bebas.md, hyprocsagir.md, library-books.md, order-of-this-world.md, curse-on-the-shades.md
+
+### Q-027 · Villains and the big secret
+About: library-of-bebas, library-cast-into-dream
+Q: What is the curse on the library? What does it do?
+Answer: Answered by Q-176 + Q-178: it orders that everything related to Hyprocsagir stays unknown to this world, except in the Library of Bebas.
+Date: 2026-12-08
+Updated: the-curse-on-the-library.md (new)
+
+### Q-025 · Religion and myths
+About: library-books, hyprocsagir
+Q: Who changed every word in the real world to "he is dead"? How? Does anyone outside the library know the truth?
+Answer: Answered by Q-178: Hyprocsagir's curse on the library (carried out by the order of this world). (Does anyone outside the library know the truth: Q-181.)
+Date: 2026-12-08
+Updated: library-books.md, the-curse-on-the-library.md
+
+### Q-146 · The main character
+About: caelums-cat
+Q: Does Caelum's cat have a name? What does it look like?
+Answer: Kin, an orange and white tabby (he). "Kin" means "descendant", from Old English cynn. "hes really really cute thoooo".
+Date: 2026-12-08
+Updated: caelums-cat.md
+
+### Q-173 · Factions and power
+About: governor-of-triadex, anomalies, unknown-force
+Q: How does the governor of Triadex know that the anomalies were human, and about the dome? Why does she keep it secret?
+Answer: Keeping it secret avoids distrust and chaos (like terrible news in the real world). The governor's place has its own library and she is a keen learner. Secret: the governor is the grandchild of a former witch member; nobody knows, because descendants of the witches' ancestral blood are considered a danger to this land. (User wrote "grandson" once; confirmed: she is a woman, a granddaughter.)
+Date: 2026-12-08
+Updated: governor-of-triadex.md, witch-hut.md
+
+### Q-141 · Daily life and culture
+About: bebartas
+Q: What is current-era technology like in Bebartas? For example: medieval, steampunk, modern, or a mix? (Swords are still used.)
+Answer: Mostly steampunk mixed with medieval-style tech: not futuristic, more barebones or brutal.
+Date: 2026-12-08
+Updated: bebartas.md, thokabane.md, design/upgrades.md
+
+### Q-113 · Villains and the big secret
+About: library-of-bebas, aebartasians, sgardosadir
+Q: The library is hidden within the dream. How is it hidden? What would make it no longer hidden (for example: all Aebartasians die, the curse breaks, something else)?
+Answer: Like Inception: you must dream inside a dream, much harder than one dream. One way in: a physical body in the real world entering a dream state passes the first dream directly into the library; that is why Sgardosadir wants his body back. It can't be unhidden, except if Hyprocsagir comes back (which first needs someone to get into the hidden library). Unhiding it may cause catastrophic events (later, Q-180).
+Date: 2026-12-08
+Updated: library-of-bebas.md, sgardosadir.md, sgardosadir-old-body.md
+
+### Q-176 · Religion and myths
+About: order-of-this-world, library-of-bebas, the-tale-of-aldir
+Q: Why did the order of this world redact the names in the history books? What is it trying to hide? Did it also change every word about Hyprocsagir to "he is dead" (Q-025)?
+Answer: Hyprocsagir's curse in the Guspov War ordered that everything related to him stays unknown to this world, except in the Library of Bebas. (Same curse as on the library? Q-178.)
+Date: 2026-12-08
+Updated: order-of-this-world.md, hyprocsagir.md, triadex.md, library-books.md
+
+### Q-162 · Religion and myths
+About: bebartas, the-five-shades, library-of-bebas
+Q: Do the people of Bebartas know about the shades (gods), Hyprocsagir or the library at all? Or only the tale of "Aldir"?
+Answer: Only from tales. Some histories have their own rendition; the tale of Aldir is one of them.
+Date: 2026-12-08
+Updated: bebartas.md, the-tale-of-aldir.md
+
+### Q-177 · Geography and regions
+About: bebartas, grappling-gun
+Q: The player can go to the nearby archipelagos (Q-137), but ships don't go there (Q-159). So how does Caelum get there? (Grappling gun, his own boat as a fisherman, something else?)
+Answer: Trading boats don't go there, but travelling boats do. At higher levels grappling might be more efficient. For now the archipelagos are just an outline with nothing there: "don't worry about it too much".
+Date: 2026-12-08
+Updated: bebartas.md, grappling-gun.md, design/world-size-and-updates.md
+
+### Q-175 · Ancient history
+About: bebartas-becomes-a-city-again, sgardosadir-falls-asleep, anomalies
+Q: Old canon: in the purge, ALL the people of the rebuilt city turned into anomalies. Now there were also survivors. Who were they? For example: people who were away from the city (at sea, travelling), or something else?
+Answer: People who were away from the city at the time of the purge.
+Date: 2026-12-08
+Updated: bebartas-becomes-a-city-again.md, bebartas.md, sgardosadir-falls-asleep.md
+
+### Q-174 · Religion and myths
+About: library-of-bebas, library-books, triadex
+Q: Who encrypted or redacted the names in the history books? Is it the same thing that changed every word about Hyprocsagir to "he is dead" (Q-025), or the order of this world, or people?
+Answer: The order of this world.
+Date: 2026-12-08
+Updated: order-of-this-world.md, triadex.md, library-of-bebas.md, bebartas.md, the-tale-of-aldir.md
+
+### Q-159 · Economy and survival
+About: bebartas, roeirmith
+Q: Who comes to Bebartas by ship? Traders from other islands of Roeirmith? Do the ships also travel to the nearby archipelagos?
+Answer: Traders only, plus cartels. Ships don't go to the archipelagos of Bebartas.
+Date: 2026-12-08
+Updated: bebartas.md, the-cartel.md
+
+### Q-108 · Daily life and culture
+About: bebartas, sgardosadir-falls-asleep
+Q: Who is "the ancestry line that lived after the purge"? Survivors of the purge, or people who came from another island later? How long after the purge was the new city built?
+Answer: Both: survivors and people who came from another island later. After about a hundred years it was considered a city again. (Survivors vs old canon "all turned into anomalies": Q-175.)
+Date: 2026-12-08
+Updated: bebartas-becomes-a-city-again.md (new), bebartas.md
+
+### Q-143 · The fog
+About: nithesa, aebartasians, sgardosadir
+Q: The dream has only Aebartas and its vicinity in it. So when the fog pops up far away (south, west of the island), what is Sgardosadir fighting there? Aebartasians who wander out into the empty dream land, or something else?
+Parked: 2026-12-07
+Note: "idk either tbh but it does that ig". Update 2026-12-08 (Q-161): in the dream, Aebartasians often wander along the old trade routes, so fog appears there. Maybe this answers it? Asked the user. User's afterthought: maybe the fog is a symbol of something else, like a multiverse of dreams that affect the real world. "come back to it later".
+Answer: Yes: the Aebartasians wander out into the rest of the dream and Sgardosadir fights them there. They can wander anywhere, but the old trade routes are the hotspots. (Also: the "tale in the historic books" that mentions the dome is the tale of Aldir.)
+Date: 2026-12-08
+Updated: nithesa.md, aebartasians.md, the-tale-of-aldir.md, unknown-force.md
+
+### Q-169 · Daily life and culture
+About: triadex, aebartas, bebartas
+Q: The government Triadex counts Aebartas as the "first order". So does it know that Aebartas and old Bebartas existed? (Old canon: normal people don't know that the anomalies were human, and Aebartas and Bebartas are unrelated in culture.)
+Answer: Common knowledge: it is in the history books. But most names are encrypted or redacted, so most names and exactly what happened can only be found inside the Library of Bebas.
+Date: 2026-12-08
+Updated: triadex.md, bebartas.md, library-of-bebas.md
+
+### Q-164 · Factions and power
+About: thokabane, main-character, anomalies, unknown-force
+Q: What do the Thokabane know: that anomalies were human (old canon: no one knows), the dome, the tale of "Aldir"? How do they treat Caelum: a helper, a stranger, a suspect?
+Answer: The Thokabane don't know the anomalies were human. The governor of Triadex (she; name later; the player meets her) knows but chose not to tell; same about the dome, which is only mentioned in the witch's alchemy book and the tale in the historic books. Some elders knew (it was spilled once in the past, never again). They first treat Caelum as an outlander to be watched and suspect him of being in the cartel; at the end he becomes a hero, "but not really" (later phases).
+Date: 2026-12-08
+Updated: thokabane.md, governor-of-triadex.md (new), the-witchs-alchemy-book.md (new), anomalies.md, bebartas.md, unknown-force.md, main-character.md, the-cartel.md
+
+### Q-170 · Villains and the big secret
+About: unknown-force, entrance-to-the-dream, bebartas
+Q: The dome stops only Caelum. So what happens when other people walk into it? Do they just walk through? Can they reach the entrance? Has anyone in Bebartas (the Thokabane?) seen it?
+Answer: Only Caelum is stopped. But someone in Bebartas has already seen the dome: a figure who died (after the purge), related to the witch's hut. Player's lore, for later (Q-172). The "hut" is a big structure with corrupted land and a sea of goo from a broken experiment.
+Date: 2026-12-08
+Updated: unknown-force.md, witch-hut.md, design/map-phase-2.md
+
+### Q-167 · Religion and myths
+About: aebartasians, anomalies, order-of-this-world
+Q: Reincarnation: the "bad" ones are reborn inside a dream. Where are the others reborn: in the real world, as new people? Do they remember anything? Who or what decides (the order of this world, something else)?
+Answer: Reborn in the real world: they forget their past lives (like Buddhists say). Reborn in the dreams: they vaguely remember, and become their own again until all their actions are forgiven. "Not really important, very minor details, but good to keep in mind."
+Date: 2026-12-08
+Updated: anomalies.md, aebartasians.md
+
+### Q-165 · Religion and myths
+About: triadex, order-of-this-world
+Q: Why is the government called Triadex, "The third order" / "the third law"? What were the first and the second? Is it connected to the order of this world, or to the three phases of Bebartas?
+Answer: Just phasing, nothing much: first = Aebartas, second = old Bebartas, third = current Bebartas.
+Date: 2026-12-08
+Updated: triadex.md, bebartas.md
+
+### Q-160 · Villains and the big secret
+About: unknown-force, main-character, entrance-to-the-dream
+Q: Caelum slams into the forcefield (the dome). Does it stop everyone who walks into it, or only some people? Has anyone in Bebartas seen it, and what do they think it is?
+Answer: It stops just Caelum, for whatever reason. User's thought (not canon): he was a failed reincarnation attempt into this world, so he has power beyond the world's understanding.
+Date: 2026-12-08
+Updated: unknown-force.md, main-character.md
+
+### Q-163 · Geography and regions
+About: thokabane, bebartas
+Q: Where are the Thokabane on the map? Only in the city, or also outposts or camps along the trade routes (where the fog is now)?
+Answer: Outposts and camps around their territory, and city guards. Some places they weren't allowed to guard, like the north-west (phase 2).
+Date: 2026-12-08
+Updated: thokabane.md, bebartas.md, design/map-phase-2.md
+
+### Q-161 · The fog
+About: nithesa, bebartas, sgardosadir
+Q: Recently the fog stopped appearing in the city and appears on the trade routes instead. Why? Sgardosadir's choice (old canon: the fog blocks travel), the military keeping it out, or something else?
+Answer: Both (Sgardosadir's choice and the Thokabane); we never know what he does down there. The trade routes being blocked is a coincidence: new Bebartas uses the same trade routes as Aebartas and old Bebartas, and in the dream state Aebartasians often wander there.
+Date: 2026-12-08
+Updated: nithesa.md, bebartas.md, aebartasians.md
+
+### Q-157 · Gods and shades
+About: the-third-shade, curse-on-the-shades, caelums-cat
+Q: Old canon: the shades cannot act directly, they can only influence people (the curse). How can a shade follow Caelum in secret as a cat? Does that break the curse, or is it a way around it?
+Answer: The cat is the shade's tool. That is another way around the curse. This shade is really smart (more in lore phase 2).
+Date: 2026-12-08
+Updated: the-third-shade.md, curse-on-the-shades.md, caelums-cat.md
+
+### Q-156 · Gods and shades
+About: the-third-shade, caelums-cat
+Q: Is the cat itself the shade (a shade in a cat's body), or is the shade only connected to the cat? And does "second shade" mean a number (shade no. 2 of the 5), or just "another shade" next to Sgardosadir?
+Answer: The shade is connected to the cat, not the cat itself ("think of it as Sandrone and Katheryne in Genshin"). "Second" only meant the second shade the user thought of. Shades are numbered by wake-up order: Sgardosadir is the fifth (last), this shade is the third. (Node renamed to "The third shade".)
+Date: 2026-12-08
+Updated: the-third-shade.md (renamed from the-second-shade.md), caelums-cat.md, the-five-shades.md, shades-wake-up.md, main-character.md, the-fog-takes-the-camp.md
+
+### Q-151 · Game mechanics in the lore
+About: main-character, sword-magic
+Q: Grappling guns are the main way to travel and fight. Are they current tech or ancient tech? Who makes them, and does everyone in Bebartas use them?
+Answer: Caelum already has it. From its description it is Aebartasian tech, and he is the only one who has it. User ideas (not canon): he travelled this land once, forgot everything in the purge and woke up here; or he died but couldn't return to the cycle of life. Backstory / lore phase 2.
+Date: 2026-12-08
+Updated: grappling-gun.md (new), main-character.md, design/grappling-guns.md, design/upgrades.md
+
+### Q-158 · Factions and power
+About: bebartas, nithesa, anomalies
+Q: The city of Bebartas has its own military setups against the fog. Who are they? Do they have a name? How do they fight in the fog, when normal people can't withstand it for long?
+Answer: The "military ground" is Thokabane ("fog destroyer"), under the government Triadex ("The third order" / "the third law"). Thokabanes are soldiers who fight and resolve the fog crisis inside or outside the city, with current tech, mostly long-range powerups. The player can use their tech too.
+Date: 2026-12-08
+Updated: thokabane.md (new), triadex.md (new), bebartas.md, nithesa.md, main-character.md, design/upgrades.md
+
+### Q-089 · Story structure and ending
+About: sgardosadir, aebartasians, nithesa
+Q: How many Aebartasians are still left in the dream when the game starts? What happens when the last one dies: does the fog end, and does Sgardosadir reach the library?
+Answer: A lot are still there. When Aebartasians die in the dream they get reincarnated ("the cycle of life", no further motive): a new life (the old person is gone), born somewhere else, some inside a dream depending on how bad they were in their "past lives" ("very bhudist"). Sgardosadir is still finding the library, like a progress bar: close, but missing key intel. That is where the player unknowingly helps him. Side lore idea: some weren't properly reincarnated.
+Date: 2026-12-08
+Updated: anomalies.md, aebartasians.md, nithesa.md, sgardosadir.md, design/side-quests.md
+
+### Q-104 · Story structure and ending
+About: main-character, bebartas
+Q: (User: "ask me again next sesh".) Rough order of the story: where does the player go first, in the middle, and at the end?
+Answer: Start: Caelum ventures north (tutorial: grappling, items), sees the ruined barrier and slams into the forcefield, doesn't know what it is and shrugs it off. Then he sees a massive city and goes there to learn about the fog. At first he knows nothing; he wants to learn about the fog and avenge his cat. Twist: the cat was another shade, following him in secret since it was presumed "dead". Middle and end: too early, many twists expected (Q-155).
+Date: 2026-12-08
+Updated: main-character.md, unknown-force.md, caelums-cat.md, the-fog-takes-the-camp.md, the-five-shades.md, the-second-shade.md (new, later renamed the-third-shade.md)
+
+### Q-150 · Economy and survival
+About: bebartas
+Q: Bebartas is a harbour city (like Liyue). Who comes by ship: traders from other islands? Do ships still sail with the fog around? What does Bebartas trade?
+Answer: If fog persists inside the city, no ships may anchor there. There are sailing ships. Bebartas trades wood, flour, spices and rice/rye (forests and plains). A cartel ("Breaking Bad style") gets its own place on the map in phase 2; present lore, not "past" lore. (Who comes by ship: Q-159.)
+Date: 2026-12-08
+Updated: bebartas.md, nithesa.md, the-cartel.md (new), design/map-phase-2.md (new)
+
+### Q-019 · Daily life and culture
+About: bebartas, nithesa
+Q: How do normal people in Bebartas live with the fog? Do they know about Sgardosadir, the shades or the library?
+Answer: "Sgardosadir" is never mentioned in new Bebartas. An old tale says he was named "Aldir" (Caelum will know him as Aldir; cryptic, distorted history; foreshadowing; very important for later, Q-152). People know about the fog, but think it is a supernatural event from a witch hut in the south-west (phase 2 map, lore in the purge → present timeframe). The city's own military setups handled fog in the city. Recently the fog doesn't appear in the city at all, only outside, where the trade routes are. (Shades and library: Q-162.)
+Date: 2026-12-08
+Updated: bebartas.md, nithesa.md, sgardosadir.md, the-tale-of-aldir.md (new), witch-hut.md (new), design/map-phase-2.md (new)
+
+### Q-147 · Geography and regions
+About: the-fog-takes-the-camp, the-lighthouse
+Q: Caelum's fishing camp is on the south cliffs, and the lighthouse is on a south-east cliff. Are they close to each other? Can he see the lighthouse from his camp?
+Answer: Yes, he can see it, but far away. As a foreshadow.
+Date: 2026-12-08
+Updated: the-lighthouse.md, the-fog-takes-the-camp.md, main-character.md
 
 ### Q-103 · Game mechanics in the lore
 About: main-character, nithesa
@@ -852,29 +1115,101 @@ Updated: library-of-bebas.md, library-cast-into-dream.md, sgardosadir.md, the-fi
 
 ## Parked
 
+### Q-189 · Geography and regions
+About: bebartas, thokabane
+Q: Are there other towns or villages on the island besides the city of Bebartas? Where do the trade routes go (farms, forests, other towns, the harbour)?
+Parked: 2026-12-08
+Note: User: "probably but its on the west side so lets not talk about that for now". Phase 2.
+
+### Q-144 · Geography and regions
+About: bebartas
+Q: What are the nearby archipelagos for? (Side quests, secrets, a place for the other timeline, later DLC…?) No rush.
+Parked: 2026-12-08
+Note: User (Q-177): "in this current stage, the archipelagos will just be an outline without anything there so dont worry about it too much at this time".
+
+### Q-180 · Villains and the big secret
+About: library-of-bebas, hyprocsagir
+Q: Unhiding the library may cause catastrophic events. What would happen?
+Parked: 2026-12-08
+Note: User: "thats for later".
+
+### Q-172 · Story structure and ending
+About: unknown-force, witch-hut
+Q: Who is the figure who saw the dome (died after the purge, related to the witch's hut)?
+Parked: 2026-12-08
+Note: User: "we can touch that later cus it will the player's lore when they play the game".
+
+### Q-090 · Story structure and ending
+About: main-character, sgardosadir
+Q: When and how does the player learn that clearing the fog helped Sgardosadir? Who or what tells them (a book, an Aebartasian, Sgardosadir himself)?
+Parked: 2026-12-08
+Note: User: "this is far far far in the future. its gonna be revealed at some point but thats for later really ... i only have a vague idea of it so chillout".
+
+### Q-105 · Story structure and ending
+About: main-character, sgardosadir
+Q: How does the game end? Does Sgardosadir win, does Caelum stop him, or something else?
+Parked: 2026-12-08
+Note: Parked by Claude together with Q-090 (the user's journey is still vague). Bring back when the user is ready.
+
+### Q-171 · Geography and regions
+About: thokabane, bebartas
+Q: Why weren't the Thokabane allowed to guard the north-west of the island? Who or what is there?
+Parked: 2026-12-08
+Note: Phase 2.
+
+### Q-166 · Gods and shades
+About: the-third-shade, caelums-cat, main-character
+Q: The third shade: what is its name, what is it the shade of (Sgardosadir is greed), and why does it follow Caelum with the cat?
+Parked: 2026-12-08
+Note: Lore phase 2. User: "this shade is really smart but thats for lore phase 2".
+
+### Q-168 · Monsters and anomalies
+About: aebartasians, anomalies
+Q: Some Aebartasians weren't properly reincarnated. Who are they, what happened to them, and where can the player find them?
+Parked: 2026-12-08
+Note: User: "another note to the story ig". Side lore.
+
+### Q-152 · Villains and the big secret
+About: the-tale-of-aldir, sgardosadir, main-character
+Q: (VERY IMPORTANT, for later.) What does the old tale of "Aldir" say? How is its history different from the real timeline? Where and how does Caelum hear it? (Fun detail: "Sgardos-adir" ends in "adir". On purpose?)
+Parked: 2026-12-08
+Note: User: "keep this as a very important lore question in the future ... which i will think of it later. its foreshadowing again".
+
+### Q-153 · Geography and regions
+About: witch-hut, nithesa
+Q: The witch hut in the south-west: who lived there, what happened there (between the purge and the present), and why do people think the fog comes from it?
+Parked: 2026-12-08
+Note: For the phase 2 map. Update 2026-12-08 (Q-173): descendants of the witches' ancestral blood are considered a danger to this land; the governor of Triadex is secretly a grandchild of a former member. Earlier update 2026-12-08: the "hut" is a big structure with corrupted land and a sea of goo from a broken experiment; the witch wrote an alchemy book that mentions the dome.
+
+### Q-154 · Factions and power
+About: the-cartel, bebartas
+Q: The cartel ("Breaking Bad style"): who are they, what do they sell or smuggle, and where is their place on the map?
+Parked: 2026-12-08
+Note: For the phase 2 map. Present lore, not "past" lore.
+
+### Q-155 · Story structure and ending
+About: main-character, sgardosadir
+Q: The middle and the end of Caelum's journey: where does he go after the city, and how does it end?
+Parked: 2026-12-08
+Note: User: "hard to grasp at this current stage of story and world building since i expect alot of twists and holy foreshadowing". Update 2026-12-08: at the end (of this part) he becomes a hero, "but not really", since something big might happen after that.
+
 ### Q-142 · Villains and the big secret
 About: the-lighthouse, sgardosadir, dream-infiltration
 Q: The lighthouse links to a dream, and its story is told only in side quests. Which dream: the dream of Aebartas, Sgardosadir's dream, or another one? Do any of Claude's ideas (A to D in the "Side quests" design note) feel right?
 Parked: 2026-12-07
 Note: "shelf it for now".
 
-### Q-143 · The fog
-About: nithesa, aebartasians, sgardosadir
-Q: The dream has only Aebartas and its vicinity in it. So when the fog pops up far away (south, west of the island), what is Sgardosadir fighting there? Aebartasians who wander out into the empty dream land, or something else?
-Parked: 2026-12-07
-Note: "idk either tbh but it does that ig". User's afterthought: maybe the fog is a symbol of something else, like a multiverse of dreams that affect the real world. "come back to it later".
-
 ### Q-149 · Story structure and ending
 About: caelums-cat, main-character
 Q: The cat is a huge foreshadow and appears throughout the story. How? (As a ghost, in dreams, as an anomaly, in memories…?)
 Parked: 2026-12-07
-Note: User: "idk how to do it yet".
+Note: User: "idk how to do it yet". Update 2026-12-08: the cat was another shade and follows Caelum in secret (the-third-shade.md). How it appears: still later.
 
 ### Q-139 · Story structure and ending
 About: the-other-timeline, sword-magic
 Q: The historic group that tried something and failed miserably: who were they, what did they try, and how did the prototype god-killing sword get left behind?
 Parked: 2026-12-07
-Note: User's idea from Q-130. "lets save that for later".
+Note: User's idea from Q-130. "lets save that for later". Update 2026-12-08: confirmed tied to the witch's hut (south-west, phase 2); the "witch" is this group, so the name will change.
 
 ### Q-107 · Geography and regions
 About: bebartas
@@ -910,5 +1245,4 @@ Note: Save for another session. User idea (2026-12-06): when revived, Hyprocsagi
 About: the-five-shades
 Q: What are the other 4 shades, and where are they now?
 Parked: 2026-12-06
-Note: Not decided. Some shades might step into this story. The game might become a series.
-
+Note: Not decided. Some shades might step into this story. The game might become a series. Update 2026-12-08: a second shade is connected to Caelum's cat (the-third-shade.md).

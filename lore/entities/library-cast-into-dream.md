@@ -13,11 +13,10 @@ links:
   - to: hyprocsagir
     label: done by
 ---
-[[hyprocsagir]] stored himself as a soul inside the [[library-of-bebas]]. Then [[aebartas]] (the first phase of [[bebartas]], with the library) was cast into a dream, and he put a curse on it. Only the main city was cast; the nature around it stayed. The city turned into nothing. Some ruins persist, but it is just grass fields.
+[[hyprocsagir]] stored himself as a soul inside the [[library-of-bebas]]. Then [[aebartas]] (the first phase of [[bebartas]], with the library) was cast into a dream, and he put a curse on it: [[the-curse-on-the-library]]. It orders that everything related to him stays unknown to this world, except in the library. Only the main city was cast; the nature around it stayed. The city turned into nothing. Some ruins persist, but it is just grass fields.
 
 Inside the dream, the library (with the [[tower-of-bebas]]) was still standing, in the middle of the city. It stayed like that until after [[sgardosadir-falls-asleep|the purge]].
 
 **Why:** he realized that [[humanity]] could become more powerful than him if his soul was taken into the hands of humanity. Humanity had used the [[world-elixir]] on him, and its physical form is within him. So he needed to seal himself, to prevent humanity from getting his soul and transcending like he did.
 
 ## Open
-- What is the curse?

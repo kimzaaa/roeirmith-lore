@@ -7,6 +7,7 @@ import { parse as parseYaml } from 'yaml';
 import { marked } from 'marked';
 import { DESIGN_STATUSES, ENTITY_TYPES, STATUSES } from '../src/types.ts';
 import type {
+  Brief,
   DesignNote,
   DesignStatus,
   Entity,
@@ -244,7 +245,7 @@ function loadProgress(file: string, questions: LoreData['questions'], warnings: 
   for (const line of lines) {
     const g = /^## Goal:\s*(.+)$/.exec(line);
     if (g) {
-      goal = { title: g[1].trim(), intro: '', sections: [], percent: 0, done: 0, total: 0 };
+      goal = { title: g[1].trim(), intro: '', sections: [], briefs: [], percent: 0, done: 0, total: 0 };
       section = null;
       goals.push(goal);
       continue;
@@ -305,6 +306,44 @@ function loadProgress(file: string, questions: LoreData['questions'], warnings: 
   return goals;
 }
 
+/**
+ * Reference sheets in lore/briefs/*.md. Frontmatter: title, goal (the goal title in progress.md), summary.
+ * Each brief is attached to its goal and shown as a collapsible box in the Progress tab.
+ */
+function attachBriefs(dir: string, goals: ProgressGoal[], entities: Entity[], warnings: string[]): void {
+  if (!fs.existsSync(dir)) return;
+  const warn = (m: string) => warnings.push(m);
+  const names = new Map(entities.map((e) => [e.slug, e.name]));
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort()) {
+    const where = `briefs/${file}`;
+    const m = FRONTMATTER.exec(fs.readFileSync(path.join(dir, file), 'utf8'));
+    if (!m) {
+      warn(`${where}: no YAML frontmatter (must start with ---)`);
+      continue;
+    }
+    let fm: Record<string, unknown>;
+    try {
+      fm = (parseYaml(m[1]) ?? {}) as Record<string, unknown>;
+    } catch (e) {
+      warn(`${where}: YAML error: ${(e as Error).message.split('\n')[0]}`);
+      continue;
+    }
+    const goalTitle = asString(fm.goal);
+    const goal = goals.find((g) => g.title === goalTitle);
+    if (!goal) {
+      warn(`${where}: "goal" must match a goal title in progress.md (got "${goalTitle}")`);
+      continue;
+    }
+    const brief: Brief = {
+      slug: file.replace(/\.md$/, ''),
+      title: asString(fm.title) || file,
+      summary: asString(fm.summary),
+      html: renderBody(m[2], names, warn, where),
+    };
+    goal.briefs.push(brief);
+  }
+}
+
 function loadSessions(dir: string): Session[] {
   if (!fs.existsSync(dir)) return [];
   return fs
@@ -331,11 +370,13 @@ export function loadLore(loreDir: string): LoreData {
       }
     }
   }
+  const progress = loadProgress(path.join(loreDir, 'progress.md'), questions, warnings);
+  attachBriefs(path.join(loreDir, 'briefs'), progress, entities, warnings);
   return {
     entities,
     questions,
     design: loadDesign(path.join(loreDir, 'design'), entities, warnings),
-    progress: loadProgress(path.join(loreDir, 'progress.md'), questions, warnings),
+    progress,
     sessions: loadSessions(path.join(loreDir, 'sessions')),
     warnings,
     builtAt: new Date().toISOString(),

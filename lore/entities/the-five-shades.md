@@ -21,12 +21,17 @@ Before he split, Hyprocsagir put [[curse-on-the-shades|a curse on the shades]]: 
 
 In the present day, the shades are still completely apart.
 
+Followers: Sgardosadir has none. Other shades: the user doesn't think so, but there "might be one" when writing Caelum's story. (Q-065)
+
 When everything is combined, all the shades cease to exist (Sgardosadir too).
 
 Known shades:
 - [[sgardosadir]], "the Shade of Greed".
+- [[the-third-shade]]: the **third** to wake up. Uses [[caelums-cat|Caelum's cat]] as its tool. Really smart. More in lore phase 2.
 
-The other 4 are not decided yet. Some of them might step into this story (not decided). The game might grow into a series, so they can be saved for later.
+**Numbering:** the shades are numbered by the time each one woke up. Sgardosadir is the **fifth** (the last). The cat's shade is the **third**.
+
+The others are not decided yet. Some of them might step into this story (not decided). The game might grow into a series, so they can be saved for later.
 
 ## Open
 - What are the other 4 shades, and where are they now? (Parked: Q-003)

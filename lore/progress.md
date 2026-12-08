@@ -18,7 +18,7 @@ When this reaches 100%, Claude gives the user an overview of everything they wro
 - [ ] What kinds of land are in Bebartas (forest, coast, mountains …)? (Q-099)
 - [x] The shape of the island (like Albania, but an island)
 - [ ] The nearby archipelagos (Q-137)
-- [ ] The subregions of Bebartas: names and land types (Q-107)
+- [x] The subregions of Bebartas: names and land types (decided while drawing the map, 2026-12-08; Q-107 stays parked)
 - [ ] How big the game map is, compared to the lore size (Q-116)
 
 ### Places on the map
@@ -41,7 +41,6 @@ When this reaches 100%, Claude gives the user an overview of everything they wro
 - [ ] How fog spots are placed all over the island (Q-138, Q-143)
 - [ ] Can the fog come back after it is cleared? (Q-009)
 - [ ] How many Aebartasians (fog areas) are left when the game starts (Q-089)
-- [ ] Where the Vertarin superboss fight is (Q-092, Q-127, Q-130)
 
 ### Getting around
 - [ ] Respawn: can Caelum die and come back, and why (Q-017)
@@ -49,8 +48,6 @@ When this reaches 100%, Claude gives the user an overview of everything they wro
 
 ### Story path
 - [ ] Why Caelum is in Bebartas, and what he wants (Q-016)
-- [ ] Rough order of the story: where the player goes first, in the middle, at the end (Q-104)
-- [ ] When the player learns that clearing the fog helped Sgardosadir (Q-090)
 
 ## Goal: Core story (enough to start building the game)
 The main story, villain and hero, clear enough to start making the game.
@@ -79,6 +76,10 @@ The main story, villain and hero, clear enough to start making the game.
 - [ ] Respawn in the lore (Q-017)
 - [ ] Why swords have magic (Q-012)
 - [ ] God-killing swords, and if Caelum can use one (Q-132)
+
+### Story path (moved from the map goal, 2026-12-08)
+- [ ] Where the Vertarin superboss fight is (Q-092, Q-127, Q-130)
+- [ ] Rough order of the story: where the player goes first, in the middle, at the end (Q-104, Q-155)
 
 ### The ending
 - [ ] What happens when the last Aebartasian dies (Q-089)

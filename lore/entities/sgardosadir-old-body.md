@@ -13,6 +13,8 @@ Before the purge, [[sgardosadir]] was a physical being. After [[sgardosadir-fall
 
 He needs a physical body. Finding his old body back is one of the main reasons for the fog ([[nithesa]]).
 
+**Why the body (Q-113):** getting into the hidden library is like dreaming inside a dream. With a **physical body in the real world**, he can **enter a dream state from there**, and that **passes the first dream state directly into the [[library-of-bebas|library]]**. This works **only at the [[entrance-to-the-dream|entrance]]**. That is why he wants his body back after the purge.
+
 Its origins are unknown. But it is recorded in the [[library-of-bebas]] (as he thinks).
 
 ## Open

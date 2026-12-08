@@ -23,6 +23,7 @@ The user uses Claude Code as their **lore interviewer and lore partner**. Claude
 - `lore/design/<slug>.md` — game design notes: why a feature exists (lore reason + player reason). Shown in the "Design" tab.
 - `lore/questions.md` — the question queue: "Next up", "Answered", "Parked".
 - `lore/progress.md` — goals with checklists (for example "Ready to design the world map"). Shown in the "Progress" tab and in the top bar. Not canon, a planning list.
+- `lore/briefs/<slug>.md` — reference sheets for a goal (for example the map brief). Frontmatter: `title`, `goal` (exact goal title from progress.md), `summary`. Shown as a collapsible box under that goal in the "Progress" tab. Only canon; mark open choices as *(your choice)*. Keep it up to date when the canon it covers changes.
 - `lore/sessions/YYYY-MM-DD.md` — a short log for each session day.
 - `lore/sessions/publishes.md` — a list of every publish to GitHub Pages (date, commit).
 - `src/` — the website (Vite + TypeScript + Cytoscape.js).

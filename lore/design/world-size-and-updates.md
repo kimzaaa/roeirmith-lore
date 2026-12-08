@@ -11,4 +11,4 @@ about: [bebartas, roeirmith]
 - So: "don't worry too much" about the size.
 
 ## How it fits the lore
-[[roeirmith]] is made of islands around a lost land in the middle. The player travels from one big island to the next. The nearby archipelagos and the free west side of Bebartas can come in later updates.
+[[roeirmith]] is made of islands around a lost land in the middle. The player travels from one big island to the next. The nearby archipelagos and the free west side of Bebartas can come in later updates. For now the archipelagos are **just an outline**, with nothing there (2026-12-08). The player gets there by travelling boat (trading boats don't go there), or later by grappling.

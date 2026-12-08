@@ -13,6 +13,6 @@ Old Roeirmith was a city in the exact middle of the world ([[roeirmith]]).
 
 [[argania]] and [[hyprocsagir]] came from the bloodline of old Roeirmith's kings.
 
-It was destroyed during the [[guspov-war]]. Right now it is gone, with no traces of it.
+It was destroyed during the [[guspov-war]]. Right now it is gone, with no traces of it. It stood on the **lost land in the middle** of Roeirmith; the islands (like [[bebartas]]) are around it. (Q-109)
 
 Not to be confused with [[bebartas]], where the game takes place.

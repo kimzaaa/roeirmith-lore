@@ -17,5 +17,11 @@ After [[hyprocsagir-splits|Hyprocsagir split]], [[the-five-shades|the shades]] w
 
 He also learned about [[curse-on-the-shades|the curse on the shades]].
 
+## The order
+The shades are numbered by the time each one woke up.
+- **Third:** [[the-third-shade]] (the shade connected to Caelum's cat).
+- **Fifth (last):** [[sgardosadir]].
+- First, second and fourth: not decided yet.
+
 ## Open
-- Why did they sleep so long? In what order did they wake? (Q-059)
+- Why did they sleep so long? Who woke up first, second and fourth? (Q-059)

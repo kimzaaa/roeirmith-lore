@@ -1121,3 +1121,71 @@ a.tag:hover {
     width: 60px;
   }
 }
+
+/* ---------- Briefs (collapsible reference sheets in the Progress tab) ---------- */
+.brief {
+  margin: 0.9rem 0 1.1rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.brief summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.7rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.brief summary::-webkit-details-marker {
+  display: none;
+}
+
+.brief-title {
+  font-weight: 600;
+  color: #e6ecf2;
+}
+
+.brief-title::before {
+  content: '▸ ';
+  color: var(--gold);
+}
+
+.brief[open] .brief-title::before {
+  content: '▾ ';
+}
+
+.brief-summary {
+  font-size: 0.85rem;
+  color: var(--muted, #9aa7b4);
+}
+
+.brief > .prose {
+  padding: 0 1rem 1rem;
+}
+
+.brief pre {
+  overflow-x: auto;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  background: var(--bg-3);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.brief table {
+  border-collapse: collapse;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+}
+
+.brief th,
+.brief td {
+  border: 1px solid var(--line);
+  padding: 0.35rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}

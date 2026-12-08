@@ -82,11 +82,20 @@ export interface ProgressSection {
   percent: number;
 }
 
+/** A reference sheet for a goal (lore/briefs/<slug>.md), shown as a collapsible box. */
+export interface Brief {
+  slug: string;
+  title: string;
+  summary: string;
+  html: string;
+}
+
 /** One goal = one progress bar. */
 export interface ProgressGoal {
   title: string;
   intro: string;
   sections: ProgressSection[];
+  briefs: Brief[];
   percent: number;
   done: number;
   total: number;
