@@ -1189,3 +1189,140 @@ a.tag:hover {
   text-align: left;
   vertical-align: top;
 }
+
+/* ---------- World map (timeline of map updates) ---------- */
+.map-timeline .map-entry {
+  margin-bottom: 3rem;
+}
+
+.map-latest-marker {
+  background: var(--gold);
+}
+
+.map-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.map-version,
+.map-latest {
+  font-size: 0.72rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.map-latest {
+  color: var(--gold);
+  border-color: #e3c16f66;
+}
+
+.map-summary {
+  margin: 0 0 0.9rem;
+  color: #d3dbe4;
+}
+
+.map-figure {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #2a6b73;
+  cursor: zoom-in;
+}
+
+.map-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.map-zoom-hint {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--text);
+  background: rgba(10, 13, 17, 0.75);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.map-figure:hover .map-zoom-hint,
+.map-figure:focus-visible .map-zoom-hint {
+  opacity: 1;
+}
+
+.map-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  background: rgba(5, 7, 10, 0.92);
+}
+
+.map-lightbox[hidden] {
+  display: none;
+}
+
+.map-lb-scroll {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  padding: 1rem;
+}
+
+.map-lb-scroll img {
+  margin: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.map-lightbox.zoomed .map-lb-scroll img {
+  max-width: none;
+  max-height: none;
+  width: 200%;
+  cursor: zoom-out;
+}
+
+.map-lb-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  color: var(--text);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.map-lb-hint {
+  margin: 0;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}

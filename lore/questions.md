@@ -9,6 +9,26 @@ How this file works:
 
 ## Next up
 
+### Q-190 · Geography and regions
+About: bebartas, aebartas, entrance-to-the-dream
+Q: On the first map: is region 2, "Old Bebartas", where the ruins (old Aebartas + rebuilt Bebartas) and the dome are?
+
+### Q-191 · Geography and regions
+About: main-character, unknown-force
+Q: On the first map, the walk from the camp (south) to the dome crosses all of Oedeland. Is that whole walk the tutorial? Or does the tutorial end earlier, and the dome is the first big moment after it?
+
+### Q-192 · Geography and regions
+About: witch-hut, bebartas
+Q: Is the witch's hut in Thanathea (region 8, south-west)? Does the name come from "Thanatos" (death)?
+
+### Q-193 · Geography and regions
+About: bebartas, main-character
+Q: Spelling: "Forlon Reach" or "Forlorn Reach"? Is the whole detailed start area (rivers, grey patches, yellow coast) part of it? What are the grey patches and the yellow strip (cliffs? beach?)?
+
+### Q-194 · Geography and regions
+About: bebartas
+Q: What kind of land is Oedeland (plains, forest, swamp…)? Does the name mean something? (Öde = "desolate" in German.)
+
 ### Q-097 · The main character
 About: main-character
 Q: Caelum sounds like caecus ("blind") and comes from caelare ("to hide"). Is that on purpose, for example Caelum is "blind" to the truth that he is helping Sgardosadir?

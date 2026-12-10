@@ -106,8 +106,22 @@ export interface Session {
   title: string;
 }
 
+/** One version of the world map (lore/maps/<slug>.md + its image). Shown in the "Map" tab. */
+export interface MapUpdate {
+  slug: string;
+  title: string;
+  date: string;
+  /** Short label like "v1" or "First draft". */
+  version: string;
+  summary: string;
+  /** URL of the image, relative to the site ("maps/<file>"), or "" if none. */
+  image: string;
+  html: string;
+}
+
 export interface LoreData {
   entities: Entity[];
+  maps: MapUpdate[];
   questions: { next: Question[]; answered: Question[]; parked: Question[] };
   design: DesignNote[];
   progress: ProgressGoal[];

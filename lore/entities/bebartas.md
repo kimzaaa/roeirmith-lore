@@ -34,6 +34,18 @@ Roeirmith is built of islands around a lost land in the middle, and Bebartas is 
 
 **At the edge of the map:** ocean, just sea and occasional islands (mockup terrain for now). The lost land is gone since the Guspov War. (Q-110)
 
+## The subregions (first map draft, 2026-12-09)
+From the user's first drawing of the map (see the **Map** tab). Not finished yet.
+1. **Bebartas city**: north-east coast.
+2. **Old Bebartas**: north, in the middle.
+3. **Oedeland**: the center, the biggest region.
+4. and 5. *(names to be decided)*: the east.
+6. **Kryptopharos**: south-east.
+7. **Forlon Reach**: south, near the coast. The player starts at the bottom of the map.
+8. **Thanathea**: south, west of Forlon Reach.
+
+The big regions in the west and north-west have no names yet ("to be determined in the future").
+
 ## Places with story: the 4 landmarks
 These places are at different places throughout the island:
 - **The ruins** of [[aebartas]] and the rebuilt Bebartas. Same location, and it covers a huge space. In the **center** of the island, a bit to the north. Near the middle only a few stones are left; further out there is more structure.
@@ -112,5 +124,5 @@ Current tech in Bebartas is **mostly steampunk, mixed with medieval-style tech**
 
 ## Open
 - What are the nearby archipelagos for? (Q-144)
-- What are the subregions? (Q-107)
+- What is in each subregion, and what kind of land is it? (Q-190 to Q-194)
 - Why is Bebartas the most important city?

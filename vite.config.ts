@@ -1,8 +1,18 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
-import { loadLore } from './tools/lore.ts';
+import { loadLore, MAP_IMAGE } from './tools/lore.ts';
 
 const LORE_DIR = path.resolve(import.meta.dirname, 'lore');
+const MAPS_DIR = path.join(LORE_DIR, 'maps');
+const MIME: Record<string, string> = {
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.gif': 'image/gif',
+  '.svg': 'image/svg+xml',
+};
 
 /**
  * Serves the lore as /lore.json.
@@ -18,6 +28,15 @@ function lorePlugin(): Plugin {
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         res.setHeader('Cache-Control', 'no-store');
         res.end(JSON.stringify(loadLore(LORE_DIR)));
+      });
+      // Map images from lore/maps, at /maps/<file>.
+      server.middlewares.use('/maps/', (req, res, next) => {
+        const name = decodeURIComponent((req.url ?? '').split('?')[0].replace(/^\//, ''));
+        const file = path.join(MAPS_DIR, name);
+        if (!MAP_IMAGE.test(name) || name.includes('/') || name.includes('\\') || !fs.existsSync(file)) return next();
+        res.setHeader('Content-Type', MIME[path.extname(name).toLowerCase()] ?? 'application/octet-stream');
+        res.setHeader('Cache-Control', 'no-store');
+        fs.createReadStream(file).pipe(res);
       });
       let timer: ReturnType<typeof setTimeout> | undefined;
       const onChange = (file: string) => {
@@ -35,6 +54,11 @@ function lorePlugin(): Plugin {
       const data = loadLore(LORE_DIR);
       for (const w of data.warnings) this.warn(`lore: ${w}`);
       this.emitFile({ type: 'asset', fileName: 'lore.json', source: JSON.stringify(data) });
+      if (fs.existsSync(MAPS_DIR)) {
+        for (const name of fs.readdirSync(MAPS_DIR).filter((f) => MAP_IMAGE.test(f))) {
+          this.emitFile({ type: 'asset', fileName: `maps/${name}`, source: fs.readFileSync(path.join(MAPS_DIR, name)) });
+        }
+      }
     },
   };
 }

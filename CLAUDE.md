@@ -24,6 +24,7 @@ The user uses Claude Code as their **lore interviewer and lore partner**. Claude
 - `lore/questions.md` — the question queue: "Next up", "Answered", "Parked".
 - `lore/progress.md` — goals with checklists (for example "Ready to design the world map"). Shown in the "Progress" tab and in the top bar. Not canon, a planning list.
 - `lore/briefs/<slug>.md` — reference sheets for a goal (for example the map brief). Frontmatter: `title`, `goal` (exact goal title from progress.md), `summary`. Shown as a collapsible box under that goal in the "Progress" tab. Only canon; mark open choices as *(your choice)*. Keep it up to date when the canon it covers changes.
+- `lore/maps/<YYYY-MM-DD>-<slug>.md` + an image in the same folder — one file per **version of the world map**. Shown in the "Map" tab as a timeline of updates (newest on top). Frontmatter: `title`, `date`, `version` (like "Draft 2"), `image` (the image file name), `summary`. Body: what is new in this version, what fits the canon, what is not on the map yet, and `## Open` (with question IDs). Never delete old versions: a new drawing = a new file. Only describe what the user drew or said; guesses become questions.
 - `lore/sessions/YYYY-MM-DD.md` — a short log for each session day.
 - `lore/sessions/publishes.md` — a list of every publish to GitHub Pages (date, commit).
 - `src/` — the website (Vite + TypeScript + Cytoscape.js).

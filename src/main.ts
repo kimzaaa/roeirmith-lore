@@ -7,6 +7,7 @@ import { timelineView } from './views/timeline';
 import { codexView } from './views/codex';
 import { questionsView } from './views/questions';
 import { designView } from './views/design';
+import { mapsView } from './views/maps';
 import { progressBar, progressView } from './views/progress';
 
 export interface Backlink {
@@ -27,10 +28,11 @@ export interface ViewInstance {
   destroy?(): void;
 }
 
-type ViewName = 'web' | 'timeline' | 'codex' | 'questions' | 'design' | 'progress';
+type ViewName = 'web' | 'timeline' | 'map' | 'codex' | 'questions' | 'design' | 'progress';
 const VIEWS: Record<ViewName, (root: HTMLElement, ctx: Ctx) => ViewInstance> = {
   web: graphView,
   timeline: timelineView,
+  map: mapsView,
   codex: codexView,
   questions: questionsView,
   design: designView,

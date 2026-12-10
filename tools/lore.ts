@@ -14,6 +14,7 @@ import type {
   EntityType,
   LoreData,
   LoreLink,
+  MapUpdate,
   ProgressGoal,
   ProgressItem,
   ProgressSection,
@@ -344,6 +345,51 @@ function attachBriefs(dir: string, goals: ProgressGoal[], entities: Entity[], wa
   }
 }
 
+export const MAP_IMAGE = /\.(png|jpe?g|webp|gif|svg)$/i;
+
+/**
+ * Map versions in lore/maps/<slug>.md. Frontmatter: title, date, version, image (a file in lore/maps), summary.
+ * Newest first. The images are served at maps/<file> (see vite.config.ts).
+ */
+function loadMaps(dir: string, entities: Entity[], warnings: string[]): MapUpdate[] {
+  if (!fs.existsSync(dir)) return [];
+  const warn = (m: string) => warnings.push(m);
+  const names = new Map(entities.map((e) => [e.slug, e.name]));
+  const maps: MapUpdate[] = [];
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
+    const where = `maps/${file}`;
+    const m = FRONTMATTER.exec(fs.readFileSync(path.join(dir, file), 'utf8'));
+    if (!m) {
+      warn(`${where}: no YAML frontmatter (must start with ---)`);
+      continue;
+    }
+    let fm: Record<string, unknown>;
+    try {
+      fm = (parseYaml(m[1]) ?? {}) as Record<string, unknown>;
+    } catch (e) {
+      warn(`${where}: YAML error: ${(e as Error).message.split('\n')[0]}`);
+      continue;
+    }
+    const image = asString(fm.image);
+    if (image) {
+      if (!MAP_IMAGE.test(image) || image.includes('/') || image.includes('\\')) warn(`${where}: "image" must be an image file name in lore/maps (got "${image}")`);
+      else if (!fs.existsSync(path.join(dir, image))) warn(`${where}: image "${image}" not found in lore/maps`);
+    }
+    const date = asString(fm.date);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) warn(`${where}: "date" must look like 2026-12-09`);
+    maps.push({
+      slug: file.replace(/\.md$/, ''),
+      title: asString(fm.title) || file,
+      date,
+      version: asString(fm.version),
+      summary: asString(fm.summary),
+      image: image ? `maps/${encodeURIComponent(image)}` : '',
+      html: renderBody(m[2], names, warn, where),
+    });
+  }
+  return maps.sort((a, b) => b.date.localeCompare(a.date) || b.slug.localeCompare(a.slug));
+}
+
 function loadSessions(dir: string): Session[] {
   if (!fs.existsSync(dir)) return [];
   return fs
@@ -374,6 +420,7 @@ export function loadLore(loreDir: string): LoreData {
   attachBriefs(path.join(loreDir, 'briefs'), progress, entities, warnings);
   return {
     entities,
+    maps: loadMaps(path.join(loreDir, 'maps'), entities, warnings),
     questions,
     design: loadDesign(path.join(loreDir, 'design'), entities, warnings),
     progress,
