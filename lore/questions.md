@@ -9,6 +9,46 @@ How this file works:
 
 ## Next up
 
+### Q-195 · Bosses
+About: anomalies, main-character
+Q: How many main bosses do you want in the first version of the game? (Each boss is a lot of work: animation, AI, arena.) And are there optional bosses too?
+
+### Q-196 · Bosses
+About: anomalies, aebartasians, vertarin, the-five-shades
+Q: Who are the bosses? Mostly named Aebartasians (anomalies)? Or also humans (Thokabane, cartel), creatures, and shades?
+
+### Q-197 · Bosses
+About: main-character, grappling-gun
+Q: How should the sword combat feel in boss fights? Slow and heavy (like Dark Souls), parry and timing (like Sekiro), fast and flashy (like Devil May Cry), or something else?
+
+### Q-198 · Bosses
+About: main-character, bebartas
+Q: Can the player find and fight bosses in any order while exploring? Or is there a fixed story order? Or a mix (some story bosses, some free)?
+
+### Q-199 · Bosses
+About: sgardosadir, anomalies, nithesa
+Q: The big twist is "clearing the fog helps Sgardosadir". Now that bosses are the main thing: does the twist move to the bosses too (every boss you kill helps him)?
+
+### Q-200 · Bosses
+About: main-character
+Q: When the player dies in a boss fight, where do they come back? There is no fast travel, so a long walk back can be frustrating. A checkpoint near each boss?
+
+### Q-201 · Bosses
+About: main-character, sword-magic
+Q: What does the player get from beating a boss? (An upgrade, sword magic, ancient tech, a story piece, a key to a new area…?)
+
+### Q-202 · Bosses
+About: grappling-gun, thokabane
+Q: How do the grappling gun and current tech (long-range powerups) work in boss fights?
+
+### Q-203 · Bosses
+About: main-character
+Q: Do you want a boss rush mode, or a way to fight beaten bosses again (rematches)? Is there a lore reason for it?
+
+### Q-204 · Bosses
+About: nithesa, anomalies
+Q: Where do the bosses live? Idea: at the "eye" of big fogs (so the fog is the door to a boss). Or in other places too (ruins, the city, caves…)?
+
 ### Q-190 · Geography and regions
 About: bebartas, aebartas, entrance-to-the-dream
 Q: On the first map: is region 2, "Old Bebartas", where the ruins (old Aebartas + rebuilt Bebartas) and the dome are?

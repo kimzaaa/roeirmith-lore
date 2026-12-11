@@ -6,6 +6,8 @@ summary: Why the player wants to clear the fog, and why it secretly helps Sgardo
 about: [nithesa, anomalies, sgardosadir, main-character]
 ---
 ## The feature
+**Secondary feature (user, 2026-12-11):** the game now mainly focuses on bosses (a boss rush game with exploration). Going into the fog and clearing monsters is a secondary thing. See the design note "Game direction, bosses first".
+
 The player clears the fog ([[nithesa]]) by killing all the [[anomalies]] inside it.
 
 ## Why the player wants to clear it
