@@ -19,6 +19,16 @@ About: the-unfinished-song
 Project: climbing-down-tale
 Q: The song: does it have a name or words? Is it only about feelings, or does it do something (magic, open a way, wake something)? Does the player play it with an instrument? Which one?
 
+### Q-268 · Fermata
+About: the-journal, the-dad
+Project: climbing-down-tale
+Q: Dad's journal: what does he write about, from the first camp to the last one? How does it change as he goes more and more crazy? What is the last thing he writes before the journal stops?
+
+### Q-244 · The climbing-down fairy tale
+About: world-elixir
+Project: climbing-down-tale
+Q: In the shown text (the fairy tale), what is the World Elixir called? (a) Something soft, like "the little light". (b) "The answer" (from Argania's riddle, "the answer to humanity"). (c) "The treasure". (d) Something else.
+
 ### Q-256 · The huge sword
 About: the-huge-sword, forlon-reach
 Project: caelum
@@ -1623,13 +1633,6 @@ Date: 2026-12-06
 Updated: library-of-bebas.md, library-cast-into-dream.md, sgardosadir.md, the-five-shades.md, hyprocsagir-splits.md
 
 ## Parked
-
-### Q-244 · The climbing-down fairy tale
-About: world-elixir
-Project: climbing-down-tale
-Q: In the shown text (the fairy tale), what is the World Elixir called? (a) Something soft, like "the little light". (b) "The answer" (from Argania's riddle, "the answer to humanity"). (c) "The treasure". (d) Something else.
-Parked: 2026-12-20
-Note: Fairy tale narrative (shown text) comes last. Core story first (user).
 
 ### Q-237 · The big reveal
 About: you-the-grandchild, world-elixir, humanity

@@ -121,6 +121,6 @@ Enough to write the fairy tale from start to end. (Suggested by Claude on 2026-1
 - [ ] Hyprocsagir's message to his son: story beat (Q-234)
 - [ ] Argania's writings in the cottage (Q-235)
 - [ ] What the gods and the elixir are called in the shown text (Q-241, Q-244)
-- [ ] Dad's journal: what it says, camp by camp
-- [ ] The song: words or melody
+- [ ] Dad's journal: what it says, camp by camp (Q-268)
+- [ ] The song: words or melody (Q-219)
 
