@@ -30,6 +30,8 @@ export interface Entity {
   eraLabel: string | null;
   summary: string;
   links: LoreLink[];
+  /** Games/projects this belongs to. Empty = shared world lore (usable by every project). */
+  projects: string[];
   html: string; // body rendered to HTML
   text: string; // body as plain text (for search)
 }
@@ -44,6 +46,8 @@ export interface Question {
   updated?: string;
   parked?: string;
   note?: string;
+  /** Empty = world lore (shown for every project). */
+  projects: string[];
 }
 
 export const DESIGN_STATUSES = ['decided', 'idea'] as const;
@@ -57,6 +61,7 @@ export interface DesignNote {
   date: string;
   summary: string;
   about: string[];
+  projects: string[];
   html: string;
 }
 
@@ -96,6 +101,7 @@ export interface ProgressGoal {
   intro: string;
   sections: ProgressSection[];
   briefs: Brief[];
+  projects: string[];
   percent: number;
   done: number;
   total: number;
@@ -116,10 +122,44 @@ export interface MapUpdate {
   summary: string;
   /** URL of the image, relative to the site ("maps/<file>"), or "" if none. */
   image: string;
+  projects: string[];
+  html: string;
+}
+
+export const PROJECT_STATUSES = ['active', 'idea', 'paused', 'done'] as const;
+export type ProjectStatus = (typeof PROJECT_STATUSES)[number];
+
+/** One game or project set in Roeirmith (lore/projects/<slug>.md). */
+export interface Project {
+  slug: string;
+  name: string;
+  status: ProjectStatus;
+  /** What kind of game it is, like "open world, sword combat". */
+  kind: string;
+  /** Entity slug of the main place, if any. */
+  setting: string;
+  /** Text: when in Roeirmith's history it is set. */
+  when: string;
+  /** Number for ordering projects in Roeirmith's history (same scale as entity era). */
+  era: number | null;
+  summary: string;
+  html: string;
+}
+
+/** A project's story so far, written like a novel (lore/stories/<project>.md). Shown in the "Story" tab. */
+export interface Story {
+  slug: string;
+  /** The project slug this story belongs to. */
+  project: string;
+  title: string;
+  updated: string;
+  summary: string;
   html: string;
 }
 
 export interface LoreData {
+  projects: Project[];
+  stories: Story[];
   entities: Entity[];
   maps: MapUpdate[];
   questions: { next: Question[]; answered: Question[]; parked: Question[] };

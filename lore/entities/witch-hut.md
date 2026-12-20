@@ -2,6 +2,7 @@
 name: The witch hut
 type: place
 status: open
+projects: [caelum]
 summary: '"The witch''s hut" in the south-west: a big structure with corrupted land and a sea of goo from a broken experiment. People think the fog comes from it. Phase 2 map, with its own lore (between the purge and the present).'
 links:
   - to: bebartas

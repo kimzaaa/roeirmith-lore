@@ -2,6 +2,7 @@
 name: The cartel
 type: faction
 status: open
+projects: [caelum]
 summary: 'A cartel in present-day Bebartas ("Breaking Bad style"). It will have its own place on the map, in phase 2. Part of the present lore, not the "past" lore.'
 links:
   - to: bebartas

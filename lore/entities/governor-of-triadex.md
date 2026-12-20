@@ -2,6 +2,7 @@
 name: The governor of Triadex
 type: character
 status: canon
+projects: [caelum]
 summary: The governor of the Triadex government. Secretly the granddaughter of a witch member. She knows that the anomalies were human, and about the dome, but chose not to tell. The player will meet her. Name later.
 links:
   - to: triadex

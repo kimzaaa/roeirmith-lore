@@ -38,6 +38,13 @@ export function renderPanel(el: HTMLElement, ctx: Ctx, slug: string | null) {
         ${e.era !== null ? `<span class="era">${esc(e.eraLabel ?? `Era ${e.era}`)}</span>` : ''}</div>
       <h2>${esc(e.name)}</h2>
       ${e.summary ? `<p class="summary">${esc(e.summary)}</p>` : ''}
+      <p class="proj-line">${
+        e.projects.length
+          ? e.projects
+              .map((p) => `<span class="proj-chip">${esc(ctx.all.projects.find((x) => x.slug === p)?.name ?? p)}</span>`)
+              .join('')
+          : '<span class="proj-chip proj-world">Shared world lore</span>'
+      }</p>
     </div>
     <div class="panel-body">
       <article class="prose">${e.html || '<p class="muted">No description yet.</p>'}</article>

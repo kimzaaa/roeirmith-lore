@@ -1,5 +1,6 @@
 ---
 title: Phase 2 (map and lore)
+projects: [caelum]
 status: decided
 date: 2026-12-08
 summary: Places and stories the user saved for later. Map phase 2 (a later part of the world) and lore phase 2.

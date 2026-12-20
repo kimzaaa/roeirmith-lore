@@ -9,68 +9,94 @@ How this file works:
 
 ## Next up
 
+### Q-255 · Fermata
+About: you-the-grandchild, the-unfinished-song
+Project: climbing-down-tale
+Q: The story is told mainly by a narrator, like a bedtime story. Who is the narrator? (a) Old Aurion himself, telling it to a child many years later, still believing his father died down there (Claude's twist). (b) A nameless storyteller. (c) Someone else. (d) Decide with the fairy-tale wording.
+
+### Q-219 · The climbing-down fairy tale
+About: the-unfinished-song
+Project: climbing-down-tale
+Q: The song: does it have a name or words? Is it only about feelings, or does it do something (magic, open a way, wake something)? Does the player play it with an instrument? Which one?
+
 ### Q-195 · Bosses
 About: anomalies, main-character
+Project: caelum
 Q: How many main bosses do you want in the first version of the game? (Each boss is a lot of work: animation, AI, arena.) And are there optional bosses too?
 
 ### Q-196 · Bosses
 About: anomalies, aebartasians, vertarin, the-five-shades
+Project: caelum
 Q: Who are the bosses? Mostly named Aebartasians (anomalies)? Or also humans (Thokabane, cartel), creatures, and shades?
 
 ### Q-197 · Bosses
 About: main-character, grappling-gun
+Project: caelum
 Q: How should the sword combat feel in boss fights? Slow and heavy (like Dark Souls), parry and timing (like Sekiro), fast and flashy (like Devil May Cry), or something else?
 
 ### Q-198 · Bosses
 About: main-character, bebartas
+Project: caelum
 Q: Can the player find and fight bosses in any order while exploring? Or is there a fixed story order? Or a mix (some story bosses, some free)?
 
 ### Q-199 · Bosses
 About: sgardosadir, anomalies, nithesa
+Project: caelum
 Q: The big twist is "clearing the fog helps Sgardosadir". Now that bosses are the main thing: does the twist move to the bosses too (every boss you kill helps him)?
 
 ### Q-200 · Bosses
 About: main-character
+Project: caelum
 Q: When the player dies in a boss fight, where do they come back? There is no fast travel, so a long walk back can be frustrating. A checkpoint near each boss?
 
 ### Q-201 · Bosses
 About: main-character, sword-magic
+Project: caelum
 Q: What does the player get from beating a boss? (An upgrade, sword magic, ancient tech, a story piece, a key to a new area…?)
 
 ### Q-202 · Bosses
 About: grappling-gun, thokabane
+Project: caelum
 Q: How do the grappling gun and current tech (long-range powerups) work in boss fights?
 
 ### Q-203 · Bosses
 About: main-character
+Project: caelum
 Q: Do you want a boss rush mode, or a way to fight beaten bosses again (rematches)? Is there a lore reason for it?
 
 ### Q-204 · Bosses
 About: nithesa, anomalies
+Project: caelum
 Q: Where do the bosses live? Idea: at the "eye" of big fogs (so the fog is the door to a boss). Or in other places too (ruins, the city, caves…)?
 
 ### Q-190 · Geography and regions
 About: bebartas, aebartas, entrance-to-the-dream
+Project: caelum
 Q: On the first map: is region 2, "Old Bebartas", where the ruins (old Aebartas + rebuilt Bebartas) and the dome are?
 
 ### Q-191 · Geography and regions
 About: main-character, unknown-force
+Project: caelum
 Q: On the first map, the walk from the camp (south) to the dome crosses all of Oedeland. Is that whole walk the tutorial? Or does the tutorial end earlier, and the dome is the first big moment after it?
 
 ### Q-192 · Geography and regions
 About: witch-hut, bebartas
+Project: caelum
 Q: Is the witch's hut in Thanathea (region 8, south-west)? Does the name come from "Thanatos" (death)?
 
 ### Q-193 · Geography and regions
 About: bebartas, main-character
+Project: caelum
 Q: Spelling: "Forlon Reach" or "Forlorn Reach"? Is the whole detailed start area (rivers, grey patches, yellow coast) part of it? What are the grey patches and the yellow strip (cliffs? beach?)?
 
 ### Q-194 · Geography and regions
 About: bebartas
+Project: caelum
 Q: What kind of land is Oedeland (plains, forest, swamp…)? Does the name mean something? (Öde = "desolate" in German.)
 
 ### Q-097 · The main character
 About: main-character
+Project: caelum
 Q: Caelum sounds like caecus ("blind") and comes from caelare ("to hide"). Is that on purpose, for example Caelum is "blind" to the truth that he is helping Sgardosadir?
 
 ### Q-074 · Religion and myths
@@ -133,6 +159,7 @@ Q: The physical form of the World Elixir is inside Hyprocsagir. Could someone st
 ### Q-039 · Ancient history
 About: argania, hyprocsagir
 Q: What happened to the kings' bloodline after Hyprocsagir became a god? Does the bloodline still exist today?
+Note: Partly known (2026-12-20): Hyprocsagir has a son (the hero of Fermata), the last known heir. Where his line went is a hook for a future game.
 
 ### Q-024 · Gods and shades
 About: the-gods
@@ -155,6 +182,382 @@ About: ancient-texts, library-of-bebas
 Q: Who wrote the ancient texts, and who can read them? Does the main character find them?
 
 ## Answered
+
+### Q-254 · Fermata
+About: you-the-grandchild
+Project: climbing-down-tale
+Q: Is Aurion a child or an adult when Aurion climbs down Fermata? (a) A child (around 10–14). (b) A teenager. (c) A young adult. (d) Not decided.
+Answer: (b) A teenager, around 16–17.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, climbing-down-tale.md
+
+### Q-252 · Fermata
+About: the-unfinished-song, the-dad, hyprocsagir, world-elixir
+Project: climbing-down-tale
+Q: Dad's last verse says "the child", not "my son". But Dad wrote it at his last camp, BEFORE he reached the cottage and used the elixir. Why does Dad start to change before he touches it? (a) The elixir pulls at people as they get close to it. (b) Grief and anger about Argania's death are already changing him. (c) The cave itself (or the underground sea) changes people. (d) Something else.
+Answer: (d) Psychological: he just went more and more crazy on the way down.
+Date: 2026-12-20
+Updated: the-dad.md, hyprocsagir-takes-the-elixir.md, the-unfinished-song.md, stories/climbing-down-tale.md
+
+### Q-251 · Fermata
+About: the-huge-cave
+Project: climbing-down-tale
+Q: About how long should Fermata be from start to end? (a) Around 1–2 hours. (b) Around 3–5 hours. (c) Longer. (d) Not decided yet.
+Answer: (d) Not decided. The user will "play by ear".
+Date: 2026-12-20
+Updated: the-huge-cave.md, climbing-down-tale.md
+
+### Q-253 · Fermata
+About: the-huge-cave
+Project: climbing-down-tale
+Q: Each chapter is one big cave pocket with its own scenery. What kinds of pockets do you imagine? Examples: (a) an underground forest with glowing plants, (b) a crystal cavern, (c) flooded caves with waterfalls, (d) Argania's old explorer camp, (e) ruins of something older. Pick any, or add your own.
+Answer: All of them. Aurion meets all kinds of things. Climbing down is still the main mechanic.
+Date: 2026-12-20
+Updated: the-huge-cave.md, climbing-down-tale.md
+
+### Q-220 · Fermata
+About: you-the-grandchild, the-huge-cave
+Project: climbing-down-tale
+Q: Names: Grandpa is Argania and Dad is Hyprocsagir. Does Hyprocsagir's son (the player) have a name? Does the cave have a name? Is Hyprocsagir's son a child or an adult when he climbs down?
+Answer: The cave is named "Fermata" too. The player character is "Aurion": from Aurum (gold) and Arion (a legendary lyre player who survived the sea by singing). Child or adult: Q-254.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, the-huge-cave.md, climbing-down-tale.md, stories/climbing-down-tale.md
+
+### Q-250 · Where the Song Ends
+About: roeirmith
+Project: climbing-down-tale
+Q: Spelling of the title: (a) "Where the Song Ends" (b) "Where song ends" (c) something else?
+Answer: Change the title to "Fermata".
+Date: 2026-12-20
+Updated: climbing-down-tale.md
+
+### Q-247 · Where the Song Ends
+About: the-huge-cave, you-the-grandchild
+Project: climbing-down-tale
+Q: Game flow: how is the climb split up? (a) Chapters, each one a big cave pocket with its own scenery, ending at a camp. (b) One long, continuous climb with camps along the way. (c) Something else. And about how long should the whole game be (for example 2 hours, 5 hours)?
+Answer: (a) Chapters: each one a big cave pocket with its own scenery, ending at a camp. Length: not answered yet (Q-251).
+Date: 2026-12-20
+Updated: climbing-down-tale.md
+
+### Q-248 · Where the Song Ends
+About: you-the-grandchild, the-unfinished-song, the-journal
+Project: climbing-down-tale
+Q: Storytelling direction: how does the player get the story? (a) Only by reading (Dad's journal, Grandpa's logs, letters). (b) A narrator who tells it like a bedtime story. (c) Through the song: each song piece is a few lines of the poem. (d) A mix. Which?
+Answer: All of them, but mainly (b) a narrator telling it like a bedtime story, then (c) the song (verses of the poem), plus reading.
+Date: 2026-12-20
+Updated: climbing-down-tale.md
+
+### Q-249 · Where the Song Ends
+About: the-unfinished-song, you-the-grandchild
+Project: climbing-down-tale
+Q: How does the player play the song? (a) Only in cutscenes. (b) The player plays it on an instrument (which one?). (c) The song plays by itself and grows louder or longer at each camp.
+Answer: (a) Only in cutscenes. Also: Claude's twist accepted (the verses get stranger; the last one says "the child", not "my son").
+Date: 2026-12-20
+Updated: climbing-down-tale.md, the-unfinished-song.md, design/true-vs-shown-texts.md
+
+### Q-211 · The climbing-down fairy tale
+About: roeirmith, main-character
+Project: climbing-down-tale
+Q: Is this fairy tale also a tale that people tell inside Roeirmith (like the tale of Aldir)? Could it show up in Caelum's game, for example as a book?
+Answer: All 5 of Claude's recommendations (curse explains the fairy tale, the song survives, it explains the elixir, the scriptures live on, the bloodline hook). On the surface: a heartwarming fairy tale of a son searching for his dad, about longing, love and perseverance, with a song as a poem. A cozy game, like a short hike with dark background lore.
+Date: 2026-12-20
+Updated: design/hidden-depth.md, climbing-down-tale.md
+
+### Q-213 · The climbing-down fairy tale
+Project: climbing-down-tale
+About: roeirmith
+Q: What is the title of this game (or a working title)? And the final title of Caelum's game?
+Answer: "Where the Song Ends" (user wrote "Where song ends"; spelling check: Q-250). Caelum's game: no title yet.
+Date: 2026-12-20
+Updated: climbing-down-tale.md
+
+### Q-236 · The big reveal
+About: you-the-grandchild, hyprocsagir
+Project: climbing-down-tale
+Q: Does the son ever learn the truth (that Dad is the god Hyprocsagir)? In the game, or only in a later story?
+Answer: (a) No, the son never learns that his dad became a god.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, the-climb-down.md, stories/climbing-down-tale.md
+
+### Q-221 · The climbing-down fairy tale
+About: the-huge-cave, old-roeirmith, guspov-war
+Project: climbing-down-tale
+Q: The endless underground sea is under the outskirts of the old roeirmith island. Later, the middle land is lost in the Guspov War. Is there a connection (for example, the land sinks into this sea)? Or not?
+Answer: (d) A mystery, but yes: it is connected, but not exactly where the land above sank. The sea has a lot of lore value.
+Date: 2026-12-20
+Updated: the-endless-underground-sea.md, old-roeirmith.md
+
+### Q-223 · The climbing-down fairy tale
+About: the-huge-cave
+Project: climbing-down-tale
+Q: How many camps are there? Is each camp a level or chapter? Is anything else down there (creatures, other climbers, ruins)?
+Answer: Each camp is a checkpoint and a place to restock. How many: not decided; the game flow and storytelling direction are not decided yet.
+Date: 2026-12-20
+Updated: the-huge-cave.md
+
+### Q-245 · The big reveal
+About: hyprocsagir, argania-finds-the-elixir, the-glowing-island
+Project: climbing-down-tale
+Q: Argania's scriptures in the cottage have missing pages. Did Hyprocsagir take those pages? (a) Yes. Hyprocsagir took the pages about how to use the elixir, so nobody else could use it. (b) Yes, but for another reason. (c) No. Someone or something else took them. (d) Leave it a mystery.
+Answer: (a) Yes. Hyprocsagir took the pages about how to use the elixir, so nobody else could use it.
+Date: 2026-12-20
+Updated: hyprocsagir-takes-the-elixir.md, the-glowing-island.md, you-the-grandchild.md, the-climb-down.md, the-dad.md
+
+### Q-246 · The big reveal
+About: hyprocsagir, argania
+Project: climbing-down-tale
+Q: Did Hyprocsagir ever find out that Argania was not a hero (that Argania wanted the gods' power for himself)? (a) No, Hyprocsagir never knew. (b) Yes. Hyprocsagir read the logs in the cottage, and that changed him. (c) Leave it a mystery.
+Answer: (a) No, Hyprocsagir never knew that Argania was not a hero.
+Date: 2026-12-20
+Updated: hyprocsagir-takes-the-elixir.md, the-dad.md
+
+### Q-209 · The climbing-down fairy tale
+About: roeirmith, the-gods
+Project: climbing-down-tale
+Q: Which Roeirmith lore does the tale reference directly? (Gods, Hyprocsagir, the kings' bloodline, the World Elixir, Aebartas, the library…?)
+Answer: Answered through the story (2026-12-20): Argania, Hyprocsagir and his son, the old set of gods, the World Elixir, and old Roeirmith ("roeirmith city").
+Date: 2026-12-20
+Updated: climbing-down-tale.md
+
+### Q-239 · The big reveal
+About: argania, argania-struck-down, hyprocsagir
+Project: climbing-down-tale
+Q: In Hyprocsagir's message, Argania fights the gods "for us, for humanity". But the Argania page (canon) says Argania challenged the gods "for his own glory". Which is true? (a) For his own glory. "For humanity" is only what Hyprocsagir believed (or told his son). (b) Both: glory and humanity. (c) For humanity. Change the canon.
+Answer: (a) Argania fought for his own glory; "for humanity" is only what Hyprocsagir believed and told his son. Plus Claude's twist: Argania's logs show he wanted the gods' power for himself; the son reads both and is the only one who learns the family's "hero" story was a lie. Told much lighter but more cryptic, fairy-tale style.
+Date: 2026-12-20
+Updated: argania.md, argania-finds-the-elixir.md, the-grandpa.md, hyprocsagir-takes-the-elixir.md, you-the-grandchild.md, the-climb-down.md, design/true-vs-shown-texts.md
+
+### Q-241 · The climbing-down fairy tale
+About: the-gods, world-elixir
+Project: climbing-down-tale
+Q: In the shown text (the fairy tale), what are the gods called? (a) Never named at all. (b) A soft fairy-tale name, like "the Ones Above". (c) "The gods", like in the true text. (d) Something else. And what is the World Elixir called in the shown text?
+Answer: (a) The gods are never named in the shown text (unless future canon changes it). The elixir's shown name: still open (Q-244).
+Date: 2026-12-20
+Updated: design/true-vs-shown-texts.md
+
+### Q-242 · The climbing-down fairy tale
+About: you-the-grandchild, argania-finds-the-elixir, the-glowing-island
+Project: climbing-down-tale
+Q: Does Hyprocsagir's son find Argania's research scriptures in the cottage? (a) Yes, but he can't understand them, which is why he doesn't know how to use the elixir. (b) Yes, but pages are missing (did Hyprocsagir take them?). (c) No, he never finds them.
+Answer: (b) Yes, but pages are missing (maybe Hyprocsagir took them). The son brings the elixir up with the leftover scriptures.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, the-climb-down.md, the-glowing-island.md, world-elixir.md
+
+### Q-243 · The climbing-down fairy tale
+About: you-the-grandchild, hyprocsagir
+Project: climbing-down-tale
+Q: When does Hyprocsagir's son read Hyprocsagir's message? (a) At the very start of the game, at home. That is why he goes down. (b) He finds it in the cave, at one of Hyprocsagir's camps. (c) At the end, in the cottage.
+Answer: (a) At the very start of the game, at home. That is why the son goes down.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, the-climb-down.md, design/true-vs-shown-texts.md
+
+### Q-230 · The big reveal
+About: hyprocsagir, world-elixir, the-old-gods
+Project: climbing-down-tale
+Q: What did Hyprocsagir use the elixir for, at the cottage and against the gods? (The elixir captures souls. Did he capture the souls of the old gods? Did he use it on himself to become a god?)
+Answer: (c) Both: Hyprocsagir used the elixir on himself (becoming a god) and to capture the souls of the old gods.
+Date: 2026-12-20
+Updated: hyprocsagir-takes-the-elixir.md, hyprocsagir.md, hyprocsagir-overthrows-old-gods.md, world-elixir.md
+
+### Q-229 · The big reveal
+About: hyprocsagir, argania-struck-down, you-the-grandchild
+Project: climbing-down-tale
+Q: Canon (the "Argania is struck down" page) says: after Argania died, Hyprocsagir became the new king of old Roeirmith. Then Hyprocsagir took down the old gods. But Hyprocsagir's son never knew that Hyprocsagir came back up from the cave. How can the son not know, if Hyprocsagir became king? (a) Hyprocsagir hid from his son and never went home. (b) The son lived far away from the royal court. (c) Hyprocsagir did NOT become king; he became a god straight away. (d) Something else.
+Answer: (d) Hyprocsagir technically became king "for like a second", then took revenge for Argania immediately, becoming a god.
+Date: 2026-12-20
+Updated: hyprocsagir-takes-the-elixir.md, hyprocsagir-overthrows-old-gods.md, argania-struck-down.md
+
+### Q-238 · The big reveal
+About: the-old-gods, the-glowing-island, argania
+Project: climbing-down-tale
+Q: When Argania (as a young prince) reached the cottage, was one of the old gods at home? (a) Yes, Argania met a god there. (b) No, the cottage was empty. (c) The gods were not there, but they could feel or watch it from far away.
+Answer: (c) No god was at home, but the gods could feel or watch the cottage from far away.
+Date: 2026-12-20
+Updated: the-old-gods.md, the-glowing-island.md, argania-finds-the-elixir.md
+
+### Q-234 · The big reveal
+About: hyprocsagir, you-the-grandchild
+Project: climbing-down-tale
+Q: What did Hyprocsagir's message to his son say, before he went down?
+Answer: Outline: what the son heard is true, Argania will fight the gods for humanity. Argania told Hyprocsagir a riddle: if he never came back, go down a cave and find "the answer to humanity". This is the second chance; Hyprocsagir will stop the gods once and for all. If he doesn't come back: "you are a good child…". 1800s-style English, heartfelt. Not final.
+Date: 2026-12-20
+Updated: hyprocsagir-takes-the-elixir.md, argania-finds-the-elixir.md, design/true-vs-shown-texts.md
+
+### Q-235 · The big reveal
+About: argania, the-glowing-island
+Project: climbing-down-tale
+Q: What did Argania write down at the bottom? Does the son find and read it?
+Answer: Research scriptures about the World Elixir and its usage, after months of research down there, plus other logs.
+Date: 2026-12-20
+Updated: argania-finds-the-elixir.md, the-grandpa.md, the-glowing-island.md, design/true-vs-shown-texts.md
+
+### Q-212 · The climbing-down fairy tale
+About: roeirmith
+Project: climbing-down-tale
+Q: What is the tone? The ending is known (you finish Dad's song at the cottage). Is it cozy, sad, bittersweet, scary? Is the cave dangerous (can you fall and die)?
+Answer: Heartfelt and sad. The ending: the son finishes Dad's song at the cottage.
+Date: 2026-12-20
+Updated: climbing-down-tale.md, design/true-vs-shown-texts.md
+
+### Q-233 · The big reveal
+About: argania, old-roeirmith
+Project: climbing-down-tale
+Q: Argania was a cave explorer "before royalty". Canon says he was from the kings' bloodline. Was he a prince who explored caves before he was crowned? Or did he become royal another way?
+Answer: Argania was a prince before he was king. He explored caves as a prince.
+Date: 2026-12-20
+Updated: argania.md, argania-finds-the-elixir.md, the-grandpa.md
+
+### Q-232 · The big reveal
+About: the-old-gods, the-glowing-island
+Project: climbing-down-tale
+Q: The old god of the cottage: which god is it, and why is it hiding? Is it home when Argania, Hyprocsagir or the son come? What happens to it when Hyprocsagir takes the old gods down?
+Answer: The cottage belongs to the old set of gods (the gods before Hyprocsagir).
+Date: 2026-12-20
+Updated: the-glowing-island.md, the-old-gods.md, world-elixir.md
+
+### Q-231 · The big reveal
+About: world-elixir, humanity, you-the-grandchild, guspov-war
+Project: climbing-down-tale
+Q: After the son takes the elixir, what happens to it? Canon says humanity later used it on Hyprocsagir in the Guspov War. Is the son how humanity got it? (Or do you want to keep this as the "what comes next" hook?)
+Answer: Hyprocsagir's son is the reason humanity got the elixir. How is left open on purpose, as a question that does not need an answer (Q-237).
+Date: 2026-12-20
+Updated: world-elixir.md, humanity.md, the-climb-down.md, you-the-grandchild.md, design/hidden-depth.md
+
+### Q-037 · Ancient history
+About: world-elixir, humanity
+Q: How did humanity obtain the World Elixir?
+Parked: 2026-12-06
+Answer: Hyprocsagir's son (the hero of the climbing-down fairy tale) is the reason humanity got it. How exactly is left open (Q-237).
+Date: 2026-12-20
+Updated: world-elixir.md, humanity.md
+
+### Q-217 · The climbing-down fairy tale
+About: the-dad
+Project: climbing-down-tale
+Q: What happened to Dad after his last camp? Does the player find any trace of him (his gear, his body, a last note)? Or is it left a mystery?
+Answer: He reached the cottage, used the World Elixir, hid it, rushed up in panic (traces of a fast ascent in the cave), and became a god. The son never learns this in the tale (see Q-236).
+Date: 2026-12-20
+Updated: the-dad.md, hyprocsagir-takes-the-elixir.md
+
+### Q-216 · The climbing-down fairy tale
+About: the-glowing-island, the-grandpa
+Project: climbing-down-tale
+Q: Who built the cottage on the glowing island? Grandpa? Someone much older? Does someone live there?
+Answer: The cottage belongs to one of the old gods, hiding from the world (Q-224). Which god: see Q-232.
+Date: 2026-12-20
+Updated: the-glowing-island.md
+
+### Q-224 · The big reveal
+About: the-grandpa, argania, the-huge-cave
+Project: climbing-down-tale
+Q: Why did Grandpa go down the cave in the first place? What did he see down there ("perhaps he saw something...")?
+Answer: Claude's twist, accepted: the cottage belongs to one of the old gods, hiding from the world. Just finding the elixir was enough to deserve death. Argania went down in his 20s, as a cave explorer before royalty. He saw the World Elixir, observed it, wrote something down there, left it, went up, and told his son years later. The gods realized he found it and planned to punish him; he challenged them first, so they punished him then.
+Date: 2026-12-20
+Updated: argania.md, argania-struck-down.md, argania-finds-the-elixir.md, the-old-gods.md, the-glowing-island.md, the-grandpa.md
+
+### Q-225 · The big reveal
+About: argania, argania-struck-down, the-grandpa, hyprocsagir
+Project: climbing-down-tale
+Q: Canon says the old gods struck Argania down and killed him, and then Hyprocsagir took the throne, knowing Argania was his dad. Your idea says "Hyp never knew his dad came out alive and became Argania of old Roeirmith". How does that fit? When did Grandpa go down the cave: before he was king, when Hyprocsagir was a child? Is the old gods killing him still true?
+Answer: Argania told Hyp about the cave before Hyp took revenge. While Argania was punished, Hyp went down; Argania was killed; Hyp came up and took revenge on the gods with the elixir. The son knew Dad went down, but not that he came up and became a god. Hyp never told him; he left a message before going down.
+Date: 2026-12-20
+Updated: hyprocsagir.md, hyprocsagir-takes-the-elixir.md, hyprocsagir-overthrows-old-gods.md, the-dad.md, you-the-grandchild.md
+
+### Q-226 · The big reveal
+About: the-dad, hyprocsagir, the-glowing-island
+Project: climbing-down-tale
+Q: Your story says Dad "never reached the island" and his song stops at his last camp. But the idea says Hyprocsagir touched the elixir in the cottage. Which is true? (Maybe the fairy tale says he never reached it, but the truth is different?)
+Answer: He did reach it. "Never reached" is only what the son thinks: the journal ends a few camps before the island, and only Grandpa's things remain. Some spots show a fast, panicked ascent after Hyp took the elixir.
+Date: 2026-12-20
+Updated: the-dad.md, the-unfinished-song.md, the-huge-cave.md
+
+### Q-227 · The big reveal
+About: world-elixir, hyprocsagir, humanity
+Project: climbing-down-tale
+Q: Is the elixir in the cottage the World Elixir? Canon says humanity obtained the World Elixir and used it on Hyprocsagir in the Guspov War, and its physical form is now inside him. How does "Hyprocsagir touched it and became a god" fit with that?
+Answer: Yes. The cottage (the house on the island) contains the World Elixir. Hyp used it first and hid it in the same place. At the end of the journey, the son retrieves it, not knowing how to use it.
+Date: 2026-12-20
+Updated: world-elixir.md, the-glowing-island.md, the-climb-down.md
+
+### Q-228 · The big reveal
+About: you-the-grandchild
+Project: climbing-down-tale
+Q: Why do you go down: to find Dad (your answer to Q-222), out of curiosity (your idea for Q-215), or both?
+Answer: Both: to find Dad, and out of curiosity.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, the-climb-down.md
+
+### Q-215 · The climbing-down fairy tale
+About: the-grandpa, the-glowing-island
+Project: climbing-down-tale
+Q: Grandpa left a message at the bottom for Dad. What does it say? Did Grandpa come back up (how did Dad know about it)? Does the player find the message at the cottage?
+Answer: Grandpa = Argania, Dad = Hyprocsagir, You = Hyprocsagir's son. Argania wrote something down at the bottom and told his son about the cave years later. Hyp left his own son a message before he went down. (Details: Q-224 to Q-228.)
+Date: 2026-12-20
+Updated: the-grandpa.md, the-dad.md, you-the-grandchild.md, climbing-down-tale.md
+
+### Q-214 · The climbing-down fairy tale
+About: the-journal, the-dad, the-grandpa
+Project: climbing-down-tale
+Q: "His journal": is it Dad's journal or Grandpa's?
+Answer: Dad's journal.
+Date: 2026-12-20
+Updated: the-journal.md, the-dad.md
+
+### Q-222 · The climbing-down fairy tale
+About: the-grandpa, the-huge-cave
+Project: climbing-down-tale
+Q: Why did the family go down the cave at all? What was Grandpa looking for, and why did Dad follow?
+Answer: Dad followed because he knew Grandpa left something. You go down because you want to find Dad. Grandpa's reason: something twisted, a very dark secret behind the main lore (not decided, see Q-224).
+Date: 2026-12-20
+Updated: the-dad.md, you-the-grandchild.md, the-grandpa.md
+
+### Q-208 · The climbing-down fairy tale
+About: argania, hyprocsagir, the-old-gods, guspov-war
+Project: climbing-down-tale
+Q: When exactly is it set? While the old gods ruled? Under King Argania? After Hyprocsagir became a god, but before the Guspov War?
+Answer: After Hyprocsagir became a god, but before the Guspov War.
+Date: 2026-12-20
+Updated: climbing-down-tale.md
+
+### Q-218 · The climbing-down fairy tale
+About: the-glowing-island, the-gods, hyprocsagir
+Project: climbing-down-tale
+Q: The light comes from a cave roof you can't see. What is that light? Is it connected to Roeirmith lore (a god, Hyprocsagir, ancient tech…)?
+Answer: Sunlight. It just highlights the cottage.
+Date: 2026-12-20
+Updated: the-glowing-island.md
+
+### Q-210 · The climbing-down fairy tale
+About: roeirmith
+Project: climbing-down-tale
+Q: How does the player NOT know it is Roeirmith? Are names changed or never said? Is it told by a narrator, like a bedtime story?
+Answer: The main story is told as a fairy tale (Grandpa, Dad, You) instead of with the real lore. Leave space for references so curious players find more.
+Date: 2026-12-20
+Updated: climbing-down-tale.md, design/hidden-depth.md
+
+### Q-207 · The climbing-down fairy tale
+About: roeirmith
+Project: climbing-down-tale
+Q: Who is the hero of the fairy tale? (A child, a king's heir, an animal, a normal person…?) What do they want?
+Answer: "You": the grandchild. You follow your dad's path, collect his song pieces, read his journal, and finish the song yourself at the cottage on the glowing island.
+Date: 2026-12-20
+Updated: you-the-grandchild.md, the-unfinished-song.md, the-journal.md
+
+### Q-206 · The climbing-down fairy tale
+About: roeirmith
+Project: climbing-down-tale
+Q: What does the player climb down? (A tower, a cliff, a well, a hole into the earth, something else?) And why go down, not up?
+Answer: A huge cave. Grandpa reached the bottom first; Dad went down later and was never found. You climb down camp by camp after them.
+Date: 2026-12-20
+Updated: the-huge-cave.md, the-glowing-island.md, the-grandpa.md, the-dad.md
+
+### Q-205 · The climbing-down fairy tale
+About: old-roeirmith, roeirmith
+Project: climbing-down-tale
+Q: You wrote "roeirmith city". Is that the same place as Old Roeirmith (the city in the exact middle of the world, home of the kings' bloodline)? Which name do you want to use?
+Answer: Yes, "roeirmith city" is the same as Old Roeirmith. The story happens in the outskirts of the old roeirmith island.
+Date: 2026-12-20
+Updated: old-roeirmith.md, the-huge-cave.md, climbing-down-tale.md
 
 ### Q-124 · Religion and myths
 About: order-of-this-world, library-of-bebas, entrance-to-the-dream
@@ -1175,14 +1578,30 @@ Updated: library-of-bebas.md, library-cast-into-dream.md, sgardosadir.md, the-fi
 
 ## Parked
 
+### Q-244 · The climbing-down fairy tale
+About: world-elixir
+Project: climbing-down-tale
+Q: In the shown text (the fairy tale), what is the World Elixir called? (a) Something soft, like "the little light". (b) "The answer" (from Argania's riddle, "the answer to humanity"). (c) "The treasure". (d) Something else.
+Parked: 2026-12-20
+Note: Fairy tale narrative (shown text) comes last. Core story first (user).
+
+### Q-237 · The big reveal
+About: you-the-grandchild, world-elixir, humanity
+Project: climbing-down-tale
+Q: How exactly did Hyprocsagir's son make humanity get the World Elixir? (Did he give it away, lose it, sell it, was it stolen from him?)
+Parked: 2026-12-20
+Note: Left open on purpose (user): a "what comes next" hook. It does not need an answer.
+
 ### Q-189 · Geography and regions
 About: bebartas, thokabane
+Project: caelum
 Q: Are there other towns or villages on the island besides the city of Bebartas? Where do the trade routes go (farms, forests, other towns, the harbour)?
 Parked: 2026-12-08
 Note: User: "probably but its on the west side so lets not talk about that for now". Phase 2.
 
 ### Q-144 · Geography and regions
 About: bebartas
+Project: caelum
 Q: What are the nearby archipelagos for? (Side quests, secrets, a place for the other timeline, later DLC…?) No rush.
 Parked: 2026-12-08
 Note: User (Q-177): "in this current stage, the archipelagos will just be an outline without anything there so dont worry about it too much at this time".
@@ -1195,30 +1614,35 @@ Note: User: "thats for later".
 
 ### Q-172 · Story structure and ending
 About: unknown-force, witch-hut
+Project: caelum
 Q: Who is the figure who saw the dome (died after the purge, related to the witch's hut)?
 Parked: 2026-12-08
 Note: User: "we can touch that later cus it will the player's lore when they play the game".
 
 ### Q-090 · Story structure and ending
 About: main-character, sgardosadir
+Project: caelum
 Q: When and how does the player learn that clearing the fog helped Sgardosadir? Who or what tells them (a book, an Aebartasian, Sgardosadir himself)?
 Parked: 2026-12-08
 Note: User: "this is far far far in the future. its gonna be revealed at some point but thats for later really ... i only have a vague idea of it so chillout".
 
 ### Q-105 · Story structure and ending
 About: main-character, sgardosadir
+Project: caelum
 Q: How does the game end? Does Sgardosadir win, does Caelum stop him, or something else?
 Parked: 2026-12-08
 Note: Parked by Claude together with Q-090 (the user's journey is still vague). Bring back when the user is ready.
 
 ### Q-171 · Geography and regions
 About: thokabane, bebartas
+Project: caelum
 Q: Why weren't the Thokabane allowed to guard the north-west of the island? Who or what is there?
 Parked: 2026-12-08
 Note: Phase 2.
 
 ### Q-166 · Gods and shades
 About: the-third-shade, caelums-cat, main-character
+Project: caelum
 Q: The third shade: what is its name, what is it the shade of (Sgardosadir is greed), and why does it follow Caelum with the cat?
 Parked: 2026-12-08
 Note: Lore phase 2. User: "this shade is really smart but thats for lore phase 2".
@@ -1231,36 +1655,42 @@ Note: User: "another note to the story ig". Side lore.
 
 ### Q-152 · Villains and the big secret
 About: the-tale-of-aldir, sgardosadir, main-character
+Project: caelum
 Q: (VERY IMPORTANT, for later.) What does the old tale of "Aldir" say? How is its history different from the real timeline? Where and how does Caelum hear it? (Fun detail: "Sgardos-adir" ends in "adir". On purpose?)
 Parked: 2026-12-08
 Note: User: "keep this as a very important lore question in the future ... which i will think of it later. its foreshadowing again".
 
 ### Q-153 · Geography and regions
 About: witch-hut, nithesa
+Project: caelum
 Q: The witch hut in the south-west: who lived there, what happened there (between the purge and the present), and why do people think the fog comes from it?
 Parked: 2026-12-08
 Note: For the phase 2 map. Update 2026-12-08 (Q-173): descendants of the witches' ancestral blood are considered a danger to this land; the governor of Triadex is secretly a grandchild of a former member. Earlier update 2026-12-08: the "hut" is a big structure with corrupted land and a sea of goo from a broken experiment; the witch wrote an alchemy book that mentions the dome.
 
 ### Q-154 · Factions and power
 About: the-cartel, bebartas
+Project: caelum
 Q: The cartel ("Breaking Bad style"): who are they, what do they sell or smuggle, and where is their place on the map?
 Parked: 2026-12-08
 Note: For the phase 2 map. Present lore, not "past" lore.
 
 ### Q-155 · Story structure and ending
 About: main-character, sgardosadir
+Project: caelum
 Q: The middle and the end of Caelum's journey: where does he go after the city, and how does it end?
 Parked: 2026-12-08
 Note: User: "hard to grasp at this current stage of story and world building since i expect alot of twists and holy foreshadowing". Update 2026-12-08: at the end (of this part) he becomes a hero, "but not really", since something big might happen after that.
 
 ### Q-142 · Villains and the big secret
 About: the-lighthouse, sgardosadir, dream-infiltration
+Project: caelum
 Q: The lighthouse links to a dream, and its story is told only in side quests. Which dream: the dream of Aebartas, Sgardosadir's dream, or another one? Do any of Claude's ideas (A to D in the "Side quests" design note) feel right?
 Parked: 2026-12-07
 Note: "shelf it for now".
 
 ### Q-149 · Story structure and ending
 About: caelums-cat, main-character
+Project: caelum
 Q: The cat is a huge foreshadow and appears throughout the story. How? (As a ghost, in dreams, as an anomaly, in memories…?)
 Parked: 2026-12-07
 Note: User: "idk how to do it yet". Update 2026-12-08: the cat was another shade and follows Caelum in secret (the-third-shade.md). How it appears: still later.
@@ -1273,12 +1703,14 @@ Note: User's idea from Q-130. "lets save that for later". Update 2026-12-08: con
 
 ### Q-107 · Geography and regions
 About: bebartas
+Project: caelum
 Q: What are the subregions of Bebartas? Do they have names? Which kind of land is each one (plains, swamps, marshes, forests, mountains)?
 Parked: 2026-12-07
 Note: "i cant answer this until all the lore related areas are complete". If an area has story behind it, designing it first would be a problem. See Q-122.
 
 ### Q-092 · Story structure and ending
 About: vertarin, sgardosadir, main-character
+Project: caelum
 Q: Where is the Vertarin superboss fight: in the real world (as an anomaly) or in the dream? And how does Sgardosadir help the player without being seen?
 Parked: 2026-12-07
 Note: "skip this for now".
@@ -1288,12 +1720,6 @@ About: humanity, hyprocsagir, guspov-war
 Q: Why did humanity rebel against Hyprocsagir? What did he do as ruler of the world?
 Parked: 2026-12-06
 Note: "for later, its not that relavent i think".
-
-### Q-037 · Ancient history
-About: world-elixir, humanity
-Q: How did humanity obtain the World Elixir?
-Parked: 2026-12-06
-Note: The user said "lets ask that another time".
 
 ### Q-020 · Villains and the big secret
 About: sgardosadir, hyprocsagir

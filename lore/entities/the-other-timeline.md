@@ -2,6 +2,7 @@
 name: The other timeline
 type: concept
 status: open
+projects: [caelum]
 summary: "A second, more mysterious timeline that indirectly influences Sgardosadir and the player. Ideas so far: the people and places around the cities, or a historic group that failed (with a prototype god-killing sword). Not decided."
 links:
   - to: sgardosadir

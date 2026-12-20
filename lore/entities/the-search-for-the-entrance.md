@@ -2,6 +2,7 @@
 name: The search for the entrance (present day)
 type: event
 status: canon
+projects: [caelum]
 era: 100
 era_label: Present day
 summary: Present day. The entrance surfaced, but fog covers it and Sgardosadir doesn't know where it is yet. In the dream, Sgardosadir doesn't know where the library is yet, but he seems to be close.

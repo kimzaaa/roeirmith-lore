@@ -13,7 +13,7 @@ links:
 ---
 Humanity betrayed [[hyprocsagir]]. In the [[guspov-war]], all of humanity rebelled against [[the-gods|the gods]], except the [[aebartasians]]. They were the only nation that did not rebel.
 
-Humanity as a whole won. They obtained the [[world-elixir]] and used it on Hyprocsagir.
+Humanity as a whole won. They obtained the [[world-elixir]] and used it on Hyprocsagir. **Hyprocsagir's own son, Aurion, is the reason they got it** (Q-231, 2026-12-20). How is still a mystery.
 
 Hyprocsagir hid his soul in the [[library-of-bebas]] because he realized humanity could become more powerful than him if they got his soul.
 
@@ -21,4 +21,4 @@ Hyprocsagir hid his soul in the [[library-of-bebas]] because he realized humanit
 
 ## Open
 - Why did humanity rebel against Hyprocsagir? (Parked: Q-040)
-- How did humanity obtain the World Elixir? (Parked: Q-037)
+- How exactly did Hyprocsagir's son make humanity get the World Elixir? (Q-237, left open on purpose)

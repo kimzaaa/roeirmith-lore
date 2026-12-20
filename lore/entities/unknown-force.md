@@ -19,7 +19,7 @@ The unknown force is the dome-like barrier around the [[entrance-to-the-dream|en
 - It belongs to the entrance. The [[library-of-bebas]] is NOT a force.
 
 ## Caelum hits it
-Early in the game (the tutorial, going north), [[main-character|Caelum]] finds the ruined barrier and **slams into the forcefield**. He doesn't know what it is, and shrugs it off.
+Early in Caelum's game (the tutorial, going north), [[main-character|Caelum]] finds the ruined barrier and **slams into the forcefield**. He doesn't know what it is, and shrugs it off.
 
 **It stops just Caelum**, for whatever reason. (Q-160)
 

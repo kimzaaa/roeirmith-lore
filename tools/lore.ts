@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { marked } from 'marked';
-import { DESIGN_STATUSES, ENTITY_TYPES, STATUSES } from '../src/types.ts';
+import { DESIGN_STATUSES, ENTITY_TYPES, PROJECT_STATUSES, STATUSES } from '../src/types.ts';
 import type {
   Brief,
   DesignNote,
@@ -18,9 +18,12 @@ import type {
   ProgressGoal,
   ProgressItem,
   ProgressSection,
+  Project,
+  ProjectStatus,
   Question,
   Session,
   Status,
+  Story,
 } from '../src/types.ts';
 
 const FRONTMATTER = /^﻿?---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
@@ -46,6 +49,17 @@ function asString(v: unknown): string {
   return String(v).trim();
 }
 
+/**
+ * Read a "projects" value: a list (projects: [a, b]), one slug (project: a) or a comma list ("a, b").
+ * Unknown slugs give a warning. Empty = shared world lore.
+ */
+function readProjects(v: unknown, known: Set<string>, where: string, warnings: string[]): string[] {
+  if (v === undefined || v === null || v === '') return [];
+  const list = (Array.isArray(v) ? v.map(asString) : asString(v).split('#')[0].split(',')).map((x) => x.trim()).filter(Boolean);
+  for (const p of list) if (!known.has(p)) warnings.push(`${where}: unknown project "${p}" (add lore/projects/${p}.md)`);
+  return [...new Set(list)];
+}
+
 /** Turn [[slug]] and [[slug|text]] into clickable links. */
 function renderBody(md: string, names: Map<string, string>, warn: (m: string) => void, file: string): string {
   const withLinks = md.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_m, rawSlug: string, text?: string) => {
@@ -57,7 +71,7 @@ function renderBody(md: string, names: Map<string, string>, warn: (m: string) =>
   return marked.parse(withLinks, { async: false }) as string;
 }
 
-function loadEntities(dir: string, warnings: string[]): Entity[] {
+function loadEntities(dir: string, known: Set<string>, warnings: string[]): Entity[] {
   const warn = (m: string) => warnings.push(m);
   if (!fs.existsSync(dir)) {
     warn('lore/entities folder is missing');
@@ -140,6 +154,7 @@ function loadEntities(dir: string, warnings: string[]): Entity[] {
       eraLabel: asString(fm.era_label) || null,
       summary: asString(fm.summary),
       links,
+      projects: readProjects(fm.projects ?? fm.project, known, file, warnings),
       html,
       text: htmlToText(html),
     });
@@ -147,7 +162,7 @@ function loadEntities(dir: string, warnings: string[]): Entity[] {
   return entities;
 }
 
-function parseQuestions(file: string, warnings: string[]): LoreData['questions'] {
+function parseQuestions(file: string, known: Set<string>, warnings: string[]): LoreData['questions'] {
   const out: LoreData['questions'] = { next: [], answered: [], parked: [] };
   if (!fs.existsSync(file)) {
     warnings.push('lore/questions.md is missing');
@@ -165,11 +180,16 @@ function parseQuestions(file: string, warnings: string[]): LoreData['questions']
       const lines = item.split('\n');
       const heading = lines.shift()!.trim();
       const [idPart, ...topicParts] = heading.split('·');
-      const q: Question = { id: idPart.trim(), topic: topicParts.join('·').trim(), about: [], q: '' };
+      const q: Question = { id: idPart.trim(), topic: topicParts.join('·').trim(), about: [], q: '', projects: [] };
       let last: keyof Question | null = null;
       for (const line of lines) {
-        const m = /^(About|Q|Answer|Date|Updated|Parked|Note):\s*(.*)$/.exec(line.trim());
+        const m = /^(About|Q|Answer|Date|Updated|Parked|Note|Project|Projects):\s*(.*)$/.exec(line.trim());
         if (m) {
+          if (m[1].startsWith('Project')) {
+            q.projects = readProjects(m[2], known, `questions.md: ${q.id}`, warnings);
+            last = null;
+            continue;
+          }
           const k = m[1].toLowerCase() as keyof Question;
           if (k === 'about') q.about = m[2].split(',').map((s) => s.trim()).filter(Boolean);
           else (q as unknown as Record<string, string>)[k] = m[2].trim();
@@ -187,7 +207,7 @@ function parseQuestions(file: string, warnings: string[]): LoreData['questions']
 }
 
 /** Game design notes in lore/design/<slug>.md (optional folder). */
-function loadDesign(dir: string, entities: Entity[], warnings: string[]): DesignNote[] {
+function loadDesign(dir: string, entities: Entity[], known: Set<string>, warnings: string[]): DesignNote[] {
   if (!fs.existsSync(dir)) return [];
   const names = new Map(entities.map((e) => [e.slug, e.name]));
   const notes: DesignNote[] = [];
@@ -222,6 +242,7 @@ function loadDesign(dir: string, entities: Entity[], warnings: string[]): Design
       date: asString(fm.date),
       summary: asString(fm.summary),
       about,
+      projects: readProjects(fm.projects ?? fm.project, known, where, warnings),
       html: renderBody(m[2], names, warn, where),
     });
   }
@@ -229,7 +250,7 @@ function loadDesign(dir: string, entities: Entity[], warnings: string[]): Design
 }
 
 /** Goals and checklists in lore/progress.md (optional file). */
-function loadProgress(file: string, questions: LoreData['questions'], warnings: string[]): ProgressGoal[] {
+function loadProgress(file: string, questions: LoreData['questions'], known: Set<string>, warnings: string[]): ProgressGoal[] {
   if (!fs.existsSync(file)) return [];
   const status = new Map<string, 'answered' | 'parked' | 'next'>();
   for (const q of questions.next) status.set(q.id, 'next');
@@ -246,7 +267,7 @@ function loadProgress(file: string, questions: LoreData['questions'], warnings: 
   for (const line of lines) {
     const g = /^## Goal:\s*(.+)$/.exec(line);
     if (g) {
-      goal = { title: g[1].trim(), intro: '', sections: [], briefs: [], percent: 0, done: 0, total: 0 };
+      goal = { title: g[1].trim(), intro: '', sections: [], briefs: [], projects: [], percent: 0, done: 0, total: 0 };
       section = null;
       goals.push(goal);
       continue;
@@ -256,6 +277,11 @@ function loadProgress(file: string, questions: LoreData['questions'], warnings: 
       continue;
     }
     if (!goal) continue;
+    const pj = /^Projects?:\s*(.+)$/.exec(line.trim());
+    if (pj && !section) {
+      goal.projects = readProjects(pj[1], known, `progress.md: "${goal.title}"`, warnings);
+      continue;
+    }
     const s = /^### (.+)$/.exec(line);
     if (s) {
       section = { title: s[1].trim(), items: [], percent: 0 };
@@ -351,7 +377,7 @@ export const MAP_IMAGE = /\.(png|jpe?g|webp|gif|svg)$/i;
  * Map versions in lore/maps/<slug>.md. Frontmatter: title, date, version, image (a file in lore/maps), summary.
  * Newest first. The images are served at maps/<file> (see vite.config.ts).
  */
-function loadMaps(dir: string, entities: Entity[], warnings: string[]): MapUpdate[] {
+function loadMaps(dir: string, entities: Entity[], known: Set<string>, warnings: string[]): MapUpdate[] {
   if (!fs.existsSync(dir)) return [];
   const warn = (m: string) => warnings.push(m);
   const names = new Map(entities.map((e) => [e.slug, e.name]));
@@ -384,10 +410,91 @@ function loadMaps(dir: string, entities: Entity[], warnings: string[]): MapUpdat
       version: asString(fm.version),
       summary: asString(fm.summary),
       image: image ? `maps/${encodeURIComponent(image)}` : '',
+      projects: readProjects(fm.projects ?? fm.project, known, where, warnings),
       html: renderBody(m[2], names, warn, where),
     });
   }
   return maps.sort((a, b) => b.date.localeCompare(a.date) || b.slug.localeCompare(a.slug));
+}
+
+/** Read the frontmatter + body of every .md file in a folder (sorted by name). */
+function readFolder(dir: string, label: string, warnings: string[]): { file: string; fm: Record<string, unknown>; body: string }[] {
+  if (!fs.existsSync(dir)) return [];
+  const out: { file: string; fm: Record<string, unknown>; body: string }[] = [];
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort()) {
+    const m = FRONTMATTER.exec(fs.readFileSync(path.join(dir, file), 'utf8'));
+    if (!m) {
+      warnings.push(`${label}/${file}: no YAML frontmatter (must start with ---)`);
+      continue;
+    }
+    try {
+      out.push({ file, fm: (parseYaml(m[1]) ?? {}) as Record<string, unknown>, body: m[2] });
+    } catch (e) {
+      warnings.push(`${label}/${file}: YAML error: ${(e as Error).message.split('\n')[0]}`);
+    }
+  }
+  return out;
+}
+
+/** Games and projects set in Roeirmith: lore/projects/<slug>.md. */
+function loadProjects(dir: string, warnings: string[]): { file: string; fm: Record<string, unknown>; body: string }[] {
+  return readFolder(dir, 'projects', warnings);
+}
+
+function buildProjects(raw: { file: string; fm: Record<string, unknown>; body: string }[], entities: Entity[], warnings: string[]): Project[] {
+  const names = new Map(entities.map((e) => [e.slug, e.name]));
+  const warn = (m: string) => warnings.push(m);
+  return raw
+    .map(({ file, fm, body }) => {
+      const where = `projects/${file}`;
+      const name = asString(fm.name);
+      if (!name) warn(`${where}: missing "name"`);
+      let status = (asString(fm.status).toLowerCase() || 'idea') as ProjectStatus;
+      if (!PROJECT_STATUSES.includes(status)) {
+        warn(`${where}: unknown status "${fm.status}" (use ${PROJECT_STATUSES.join(', ')})`);
+        status = 'idea';
+      }
+      const setting = asString(fm.setting);
+      if (setting && !names.has(setting)) warn(`${where}: "setting" is an unknown entity "${setting}"`);
+      let era: number | null = null;
+      if (fm.era !== undefined && fm.era !== null && fm.era !== '') {
+        const n = Number(fm.era);
+        if (Number.isFinite(n)) era = n;
+        else warn(`${where}: "era" must be a number`);
+      }
+      return {
+        slug: file.replace(/\.md$/, ''),
+        name: name || file,
+        status,
+        kind: asString(fm.kind),
+        setting,
+        when: asString(fm.when),
+        era,
+        summary: asString(fm.summary),
+        html: renderBody(body, names, warn, where),
+      };
+    })
+    .sort((a, b) => (a.era ?? 1e9) - (b.era ?? 1e9) || a.name.localeCompare(b.name));
+}
+
+/** Novel-style story texts, one per project: lore/stories/<slug>.md. Frontmatter: project, title, updated, summary. */
+function loadStories(dir: string, entities: Entity[], known: Set<string>, warnings: string[]): Story[] {
+  const names = new Map(entities.map((e) => [e.slug, e.name]));
+  const warn = (m: string) => warnings.push(m);
+  return readFolder(dir, 'stories', warnings).map(({ file, fm, body }) => {
+    const where = `stories/${file}`;
+    const project = asString(fm.project);
+    if (!project) warn(`${where}: missing "project"`);
+    else if (!known.has(project)) warn(`${where}: unknown project "${project}"`);
+    return {
+      slug: file.replace(/\.md$/, ''),
+      project,
+      title: asString(fm.title) || file,
+      updated: asString(fm.updated),
+      summary: asString(fm.summary),
+      html: renderBody(body, names, warn, where),
+    };
+  });
 }
 
 function loadSessions(dir: string): Session[] {
@@ -406,8 +513,10 @@ function loadSessions(dir: string): Session[] {
 
 export function loadLore(loreDir: string): LoreData {
   const warnings: string[] = [];
-  const entities = loadEntities(path.join(loreDir, 'entities'), warnings);
-  const questions = parseQuestions(path.join(loreDir, 'questions.md'), warnings);
+  const rawProjects = loadProjects(path.join(loreDir, 'projects'), warnings);
+  const known = new Set(rawProjects.map((p) => p.file.replace(/\.md$/, '')));
+  const entities = loadEntities(path.join(loreDir, 'entities'), known, warnings);
+  const questions = parseQuestions(path.join(loreDir, 'questions.md'), known, warnings);
   const slugs = new Set(entities.map((e) => e.slug));
   for (const list of [questions.next, questions.parked]) {
     for (const q of list) {
@@ -416,13 +525,15 @@ export function loadLore(loreDir: string): LoreData {
       }
     }
   }
-  const progress = loadProgress(path.join(loreDir, 'progress.md'), questions, warnings);
+  const progress = loadProgress(path.join(loreDir, 'progress.md'), questions, known, warnings);
   attachBriefs(path.join(loreDir, 'briefs'), progress, entities, warnings);
   return {
+    projects: buildProjects(rawProjects, entities, warnings),
+    stories: loadStories(path.join(loreDir, 'stories'), entities, known, warnings),
     entities,
-    maps: loadMaps(path.join(loreDir, 'maps'), entities, warnings),
+    maps: loadMaps(path.join(loreDir, 'maps'), entities, known, warnings),
     questions,
-    design: loadDesign(path.join(loreDir, 'design'), entities, warnings),
+    design: loadDesign(path.join(loreDir, 'design'), entities, known, warnings),
     progress,
     sessions: loadSessions(path.join(loreDir, 'sessions')),
     warnings,

@@ -13,4 +13,4 @@ Ancient texts say the way to stop the fog ([[nithesa]]) for good is inside the [
 
 ## Open
 - Who in old Bebartas wrote them, and who can read them today?
-- Does the main character find them in the game?
+- Does the main character find them in Caelum's game?

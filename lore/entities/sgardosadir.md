@@ -29,7 +29,7 @@ Sgardosadir is the biggest villain of all time. All the back lore (Argania, Hypr
 
 The player arrives when he has almost succeeded in getting the last piece of the puzzle. The player's journey is to stop him.
 
-When the game starts, the shades are still completely apart. The easiest course of action for him is to access the [[library-of-bebas]] and obtain the soul of Hyprocsagir, which contains the [[world-elixir]].
+When Caelum's game starts, the shades are still completely apart. The easiest course of action for him is to access the [[library-of-bebas]] and obtain the soul of Hyprocsagir, which contains the [[world-elixir]].
 
 ## His goal
 He wants to merge all the shades together to recreate Hyprocsagir in his final glory, and take revenge on [[humanity]]. This is the whole reason he wants to get into the [[library-of-bebas]], where Hyprocsagir's soul is stored.
@@ -55,7 +55,7 @@ Sgardosadir has **no** followers or cult in present-day Bebartas. (Q-065)
 - He could use a vessel (like he did with [[azmatir]]), but he needs a physical body. With a body in the real world he can enter a dream state, and pass the first dream **directly into the library** (a dream inside a dream). This works **only at the [[entrance-to-the-dream|entrance]]**. That is why he wants his body back, and still needs the entrance. (Q-113, Q-179) After the purge, [[sgardosadir-old-body|his old body]] is "yet to be seen".
 - So he uses the fog to spawn [[anomalies]] from the dreams. The anomalies are the [[aebartasians]].
 - He can't reach the library yet. The [[aebartasians]] block the way, and to take the soul he must be there physically. He can't read anything in it either. He has no physical presence. The fog, [[nithesa]], is his way to get physical presence.
-- **He does not know where the [[entrance-to-the-dream|entrance]] is**: not at present, and not when the game starts ("not yet"). He will, as the lore gets deeper. At first, **the player doesn't know either**. Fog covers it, and an [[unknown-force]] guards it. (Q-121)
+- **He does not know where the [[entrance-to-the-dream|entrance]] is**: not at present, and not when Caelum's game starts ("not yet"). He will, as the lore gets deeper. At first, **the player doesn't know either**. Fog covers it, and an [[unknown-force]] guards it. (Q-121)
 - In the dream, the library is sealed within Aebartas. It is not a big structure in the middle, so he doesn't know where it is yet. Present day: he seems to be close, since it influenced the real world.
 - **Think of it as a progress bar** (Q-089): he is still finding the library. He is close, but not yet. He is still **missing key intel**. That is where the player plays a part: Caelum is **unknowingly helping him**.
 

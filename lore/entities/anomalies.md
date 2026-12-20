@@ -32,7 +32,7 @@ When Aebartasians die in the dream, they get **reincarnated**: "the cycle of lif
 - The old person is gone, but they are **born again as a new life**, **somewhere else**.
 - **Some are reborn inside a dream**, depending on **how bad they were in their "past lives"** ("very bhudist").
 - **Memory:** those reborn in the **real world forget** their past lives, "just like bhudists said". Those reborn **in the dreams vaguely remember** them. They become their own again, until all their actions are forgiven. (A minor detail, but good to keep in mind.)
-- **A lot** of Aebartasians are still there when the game starts.
+- **A lot** of Aebartasians are still there when Caelum's game starts.
 - Idea for side lore (user): some Aebartasians **weren't properly reincarnated**.
 
 ## Who they were

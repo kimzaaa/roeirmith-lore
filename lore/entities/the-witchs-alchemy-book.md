@@ -2,6 +2,7 @@
 name: The witch's alchemy book
 type: item
 status: open
+projects: [caelum]
 summary: An alchemy book from the witch. One of the only places where the dome is mentioned. Not public.
 links:
   - to: witch-hut

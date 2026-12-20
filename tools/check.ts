@@ -9,9 +9,13 @@ const q = data.questions;
 console.log(
   `Entities: ${data.entities.length} | Design notes: ${data.design.length} | Questions: ${q.next.length} next, ${q.answered.length} answered, ${q.parked.length} parked`,
 );
+for (const p of data.projects) {
+  const own = data.entities.filter((e) => e.projects.includes(p.slug)).length;
+  console.log(`Project: ${p.name} [${p.status}] — ${own} own entries`);
+}
 const bar = (p: number) => '#'.repeat(Math.round(p / 5)).padEnd(20, '.');
 for (const g of data.progress) {
-  console.log(`\n${g.title}: [${bar(g.percent)}] ${g.percent}% (${g.done}/${g.total} items done)`);
+  console.log(`\n${g.title}${g.projects.length ? ` (${g.projects.join(', ')})` : ''}: [${bar(g.percent)}] ${g.percent}% (${g.done}/${g.total} items done)`);
   const missing = g.sections.flatMap((s) => s.items).filter((i) => i.state !== 'done');
   for (const i of missing.slice(0, 6)) {
     const extra = i.parked.length ? ` [parked: ${i.parked.join(', ')}]` : '';

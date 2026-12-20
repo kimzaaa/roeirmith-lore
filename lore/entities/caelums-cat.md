@@ -2,6 +2,7 @@
 name: Kin
 type: character
 status: canon
+projects: [caelum]
 summary: 'Kin, Caelum''s orange and white tabby cat. Presumed "dead" when the fog took his fishing camp. But it is not ordinary: it is the tool of another shade, and it has been following him in secret.'
 links:
   - to: the-fog-takes-the-camp

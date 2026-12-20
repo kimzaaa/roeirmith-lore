@@ -2,6 +2,7 @@
 name: Caelum
 type: character
 status: canon
+projects: [caelum]
 summary: The player character, Caelum (Cael). He comes from an "unknown" origin. The fog does affect him, but it doesn't take his HP.
 links:
   - to: nithesa

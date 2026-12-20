@@ -1,5 +1,6 @@
 ---
 title: No fast travel, grappling guns
+projects: [caelum]
 status: decided
 date: 2026-12-08
 summary: There is no fast travel. Grappling guns are the main way of transportation, and part of combat too.

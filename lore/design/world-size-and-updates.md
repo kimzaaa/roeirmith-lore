@@ -1,5 +1,6 @@
 ---
 title: World size and updates
+projects: [caelum]
 status: decided
 date: 2026-12-07
 summary: The world is going to be big. If it can't be finished on time, areas are dropped in later updates (like Genshin).

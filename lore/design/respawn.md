@@ -1,5 +1,6 @@
 ---
 title: Respawn
+projects: [caelum]
 status: decided
 date: 2026-12-07
 summary: Caelum can respawn in gameplay, but not in the lore. There is no lore reason for it.

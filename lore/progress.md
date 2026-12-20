@@ -6,9 +6,11 @@ How this file works:
 - Write question IDs (Q-013 …) in the line. The item fills up by itself when those questions are answered.
   An item with 2 questions and 1 answered counts as half done.
 - `- [x]` = done by hand (use it for items without questions, or when the user says "that's enough").
+- `Project: <slug>` under a goal = the goal belongs to that game (lore/projects/). No line = a goal for the whole world.
 - This is a planning list, not canon. The user can add, remove or change items any time.
 
 ## Goal: Ready to design the world map
+Project: caelum
 What we need to know before drawing the map of Bebartas.
 When this reaches 100%, Claude gives the user an overview of everything they wrote for it.
 
@@ -50,6 +52,7 @@ When this reaches 100%, Claude gives the user an overview of everything they wro
 - [ ] Why Caelum is in Bebartas, and what he wants (Q-016)
 
 ## Goal: Core story (enough to start building the game)
+Project: caelum
 The main story, villain and hero, clear enough to start making the game.
 
 ### The villain
@@ -85,3 +88,39 @@ The main story, villain and hero, clear enough to start making the game.
 - [ ] What happens when the last Aebartasian dies (Q-089)
 - [ ] When and how the player learns the truth (Q-090)
 - [ ] How the game ends (Q-105)
+
+## Goal: Fermata: story outline
+Project: climbing-down-tale
+Enough to write the fairy tale from start to end. (Suggested by Claude on 2026-12-20. Change it any time.)
+
+### The setting
+- [ ] Is "roeirmith city" the same as Old Roeirmith? (Q-205)
+- [ ] When exactly before the Guspov War (Q-208)
+- [ ] Which Roeirmith lore it references (Q-209)
+- [ ] How the player doesn't know it is Roeirmith (Q-210)
+
+### The story
+- [ ] What is climbed down, and why down (Q-206)
+- [ ] The hero, and what they want (Q-207)
+- [ ] Tone (the ending is known) (Q-212)
+- [ ] Why the family went down, and Grandpa's message (Q-222, Q-215, Q-224)
+- [ ] The big reveal: who they really are, and how it fits the canon (Q-225, Q-226, Q-227)
+- [ ] What Hyprocsagir used the elixir for, and the old god of the cottage (Q-230, Q-232)
+- [ ] What happens to the elixir after the son takes it (Q-231)
+- [ ] What happened to Dad (Q-217)
+- [ ] Is it also a tale told inside Roeirmith (Q-211)
+- [ ] The title (Q-213)
+
+### Game flow and storytelling
+- [ ] How the climb is split up (Q-247)
+- [ ] How long the game is (Q-251)
+- [ ] How the player gets the story (Q-248)
+- [ ] How the player plays the song (Q-249)
+
+### The texts (true text vs shown text) — last, after the core story
+- [ ] Hyprocsagir's message to his son: story beat (Q-234)
+- [ ] Argania's writings in the cottage (Q-235)
+- [ ] What the gods and the elixir are called in the shown text (Q-241, Q-244)
+- [ ] Dad's journal: what it says, camp by camp
+- [ ] The song: words or melody
+

@@ -2,6 +2,7 @@
 name: Thokabane
 type: faction
 status: canon
+projects: [caelum]
 summary: 'The "military ground" of Bebartas, under the Triadex government. The name translates to "fog destroyer". Its soldiers (thokabanes) fight the fog with current tech, mostly long-range powerups.'
 links:
   - to: triadex

@@ -1,5 +1,6 @@
 ---
 title: Vertarin, the superboss
+projects: [caelum]
 status: decided
 date: 2026-12-06
 summary: Vertarin is among the anomalies. He is a superboss that the player and Sgardosadir fight together, but the player doesn't know who is helping.

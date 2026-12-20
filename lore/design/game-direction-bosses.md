@@ -1,5 +1,6 @@
 ---
 title: Game direction, bosses first
+projects: [caelum]
 status: decided
 date: 2026-12-11
 summary: The game is mainly a boss rush game with exploration. Going into the fog and clearing monsters is a secondary thing. The user wants to mainly work on boss fights.

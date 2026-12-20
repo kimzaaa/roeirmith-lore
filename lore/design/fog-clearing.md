@@ -1,5 +1,6 @@
 ---
 title: Fog clearing
+projects: [caelum]
 status: decided
 date: 2026-12-06
 summary: Why the player wants to clear the fog, and why it secretly helps Sgardosadir. The end-game reveal should feel like betrayal and despair.

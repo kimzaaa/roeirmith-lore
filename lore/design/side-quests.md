@@ -1,5 +1,6 @@
 ---
 title: Side quests and world quests
+projects: [caelum]
 status: decided
 date: 2026-12-07
 summary: Side quests tell things that are relevant to the story, as questions that seek answers, not as backstory. Places beyond the city hold structures for world quests.

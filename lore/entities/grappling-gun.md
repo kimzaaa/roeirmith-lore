@@ -2,6 +2,7 @@
 name: The grappling gun
 type: item
 status: canon
+projects: [caelum]
 summary: Caelum's grappling gun, the main way to travel and part of combat. Aebartasian tech (ancient tech). He already has it at the start, and he is the only one who has it.
 links:
   - to: main-character

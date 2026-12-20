@@ -9,7 +9,7 @@ links:
   - to: aebartas
     label: first phase was
 ---
-Bebartas is the section of [[roeirmith]] where the game takes place. The game is on Bebartas grounds.
+Bebartas is the section of [[roeirmith]] where Caelum's game takes place. That game is on Bebartas grounds.
 
 It is the most important "city".
 

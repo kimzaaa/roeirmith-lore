@@ -2,6 +2,7 @@
 name: The lighthouse
 type: place
 status: canon
+projects: [caelum]
 summary: A lighthouse tower on top of a cliff, in the south-east of the island. A peaceful place, but full of terrifying secrets. Linked to a dream. Its story is told in side quests.
 links:
   - to: bebartas

@@ -35,7 +35,7 @@ The [[anomalies]] (the monsters in the fog) are the Aebartasians: the very human
 
 Inside his dream, Sgardosadir fights and "kills" them. The cast people are his only obstacles on the way to the [[library-of-bebas]]. When they are killed (in the dream or as anomalies in the real world), they are long gone.
 
-**Reincarnation** (Q-089): when they die in the dream, they are reborn as a **new life, somewhere else**: "the cycle of life". Some are reborn **inside a dream**, depending on how bad they were in their "past lives" ("very bhudist"). Those reborn in the real world **forget** their past lives. Those reborn in the dreams **vaguely remember** them, and become their own again until all their actions are forgiven. A lot of Aebartasians are still there when the game starts. Some **weren't properly reincarnated** (side lore idea).
+**Reincarnation** (Q-089): when they die in the dream, they are reborn as a **new life, somewhere else**: "the cycle of life". Some are reborn **inside a dream**, depending on how bad they were in their "past lives" ("very bhudist"). Those reborn in the real world **forget** their past lives. Those reborn in the dreams **vaguely remember** them, and become their own again until all their actions are forgiven. A lot of Aebartasians are still there when Caelum's game starts. Some **weren't properly reincarnated** (side lore idea).
 
 ## Wandering
 In the dream state, Aebartasians **wander out** of the city. They can be wandering **anywhere**, but the old **trade routes are the hotspots**. New Bebartas uses the same trade routes by complete coincidence, so fog appears there. (Q-161)

@@ -1,5 +1,6 @@
 ---
 title: Upgrades (abilities, skills, sword magic)
+projects: [caelum]
 status: decided
 date: 2026-12-07
 summary: Upgrades come from anomalies, places and quests. Two kinds, ancient tech (even sword magic) and current tech (most of them).

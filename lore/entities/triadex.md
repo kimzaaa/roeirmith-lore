@@ -2,6 +2,7 @@
 name: Triadex
 type: faction
 status: canon
+projects: [caelum]
 summary: 'The government of Bebartas. The name translates to "The third order" or "the third law". The military, Thokabane, is under it.'
 links:
   - to: bebartas

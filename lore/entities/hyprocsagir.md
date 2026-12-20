@@ -22,6 +22,8 @@ Hyprocsagir is the god who watches over [[roeirmith]]. He is one of [[the-gods|t
 ## From human to god
 - Hyprocsagir was once a human being. He was the crowned heir of the bloodline of the kings of [[old-roeirmith|old Roeirmith]], the city in the exact middle of the world.
 - His dad was [[argania]], the king before him. Argania challenged [[the-old-gods|the old set of gods]], and they [[argania-struck-down|struck him down]].
+- **The cave** (2026-12-20): Argania told him about [[the-huge-cave|a cave]] with the [[world-elixir|World Elixir]]. While Argania was being punished, Hyprocsagir went down, **used the elixir first**, hid it again, and rushed back up. He used it **on himself** (becoming a god) and to **capture the souls of the old gods**. He was technically king for like a second, then took revenge immediately. ([[hyprocsagir-takes-the-elixir]])
+- He has **a son**. He never told his son that he came back and became a god. His son is **Aurion**, the hero of Fermata ([[you-the-grandchild]]).
 - Hyprocsagir rose up to the throne. Then he [[hyprocsagir-overthrows-old-gods|successfully took down the old set of gods]] and transcended himself to the ruler of this world.
 - He went beyond "revenging his dad" and transcended to god. Why is unknown, even in the library: he deleted that reason entirely from this world.
 

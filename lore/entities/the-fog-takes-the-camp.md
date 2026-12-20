@@ -2,6 +2,7 @@
 name: The fog takes the fishing camp
 type: event
 status: canon
+projects: [caelum]
 era: 100
 era_label: Present day (the game starts)
 summary: The fog consumes Caelum's tent at his fishing camp on the south cliffs, and his cat is presumed "dead". Seeking revenge, he starts his journey.

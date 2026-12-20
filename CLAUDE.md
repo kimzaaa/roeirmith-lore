@@ -1,8 +1,11 @@
 # Roeirmith Lore — project guide for Claude
 
 ## What this project is
-This is the lore (story world) for a 3D open-world video game. The game is made in Godot. It has single-character sword combat, is story-focused, and has one big open world with fog.
-- **Roeirmith** is the world. **Barbetas** is the section of Roeirmith where the game takes place.
+This is the lore (story world) of **Roeirmith**: **one world for many games and projects** (user, 2026-12-20).
+- **Roeirmith** is the world. Each game is a **project** in `lore/projects/`.
+- **Caelum's game** (`caelum`): a 3D open-world game made in Godot. Single-character sword combat, story-focused, one big open world with fog. Mainly a boss rush game with exploration. Set on **Bebartas** ("Barbetas" is a typo for Bebartas), in the present day.
+- **Fermata** (`climbing-down-tale`): a side story for another game. A cozy climbing-down game ("a short hike with dark background lore"), told as a heartwarming fairy tale of a son searching for his dad, set before the Guspov War. The player would not know it is Roeirmith.
+- More projects may come. Shared history (gods, Hyprocsagir, Aebartas, the shades…) belongs to the whole world, not to one game.
 
 The user uses Claude Code as their **lore interviewer and lore partner**. Claude asks questions, stores the answers as lore files, and keeps a local website up to date that shows the lore.
 
@@ -19,6 +22,9 @@ The user uses Claude Code as their **lore interviewer and lore partner**. Claude
 6. **Never deploy to GitHub Pages without the user's "green light".** Pushing to GitHub is fine (it does not change the online site).
 
 ## Where everything is
+- `lore/projects/<slug>.md` — one file per game/project. Frontmatter: `name`, `status` (active | idea | paused | done), `kind` (what kind of game), `setting` (entity slug of the main place), `when` (text), `era` (optional number, same scale as entities), `summary`. Shown in the "Projects" tab.
+- `lore/stories/<project-slug>.md` — the **story so far** of one project, written **like a novel**: prose only, no bullets, with `## I.`, `## II.` chapter headings. Frontmatter: `project`, `title`, `updated`, `summary`. Shown in the "Story" tab (the first tab). **Only canon**, no new details; where the canon stops, say it is not written yet. Update it when a project's core story changes, and when the user asks to "conclude the story".
+- Website tabs: Story, Web ("super important", user 2026-12-20), Timeline, Progress, and a "More" menu (Codex, Questions, Design, Map, Projects). The Map tab hides when the chosen project has no maps.
 - `lore/entities/<slug>.md` — one file per entity (god, shade, place, event, faction, item, concept, character).
 - `lore/design/<slug>.md` — game design notes: why a feature exists (lore reason + player reason). Shown in the "Design" tab.
 - `lore/questions.md` — the question queue: "Next up", "Answered", "Parked".
@@ -42,6 +48,7 @@ File name = slug (lowercase, words joined with `-`). Example `lore/entities/sgar
     era: 20                # optional, a NUMBER, only for timeline order (lower = older)
     era_label: After the Guspov War   # optional, the text shown on the timeline
     summary: One line about it.
+    projects: [caelum]     # optional. Leave out for shared world lore (usable by every game).
     links:
       - to: library-of-bebas
         label: wants to get into
@@ -54,6 +61,13 @@ File name = slug (lowercase, words joined with `-`). Example `lore/entities/sgar
 
     ## Open
     - Things that are still unclear about this entity.
+
+Rules for projects:
+- `projects:` = the games this entity belongs to. **Leave it out for shared world lore** (gods, ancient history, places that exist in every era). Tag only things that belong to one game (its hero, its factions, its present-day events).
+- The same field works on design notes, maps (`projects: [caelum]`), questions (a `Project: caelum` line under `About:`) and progress goals (a `Project: caelum` line right under the `## Goal:` heading).
+- The website has a project picker in the top bar. It shows the chosen project's things **plus** all shared world lore.
+- When a new game is named, create its `lore/projects/<slug>.md` first, then tag its entities.
+- In shared world lore, don't write "the game"; write which game ("in Caelum's game").
 
 Rules for statuses:
 - `canon` = the user said it.
@@ -74,6 +88,7 @@ When the user decides why a game feature exists (or how it should feel), save it
     date: 2026-12-06
     summary: One line.
     about: [nithesa, anomalies]   # entity slugs
+    projects: [caelum]            # which game this note is for
     ---
     Markdown. [[slug]] links work. Put Claude's suggestions under "## Ideas (not decided yet)".
 
@@ -81,6 +96,7 @@ When the user decides why a game feature exists (or how it should feel), save it
 
     ### Q-012 · Magic and swords
     About: sword-magic, main-character
+    Project: caelum        # optional. Leave out for world questions.
     Q: Why do swords in this world have magic?
 
 When answered, move it to `## Answered` and add:
@@ -115,9 +131,10 @@ When skipped or "later", move it to `## Parked` and add `Parked: <date>` (and `N
 
 1. **Start**
    - Make sure the website dev server is running (see "Commands"). Tell the user the URL: http://localhost:5173/
-   - Read `lore/questions.md`, the latest file in `lore/sessions/`, and the entity files the next questions are about.
+   - Read `lore/questions.md`, the latest file in `lore/sessions/`, `lore/projects/`, and the entity files the next questions are about.
+   - Say which project each question is for (or "world lore").
 2. **Remind** the user in 1–2 lines where we stopped last time. Also show the progress (run `npm run check`, it prints each goal's %).
-3. **Ask 3–5 questions** from "Next up". Group them by topic. Number them. Use simple English. Say the question IDs. Prefer questions that move the first unfinished goal in `lore/progress.md`, but keep a mix of topics. **Current focus (user, 2026-12-07):** world building for the map, but not rushed and not neglecting the main lore. Each batch ≈ 3 world/map questions + 1–2 main-lore questions.
+3. **Ask 3–5 questions** from "Next up". Group them by topic. Number them. Use simple English. Say the question IDs. Prefer questions that move the first unfinished goal in `lore/progress.md`, but keep a mix of topics. **Current focus (user, 2026-12-20):** Fermata (`climbing-down-tale`). Core story first, fairy-tale wording (shown text) last. It must connect to Roeirmith and leave space for references, so curious players think "this tiny story game has more than I thought". (Before that, 2026-12-07: world building for Caelum's map, ≈ 3 world/map + 1–2 main-lore questions per batch.)
 4. The user can answer some or all, or say "skip" / "later". Skipped questions go to "Parked".
 5. **After the user answers:**
    - Repeat back in short bullets what you understood.

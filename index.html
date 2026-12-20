@@ -10,15 +10,23 @@
   <body>
     <div class="fog" aria-hidden="true"><i></i><i></i><i></i></div>
     <header class="topbar">
-      <a class="brand" href="#/web">Roeirmith <span>lore</span></a>
+      <a class="brand" href="#/story">Roeirmith <span>lore</span></a>
+      <select id="project-select" class="project-select" aria-label="Project" title="Show the lore for one game (shared world lore is always shown)" hidden></select>
       <nav class="tabs" aria-label="Pages">
+        <a href="#/story" data-view="story">Story</a>
         <a href="#/web" data-view="web">Web</a>
         <a href="#/timeline" data-view="timeline">Timeline</a>
-        <a href="#/map" data-view="map">Map</a>
-        <a href="#/codex" data-view="codex">Codex</a>
-        <a href="#/questions" data-view="questions">Questions</a>
-        <a href="#/design" data-view="design">Design</a>
         <a href="#/progress" data-view="progress">Progress</a>
+        <details class="more">
+          <summary>More</summary>
+          <div class="more-menu">
+            <a href="#/codex" data-view="codex">Codex</a>
+            <a href="#/questions" data-view="questions">Questions</a>
+            <a href="#/design" data-view="design">Design</a>
+            <a href="#/map" data-view="map">Map</a>
+            <a href="#/projects" data-view="projects">Projects</a>
+          </div>
+        </details>
       </nav>
       <a id="top-progress" class="top-progress" href="#/progress" hidden></a>
     </header>
