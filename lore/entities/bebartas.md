@@ -38,10 +38,10 @@ Roeirmith is built of islands around a lost land in the middle, and Bebartas is 
 From the user's first drawing of the map (see the **Map** tab). Not finished yet.
 1. **Bebartas city**: north-east coast.
 2. **Old Bebartas**: north, in the middle.
-3. **Oedeland**: the center, the biggest region.
+3. **[[oedeland|Oedeland]]**: the center, the biggest region. It "might" have some very tall mountains and [[floating-islands|floating islands]] (2026-12-12).
 4. and 5. *(names to be decided)*: the east.
 6. **Kryptopharos**: south-east.
-7. **Forlon Reach**: south, near the coast. The player starts at the bottom of the map.
+7. **[[forlon-reach|Forlon Reach]]**: south, near the coast. The player starts at the bottom of the map. Its northest cliff has [[the-huge-floating-rock|a huge floating rock]] on top, then a plain ("probably" with [[the-huge-sword|a huge sword]]), then a super tall mountain where Oedeland begins (2026-12-12).
 8. **Thanathea**: south, west of Forlon Reach.
 
 The big regions in the west and north-west have no names yet ("to be determined in the future").

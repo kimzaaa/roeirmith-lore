@@ -19,6 +19,51 @@ About: the-unfinished-song
 Project: climbing-down-tale
 Q: The song: does it have a name or words? Is it only about feelings, or does it do something (magic, open a way, wake something)? Does the player play it with an instrument? Which one?
 
+### Q-256 · The huge sword
+About: the-huge-sword, forlon-reach
+Project: caelum
+Q: What is the huge sword? Whose sword was it, or who made it? (A god, a giant, an Aebartasian, a monument, a god-killing sword or a prototype…?)
+
+### Q-257 · The huge sword
+About: the-huge-sword
+Project: caelum
+Q: How did the sword get there, and when? (Dropped from the sky, stuck in the ground in a battle, placed there as a grave or a monument…?) Which time: before the Guspov War, during it, after the purge, or recently?
+
+### Q-258 · The huge sword
+About: the-huge-sword, main-character
+Project: caelum
+Q: What does the sword foreshadow? Which part of the story does it point to? (The gods, Hyprocsagir, Sgardosadir, the god-killing swords, Caelum's own sword, the bosses…?)
+
+### Q-259 · The huge sword
+About: the-huge-sword, forlon-reach
+Project: caelum
+Q: What does it look like? How big is it (as tall as a tree, a building, a mountain)? Is it stuck in the ground blade-down, or lying flat? Whole or broken? Old and rusty, or clean and glowing? Can you see it from far away (from the fishing camp)?
+
+### Q-260 · The huge sword
+About: the-huge-sword, main-character
+Project: caelum
+Q: Can the player touch or use the sword? Does something happen there (a cutscene, a voice, a vision, the first boss fight, Caelum gets an item or the grappling gun…)?
+
+### Q-261 · The huge sword
+About: the-huge-sword, thokabane, bebartas
+Project: caelum
+Q: Do the people of Bebartas know about the sword? Does it have a name or a folk tale? Do the Thokabane guard it, or is it forgotten?
+
+### Q-262 · The huge sword
+About: the-huge-sword, the-huge-floating-rock
+Project: caelum
+Q: Is the sword connected to the huge floating rock on the cliff next to it? Or are they two separate things?
+
+### Q-263 · Geography and regions
+About: forlon-reach, oedeland, the-huge-sword
+Project: caelum
+Q: Is the plain with the sword the north end of Forlon Reach, or the south end of Oedeland? Does the player reach it before or after the fog takes the camp?
+
+### Q-264 · Geography and regions
+About: oedeland, main-character, grappling-gun
+Project: caelum
+Q: The super tall mountain is right on Caelum's path north (the tutorial). How does he get past it: climb it with the grappling gun, a pass or valley, or go around? Does the mountain have a name?
+
 ### Q-195 · Bosses
 About: anomalies, main-character
 Project: caelum
@@ -93,6 +138,7 @@ Q: Spelling: "Forlon Reach" or "Forlorn Reach"? Is the whole detailed start area
 About: bebartas
 Project: caelum
 Q: What kind of land is Oedeland (plains, forest, swamp…)? Does the name mean something? (Öde = "desolate" in German.)
+(Partly known, 2026-12-12: it "might" have some very tall mountains and floating islands. A super tall mountain at its southern edge.)
 
 ### Q-097 · The main character
 About: main-character
@@ -1591,6 +1637,27 @@ Project: climbing-down-tale
 Q: How exactly did Hyprocsagir's son make humanity get the World Elixir? (Did he give it away, lose it, sell it, was it stolen from him?)
 Parked: 2026-12-20
 Note: Left open on purpose (user): a "what comes next" hook. It does not need an answer.
+
+### Q-265 · Geography and regions
+About: floating-islands, oedeland
+Project: caelum
+Q: Why do islands float in Roeirmith? What is the lore behind the floating islands (and the terrain)?
+Parked: 2026-12-12
+Note: User: "the lore behind the terrain should be discussed later".
+
+### Q-266 · Geography and regions
+About: the-huge-floating-rock, forlon-reach
+Project: caelum
+Q: What is the huge floating rock on top of the northest cliff of Forlon Reach?
+Parked: 2026-12-12
+Note: User: "as for the floating rock, not sure yet".
+
+### Q-267 · Geography and regions
+About: floating-islands, the-huge-floating-rock
+Project: caelum
+Q: If the floating rocks have chains on them (like rocks that were pulled down): who pulled them down, and why?
+Parked: 2026-12-12
+Note: User is not sure yet if there will be chains. "If i do have them then we could discuss the lore behind it later."
 
 ### Q-189 · Geography and regions
 About: bebartas, thokabane

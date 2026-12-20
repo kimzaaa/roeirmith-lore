@@ -87,6 +87,14 @@ North is up. Distances are not to scale.
 - A **small tent** and a **cozy fishing camp** on a cliff side in the **south**. The fog takes it at the start.
 - **The path:** the player goes **north** (the tutorial: grappling, items), reaches the **ruins and the dome**, and then sees the **city** and goes **north-east** to it. So the land from the camp to the ruins is the **tutorial area**, and the city should be **visible from near the ruins**.
 
+### The way north: Forlon Reach → Oedeland (added 2026-12-12)
+- On top of the **northest cliff** of [[forlon-reach|Forlon Reach]]: [[the-huge-floating-rock|a huge floating rock]].
+- A **plain** before the mountains. "Probably" [[the-huge-sword|a huge sword]] on it.
+- The **bottom-most part** of [[oedeland|Oedeland]]: a **super tall mountain**. Then the land **slopes down** north, with **less tall mountains**.
+- This is **what the player discovers first**: a big piece of foreshadowing.
+- Oedeland "might" have very tall mountains and [[floating-islands|floating islands]]. Floating islands are a gameplay and exploration mechanic; their lore comes later.
+- *(your choice)* Chains on the floating rocks (rocks that look pulled down). Not decided yet.
+
 ### The Thokabane (the military)
 - [[thokabane|Thokabane]] **outposts and camps** around their territory, and **city guards** in the city.
 - They are **not** in the north-west.
