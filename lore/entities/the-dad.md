@@ -20,6 +20,8 @@ Your dad (the dad of [[you-the-grandchild|the player]], son of [[the-grandpa|Gra
 - At **each camp** he left a **piece of a song he never finished** ([[the-unfinished-song]]).
 - He **never reached** [[the-glowing-island|the glowing island]]. His pieces stop at **his last camp**.
 
+- At every camp he also left **supplies for whoever came after him**. Aurion only understands this at the end: every time you restock, that is Dad taking care of you. (2026-12-21, design note "The landmarks of Fermata")
+
 ## Who he really is
 Dad is **[[hyprocsagir|Hyprocsagir]]**. The fairy tale never says it. (Q-215, 2026-12-20)
 

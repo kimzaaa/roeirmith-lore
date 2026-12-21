@@ -14,10 +14,36 @@ about: [the-dad, the-grandpa, you-the-grandchild, hyprocsagir, argania, world-el
 - **Tone:** more **heartfelt and sad**.
 - **The gods are never named in the shown text** (Q-241). This may change if future canon names them.
 - **Dark truths are told much lighter, but more cryptic**, in fairy-tale style (Q-239). Example: the shown text never says "Grandpa was a liar". It lets the player feel it.
+- **The shown story is twisted on purpose**, for the fairy tale and for game design. It does not have to match the true lore in small details. (User, 2026-12-21)
 - **Not final.** These texts will change.
 
 ## How to read this page
-Each text below has: **what it is**, the **story beat** (canon, from the user), the **true text** and the **shown text**. The wording of both texts is a **draft by Claude**, based on the user's outline. Only the story beats are canon.
+Each text below has: **what it is**, the **story beat** (canon, from the user), the **true text** and the **shown text**. Texts marked "(user, date)" are the user's own words. Texts marked "draft" are written by Claude from the user's outline; there, only the story beats are canon.
+
+---
+
+## 0. The opening lines
+**What it is:** the first words of the game, spoken by [[the-narrator|the narrator]]. The cutscene uses 2D animated artwork, commissioned from a friend.
+
+**Who is who:** the old diver is [[argania|Argania]]. His son is [[hyprocsagir|Hyprocsagir]].
+
+### Shown text (user, 2026-12-21)
+> "Once, long ago, there lived an old diver who spent his life chasing the silence beneath the earth. In his final days, he whispered a secret to his son that, tucked deep below the roots of the world, lies the light where a priceless treasure waited.
+>
+> So the son packed his lantern, tied his rope, and vanished into the belly of the mountain. Weeks turned to seasons, and the cave never gave him back."
+
+### The full narration, for the last scene (user, 2026-12-21)
+The opening uses only the first part, with slightly changed words. The user wants to read the whole text in the last scene.
+
+> "Once, long ago, there lived an old diver who spent his life chasing the silence beneath the earth. In his final days, he whispered a secret to his son—of a great, forgotten cave tucked deep below the roots of the world, where a priceless treasure waited in the dark.
+>
+> So the son packed his lantern, tied his rope, and vanished into the belly of the mountain. Weeks turned to seasons, and the cave never gave him back.
+>
+> Some say the dark swallowed him. Some say he found what he was looking for.
+>
+> But years later, a boy—too young to care for gold, and too stubborn to forget his father—stood at the edge of that very same mouth of stone. He did not go down for riches.
+>
+> He went down to finish a story that was never meant to end in the dark."
 
 ---
 
@@ -45,16 +71,20 @@ Each text below has: **what it is**, the **story beat** (canon, from the user), 
 >
 > Your loving father
 
-### Shown text (draft)
-> My dearest little one,
+### Shown text (user, 2026-12-21)
+The paper Aurion reads out loud at the cave entrance, in the second scene. "This paper is not canon, but a representation of what is": the real letter is the true text above.
+
+> **You:** "To my dearest son, I'm sorry that I need to go in such a hurry without saying goodbye. Your grandpa once told me about a cave he explored. there’s a light down here that never goes out, and I want to bring a piece of it back for you. So don't be scared of the dark. If you miss me, just listen to the gentle breeze that hums a melody.
 >
-> It is true, what the village is saying. Grandpa has gone up the mountain to face them, for all of us. He kissed your forehead while you slept.
+> I'll be home soon!
 >
-> Before he went, he told me one of his old riddles. If he does not come home, I must climb down into the deep and find "the answer". So that is where I am going.
+> \- Dad"
 >
-> If I do not come back, you are a good child. Keep the lamp lit by the window. I will follow its light home.
+> **You:** "\*sigh\*... He never did..."
 >
-> Papa
+> **You:** "I'm coming dad"
+>
+> *You fold the piece of paper and tuck it into your notebook.*
 
 ---
 
@@ -85,6 +115,8 @@ Each text below has: **what it is**, the **story beat** (canon, from the user), 
 
 ## 3. Dad's journal
 **What it is:** [[the-journal|Dad's journal]], read camp by camp. It ends a few camps before the island.
+
+**Story beat (user, Q-269):** the journal is where the player hears that Grandpa was a hero.
 *(No text yet.)*
 
 ## 4. The unfinished song

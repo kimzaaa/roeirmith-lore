@@ -1493,3 +1493,257 @@ a.tag:hover {
   content: '❦';
   color: var(--gold);
 }
+
+/* ---------- Timeline: switch and game flow ---------- */
+.tl-switch {
+  display: inline-flex;
+  margin: 0.75rem 0 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tl-switch button {
+  padding: 0.45rem 1rem;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.tl-switch button:hover {
+  color: var(--text);
+}
+
+.tl-switch button[aria-pressed='true'] {
+  background: var(--bg-3);
+  color: var(--text);
+}
+
+.tl-switch button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+.tl-label .proj-chip {
+  font-family: var(--sans);
+  letter-spacing: normal;
+  vertical-align: 0.15em;
+}
+
+/* The lanes follow the width of the flow, not the window (the side panel makes it narrow). */
+.flow {
+  container-type: inline-size;
+  margin-top: 1rem;
+}
+
+.flow + .flow {
+  margin-top: 4rem;
+}
+
+.flow-title {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #eef2f6;
+}
+
+.flow-part {
+  margin-top: 2.5rem;
+}
+
+.flow-part .tl-label {
+  margin-bottom: 0.25rem;
+  font-size: 1.4rem;
+}
+
+.flow-intro {
+  max-width: 65ch;
+  margin: 0;
+  color: #b4c0cd;
+}
+
+.flow-beat {
+  position: relative;
+  padding: 0 0 2rem 2.5rem;
+}
+
+.flow-beat:last-child {
+  padding-bottom: 0.5rem;
+}
+
+.flow-beat.status-draft > .tl-marker {
+  border-style: dashed;
+  border-color: var(--draft);
+  box-shadow: none;
+}
+
+.flow-beat.status-open > .tl-marker {
+  border-style: dotted;
+  border-color: var(--open);
+  box-shadow: none;
+}
+
+.flow-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.9rem;
+}
+
+.flow-head h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.flow-place {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.flow-tracks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+.flow-tracks li::before {
+  content: '';
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.4em;
+  border-radius: 2px;
+  background: var(--track, var(--muted));
+}
+
+.track-letter {
+  --track: #e2846a;
+}
+
+.track-song {
+  --track: var(--gold);
+}
+
+.track-journal {
+  --track: #5fb8a8;
+}
+
+.track-logs {
+  --track: #a98bf0;
+}
+
+.flow-lanes {
+  display: grid;
+  gap: 0.75rem 1.5rem;
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.flow-lane h4 {
+  margin: 0 0 0.15rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.flow-lane p,
+.flow-note p {
+  margin: 0;
+}
+
+.lane-tale p {
+  font-family: var(--serif);
+}
+
+.lane-truth p {
+  color: #b4c0cd;
+}
+
+.flow-note {
+  margin-top: 0.6rem;
+  max-width: 65ch;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.flow-about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.88rem;
+}
+
+.flow-about a {
+  text-decoration: none;
+}
+
+.flow-about a:hover {
+  text-decoration: underline;
+}
+
+@container (min-width: 720px) {
+  .flow-lanes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lane-play {
+    grid-column: 1;
+  }
+
+  .lane-tale {
+    grid-column: 2;
+  }
+
+  .lane-truth {
+    grid-column: 3;
+  }
+
+  .flow-lane {
+    grid-row: 1;
+  }
+}
+
+.flow-lesson {
+  max-width: 60ch;
+  margin: 0.75rem 0 1rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--gold);
+}
+
+.flow-script {
+  max-width: 65ch;
+  margin-top: 0.7rem;
+}
+
+.flow-script summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.flow-script .prose {
+  margin-top: 0.4rem;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  background: rgba(17, 22, 29, 0.8);
+  font-family: var(--serif);
+}
+
+.flow-script .prose > :first-child {
+  margin-top: 0;
+}
+
+.flow-script .prose > :last-child {
+  margin-bottom: 0;
+}

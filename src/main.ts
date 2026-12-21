@@ -73,6 +73,7 @@ function filterData(all: LoreData, p: string): LoreData {
     maps: all.maps.filter((m) => inProject(m.projects, p)),
     progress: all.progress.filter((g) => inProject(g.projects, p)),
     stories: (all.stories ?? []).filter((st) => st.project === p),
+    flows: (all.flows ?? []).filter((f) => f.project === p),
   };
 }
 

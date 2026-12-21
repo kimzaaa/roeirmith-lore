@@ -11,6 +11,9 @@ summary: A side story for another game. A fairy tale set in Roeirmith before the
 
 A side story, separate from [[main-character|Caelum]]'s story. It is for the user's **other game**. (User, 2026-12-20.)
 
+## The core lesson (user, 2026-12-21)
+> "The greatest treasure isn't what you find at the end of the journey—it's the love left behind in the footsteps of those who went before you."
+
 ## What we know
 - It is a **fairy tale**: a son searching for his dad. A story of **longing, love and perseverance**, with **a song as a poem**. (Q-211)
 - It is a **cozy game**: "think of it as a short hike, but with dark background lore and connections". The game itself gives a **heartwarming** reason to play; all the dark lore stays behind it.
@@ -40,11 +43,14 @@ The game never says this. It is the hidden depth (design note "Hidden depth").
 - **The son is the reason humanity got the elixir**, which they later used on Hyprocsagir in the Guspov War. How is left open on purpose. (Q-231)
 
 ## Game flow and storytelling (user, 2026-12-20)
+The whole game in play order is in `lore/flow/climbing-down-tale.md` (Timeline tab, "Game flow").
+
 - **The cave** is also named **Fermata**. The player character is **Aurion** (from Aurum, "gold", and Arion, the lyre player who survived the sea by singing). Aurion is a **teenager, around 16–17** (Q-254). (Q-220)
 - **Climbing down is the main mechanic.** Aurion meets all kinds of things: underground forests with glowing plants, crystal caverns, flooded caves with waterfalls, Argania's old explorer camp, and ruins of something older (Q-253).
 - **Length:** not decided. The user will "play by ear" (Q-251).
 - **Chapters** (Q-247): each chapter is **one big cave pocket with its own scenery**, and it **ends at a camp**. Each camp is a checkpoint and a place to restock.
 - **How the story is told** (Q-248): all of these, but **mainly a narrator who tells it like a bedtime story**, then **the song** (each song piece is lines of the poem), plus **reading** (Dad's journal, Grandpa's logs, letters).
+- **The narrator** (Q-255): [[the-narrator|someone in the present era]], not Aurion. "It's a fairytale after all."
 - **Playing the song** (Q-249): **only in cutscenes**.
 - **The song's verses** (Claude's twist, accepted): each song piece is **a verse of a poem Dad wrote to his son**. The verses get **stranger** near the end. In the last verse Dad left, he no longer writes "my son", only "**the child**": the moment he started to stop being human (he went more and more crazy: psychological, Q-252). Cozy players feel only sadness; lore players feel the chill.
 
@@ -55,5 +61,4 @@ The player never sees the real story directly. Each letter, log and note has a *
 
 ## Open
 - Which Roeirmith lore it references. (Q-209)
-- Who is the narrator of the bedtime story? (Q-255)
 - Many story details. (Q-214 to Q-223)

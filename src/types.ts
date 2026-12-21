@@ -157,9 +157,48 @@ export interface Story {
   html: string;
 }
 
+/** How a step of the game tells its story. Order = the order of the chips. */
+export const FLOW_TRACKS = ['narrator', 'letter', 'song', 'journal', 'logs'] as const;
+export type FlowTrack = (typeof FLOW_TRACKS)[number];
+
+/** One step of a game, in play order. The *Html fields are "" when the file leaves them out. */
+export interface FlowBeat {
+  title: string;
+  status: Status;
+  when: string;
+  where: string;
+  tracks: FlowTrack[];
+  about: string[];
+  playHtml: string;
+  taleHtml: string;
+  truthHtml: string;
+  noteHtml: string;
+  /** The exact words of a scene (the "> " lines), or "". */
+  scriptHtml: string;
+}
+
+export interface FlowPart {
+  title: string;
+  intro: string;
+  beats: FlowBeat[];
+}
+
+/** A game from start to end, in play order (lore/flow/<project>.md). Shown in the "Timeline" tab. */
+export interface Flow {
+  slug: string;
+  project: string;
+  title: string;
+  updated: string;
+  summary: string;
+  /** The core lesson of the game, or "". */
+  lesson: string;
+  parts: FlowPart[];
+}
+
 export interface LoreData {
   projects: Project[];
   stories: Story[];
+  flows: Flow[];
   entities: Entity[];
   maps: MapUpdate[];
   questions: { next: Question[]; answered: Question[]; parked: Question[] };

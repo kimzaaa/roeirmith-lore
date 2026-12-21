@@ -1,7 +1,7 @@
 ---
 project: climbing-down-tale
 title: The true story beneath the fairy tale
-updated: 2026-12-20
+updated: 2026-12-21
 summary: What really happened in the huge cave, before the Guspov War. The game tells this as a fairy tale about a grandpa, a dad and a child. This is the truth behind it.
 ---
 ## I. The prince who went down
@@ -63,3 +63,5 @@ Years later, in the Guspov War, humanity rose against the gods and won. They use
 The son was the reason humanity had it.
 
 How it passed from his hands into theirs, no one has told.
+
+And long after, in the present era, someone still tells the story of the climb. They tell it as a fairy tale, about a grandpa, a dad and a child.

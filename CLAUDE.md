@@ -24,6 +24,7 @@ The user uses Claude Code as their **lore interviewer and lore partner**. Claude
 ## Where everything is
 - `lore/projects/<slug>.md` — one file per game/project. Frontmatter: `name`, `status` (active | idea | paused | done), `kind` (what kind of game), `setting` (entity slug of the main place), `when` (text), `era` (optional number, same scale as entities), `summary`. Shown in the "Projects" tab.
 - `lore/stories/<project-slug>.md` — the **story so far** of one project, written **like a novel**: prose only, no bullets, with `## I.`, `## II.` chapter headings. Frontmatter: `project`, `title`, `updated`, `summary`. Shown in the "Story" tab (the first tab). **Only canon**, no new details; where the canon stops, say it is not written yet. Update it when a project's core story changes, and when the user asks to "conclude the story".
+- `lore/flow/<project-slug>.md` — the **game flow** of one project: every step of the game in play order. Shown in the "Timeline" tab under "Game flow" (the other view there is "World history", made from `era`). See "Game flow format".
 - Website tabs: Story, Web ("super important", user 2026-12-20), Timeline, Progress, and a "More" menu (Codex, Questions, Design, Map, Projects). The Map tab hides when the chosen project has no maps.
 - `lore/entities/<slug>.md` — one file per entity (god, shade, place, event, faction, item, concept, character).
 - `lore/design/<slug>.md` — game design notes: why a feature exists (lore reason + player reason). Shown in the "Design" tab.
@@ -91,6 +92,29 @@ When the user decides why a game feature exists (or how it should feel), save it
     projects: [caelum]            # which game this note is for
     ---
     Markdown. [[slug]] links work. Put Claude's suggestions under "## Ideas (not decided yet)".
+
+## Game flow format (`lore/flow/<project-slug>.md`)
+Frontmatter: `project`, `title`, `lesson` (optional, the core lesson in the user's words), `updated`, `summary`. Then parts (`##`, with one short intro) and steps (`###`), in play order:
+
+    ## Following Dad
+    One short intro for this part.
+
+    ### Dad's last camp
+    Status: canon          # canon | draft | open. Draft only if the user asked for suggestions.
+    When: Before the Guspov War     # optional
+    Where: A few camps before the island
+    Tracks: narrator, song, journal # how the story is told here: narrator, letter, song, journal, logs
+    About: the-dad, the-journal     # entity slugs
+    Play: What the player does.
+    Tale: What the fairy tale tells (shown text).
+    Truth: What really happened.
+    Note: What is a suggestion, or not written yet.
+    > The exact script of the scene (optional). Every line starts with ">". Shown as a "Script" box.
+
+- **Go step by step (user, 2026-12-21).** Only add steps the user has told you. Don't fill in what comes next with your own ideas, not even as draft, unless they ask.
+- **The story in a game may twist the true lore** for the fairy tale and for game design. Flag only **major** contradictions, not small details like wording or where a letter is read.
+- Leave out a field when there is nothing to say. Never fill a gap with invented canon; say it in `Note:`.
+- Update it when the story or the order of a game changes.
 
 ## Question format (`lore/questions.md`)
 

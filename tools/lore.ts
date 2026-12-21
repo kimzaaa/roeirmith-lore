@@ -5,13 +5,17 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { marked } from 'marked';
-import { DESIGN_STATUSES, ENTITY_TYPES, PROJECT_STATUSES, STATUSES } from '../src/types.ts';
+import { DESIGN_STATUSES, ENTITY_TYPES, FLOW_TRACKS, PROJECT_STATUSES, STATUSES } from '../src/types.ts';
 import type {
   Brief,
   DesignNote,
   DesignStatus,
   Entity,
   EntityType,
+  Flow,
+  FlowBeat,
+  FlowPart,
+  FlowTrack,
   LoreData,
   LoreLink,
   MapUpdate,
@@ -497,6 +501,90 @@ function loadStories(dir: string, entities: Entity[], known: Set<string>, warnin
   });
 }
 
+/**
+ * Game flows, one per project: lore/flow/<slug>.md. Frontmatter: project, title, updated, summary.
+ * "## Part" headings hold "### Step" headings, and each step has "Field: text" lines.
+ * Lines that start with ">" are the script of the scene.
+ */
+function loadFlows(dir: string, entities: Entity[], known: Set<string>, warnings: string[]): Flow[] {
+  const names = new Map(entities.map((e) => [e.slug, e.name]));
+  const warn = (m: string) => warnings.push(m);
+  return readFolder(dir, 'flow', warnings).map(({ file, fm, body }) => {
+    const where = `flow/${file}`;
+    const project = asString(fm.project);
+    if (!known.has(project)) warn(`${where}: unknown project "${project}"`);
+    const parts: FlowPart[] = [];
+    for (const sec of body.replace(/\r\n/g, '\n').split(/^## /m).slice(1)) {
+      const [head, ...steps] = sec.split(/^### /m);
+      const [title, ...intro] = head.split('\n');
+      parts.push({
+        title: title.trim(),
+        intro: intro.join(' ').replace(/\s+/g, ' ').trim(),
+        beats: steps.map((step) => readBeat(step, names, warn, where)),
+      });
+    }
+    return {
+      slug: file.replace(/\.md$/, ''),
+      project,
+      title: asString(fm.title) || file,
+      updated: asString(fm.updated),
+      summary: asString(fm.summary),
+      lesson: asString(fm.lesson),
+      parts,
+    };
+  });
+}
+
+function readBeat(step: string, names: Map<string, string>, warn: (m: string) => void, file: string): FlowBeat {
+  const lines = step.split('\n');
+  const title = lines.shift()!.trim();
+  const where = `${file}: "${title}"`;
+  const f: Record<string, string> = {};
+  const script: string[] = [];
+  let last = '';
+  for (const line of lines) {
+    if (line.startsWith('>')) {
+      script.push(line.replace(/^> ?/, ''));
+      continue;
+    }
+    const m = /^(Status|When|Where|Tracks|About|Play|Tale|Truth|Note):\s*(.*)$/.exec(line.trim());
+    if (m) {
+      last = m[1].toLowerCase();
+      f[last] = m[2].trim();
+    } else if (line.trim()) {
+      if (last) f[last] += ` ${line.trim()}`;
+      else warn(`${where}: this line has no field name: "${line.trim()}"`);
+    }
+  }
+  const list = (v = '') => v.split(',').map((x) => x.trim()).filter(Boolean);
+  let status = (f.status ?? '').toLowerCase() as Status;
+  if (!STATUSES.includes(status)) {
+    warn(`${where}: unknown status "${f.status ?? ''}" (use canon, draft or open)`);
+    status = 'open';
+  }
+  const tracks = list(f.tracks).filter((t): t is FlowTrack => {
+    const ok = (FLOW_TRACKS as readonly string[]).includes(t);
+    if (!ok) warn(`${where}: unknown track "${t}" (use ${FLOW_TRACKS.join(', ')})`);
+    return ok;
+  });
+  const about = list(f.about);
+  for (const a of about) if (!names.has(a)) warn(`${where}: "About" has unknown entity "${a}"`);
+  const html = (v?: string) => (v ? renderBody(v, names, warn, where) : '');
+  return {
+    title,
+    status,
+    when: f.when ?? '',
+    where: f.where ?? '',
+    tracks,
+    about,
+    playHtml: html(f.play),
+    taleHtml: html(f.tale),
+    truthHtml: html(f.truth),
+    noteHtml: html(f.note),
+    scriptHtml: html(script.join('\n')),
+  };
+}
+
 function loadSessions(dir: string): Session[] {
   if (!fs.existsSync(dir)) return [];
   return fs
@@ -530,6 +618,7 @@ export function loadLore(loreDir: string): LoreData {
   return {
     projects: buildProjects(rawProjects, entities, warnings),
     stories: loadStories(path.join(loreDir, 'stories'), entities, known, warnings),
+    flows: loadFlows(path.join(loreDir, 'flow'), entities, known, warnings),
     entities,
     maps: loadMaps(path.join(loreDir, 'maps'), entities, known, warnings),
     questions,

@@ -16,6 +16,8 @@ Your grandpa (the grandpa of [[you-the-grandchild|the player]]).
 
 He reached the bottom of [[the-huge-cave|the huge cave]] **first**, and **left a message there** for [[the-dad|your dad]].
 
+In the opening lines, the tale calls him **"an old diver who spent his life chasing the silence beneath the earth"**. (User, 2026-12-21)
+
 ## Who he really is
 Grandpa is **[[argania|Argania]]**. The fairy tale never says it. (Q-215, 2026-12-20)
 

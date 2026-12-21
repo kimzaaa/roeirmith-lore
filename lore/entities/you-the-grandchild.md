@@ -21,6 +21,7 @@ links:
 **Age:** a **teenager, around 16–17**, when he climbs down. (Q-254)
 
 - You go down **because you want to find Dad, and out of curiosity**. (Q-222, Q-228)
+- The game opens with you at **the cave entrance**, reading Dad's paper out loud. Then you fold it and tuck it into **your notebook**. (User, 2026-12-21)
 - You climb down [[the-huge-cave|the huge cave]] **camp by camp**.
 - You **collect Dad's song pieces** and **read his journal** ([[the-journal|Dad's journal]]). The song grows as you go deeper.
 - At the cottage on [[the-glowing-island|the glowing island]], you **write the final part yourself** and **play the whole song**.

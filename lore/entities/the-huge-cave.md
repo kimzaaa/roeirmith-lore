@@ -30,4 +30,4 @@ At the bottom is [[the-glowing-island|the glowing island]].
 
 ## Open
 - What was Grandpa looking for? (Q-224)
-- How many camps (chapters)? Not decided: the user will "play by ear" (Q-251).
+- Which places are the landmarks? (Around 7. The user will choose them from images. Design note "The landmarks of Fermata".)

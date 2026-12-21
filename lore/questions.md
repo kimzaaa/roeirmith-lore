@@ -9,11 +9,6 @@ How this file works:
 
 ## Next up
 
-### Q-255 · Fermata
-About: you-the-grandchild, the-unfinished-song
-Project: climbing-down-tale
-Q: The story is told mainly by a narrator, like a bedtime story. Who is the narrator? (a) Old Aurion himself, telling it to a child many years later, still believing his father died down there (Claude's twist). (b) A nameless storyteller. (c) Someone else. (d) Decide with the fairy-tale wording.
-
 ### Q-219 · The climbing-down fairy tale
 About: the-unfinished-song
 Project: climbing-down-tale
@@ -28,6 +23,7 @@ Q: Dad's journal: what does he write about, from the first camp to the last one?
 About: world-elixir
 Project: climbing-down-tale
 Q: In the shown text (the fairy tale), what is the World Elixir called? (a) Something soft, like "the little light". (b) "The answer" (from Argania's riddle, "the answer to humanity"). (c) "The treasure". (d) Something else.
+(Partly known, 2026-12-21: the opening lines say "the light where a priceless treasure waited". Dad's paper says "a light … that never goes out".)
 
 ### Q-256 · The huge sword
 About: the-huge-sword, forlon-reach
@@ -238,6 +234,38 @@ About: ancient-texts, library-of-bebas
 Q: Who wrote the ancient texts, and who can read them? Does the main character find them?
 
 ## Answered
+
+### Q-269 · Fermata
+About: the-grandpa, the-dad, you-the-grandchild
+Project: climbing-down-tale
+Q: Contradiction: Q-239 says the son reads that Grandpa was a hero, and later learns from the logs that it was a lie. But the new paper and the opening lines never call Grandpa a hero. How does the player hear the hero story first? (a) In Dad's journal, on the way down. (b) Add a line to the paper. (c) Drop the hero twist from the shown story and keep it only in the true lore.
+Answer: (a) In the journals, on the way down.
+Date: 2026-12-21
+Updated: the-journal.md, design/true-vs-shown-texts.md
+
+### Q-270 · Fermata
+About: you-the-grandchild
+Project: climbing-down-tale
+Q: Contradiction: Q-243 says the son reads Dad's message at home, at the very start of the game. The new scene is at the cave entrance. (a) Aurion read it at home first (not shown) and reads it again at the entrance. (b) Aurion reads it only at the entrance.
+Answer: Not a problem. The story in the game is twisted for the fairy tale and for game design, so it does not have to match the true lore exactly. In the game, Aurion reads the paper at the cave entrance. The true lore stays as it is.
+Date: 2026-12-21
+Updated: design/true-vs-shown-texts.md
+
+### Q-271 · Fermata
+About: the-dad
+Project: climbing-down-tale
+Q: Wording of Dad's paper: Dad wrote it before Dad left, but it says "there's a light down here". Should it be "down there"?
+Answer: Not a problem (same reason as Q-270). The wording stays as the user wrote it.
+Date: 2026-12-21
+Updated: -
+
+### Q-255 · Fermata
+About: you-the-grandchild, the-unfinished-song
+Project: climbing-down-tale
+Q: The story is told mainly by a narrator, like a bedtime story. Who is the narrator? (a) Old Aurion himself, telling it to a child many years later, still believing his father died down there (Claude's twist). (b) A nameless storyteller. (c) Someone else. (d) Decide with the fairy-tale wording.
+Answer: (c) Someone else, in the present era. "It's a fairytale after all." Not Aurion. Who exactly: not decided.
+Date: 2026-12-21
+Updated: the-narrator.md, projects/climbing-down-tale.md, stories/climbing-down-tale.md, flow/climbing-down-tale.md
 
 ### Q-254 · Fermata
 About: you-the-grandchild
